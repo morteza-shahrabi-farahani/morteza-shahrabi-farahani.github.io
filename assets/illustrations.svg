@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="system" viewBox="0 0 520 430">
+    <defs>
+      <radialGradient id="core"><stop stop-color="#b9f1bd" stop-opacity=".35"/><stop offset="1" stop-color="#b9f1bd" stop-opacity="0"/></radialGradient>
+      <linearGradient id="trace"><stop stop-color="#6ad3ba"/><stop offset="1" stop-color="#e6fb80"/></linearGradient>
+    </defs>
+    <circle cx="258" cy="212" r="158" fill="url(#core)"/>
+    <g fill="none" stroke="#649087" stroke-opacity=".5">
+      <circle cx="258" cy="212" r="148"/><circle cx="258" cy="212" r="177" stroke-dasharray="3 7"/>
+      <path d="M22 51h16m-8-8v16m447-8h16m-8-8v16M22 371h16m-8-8v16m447-8h16m-8-8v16M258 24v25m0 325v25"/>
+    </g>
+    <g stroke="#6da899" fill="none" stroke-width="2">
+      <path d="M141 110h46l30 56m166-57h-47l-40 57M141 310h48l28-51m168 55h-53l-36-55"/>
+      <path d="M43 213h126m179 0h130" stroke-dasharray="3 8"/>
+      <path d="M141 110h46l30 56m168 148h-53l-36-55" stroke="url(#trace)"/>
+    </g>
+    <g fill="#a8e7c7"><circle cx="187" cy="110" r="4"/><circle cx="336" cy="109" r="4"/><circle cx="189" cy="310" r="4"/><circle cx="332" cy="314" r="4"/><circle cx="169" cy="213" r="3"/><circle cx="348" cy="213" r="3"/></g>
+    <g fill="#182c2c" stroke="#77b4a1">
+      <rect x="64" y="72" width="77" height="76" rx="13"/><rect x="382" y="70" width="77" height="76" rx="13"/>
+      <rect x="64" y="272" width="77" height="76" rx="13"/><rect x="384" y="276" width="77" height="76" rx="13"/>
+    </g>
+    <g fill="none" stroke="#b4efd9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M82 102h6l6 19h24l5-16H90m8 24h1m15 0h1"/>
+      <rect x="402" y="94" width="37" height="27" rx="4"/><path d="M402 103h37m-30 12h8"/>
+      <ellipse cx="102" cy="299" rx="17" ry="6"/><path d="M85 299v22c0 8 34 8 34 0v-22m-34 11c0 8 34 8 34 0"/>
+      <path d="M410 313h24m-12-12v24m-16-26h-4v8m36 13v8h-8"/>
+    </g>
+    <path d="M258 144l58 34v68l-58 34-58-34v-68z" fill="#263e33" stroke="#a9d8a4" stroke-width="1.5"/>
+    <path d="M258 158l46 27v54l-46 27-46-27v-54z" fill="#2b4939" stroke="#d5fa80" stroke-width="2"/>
+    <path d="M233 195l16 16-16 16m24 1h25" fill="none" stroke="#e6fb80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="checkout" viewBox="0 0 360 144">
+    <g fill="none" stroke="#80a590" stroke-width="1"><path d="M31 25h298M31 60h298M31 95h298M76 21v102m57-102v102m57-102v102m57-102v102m57-102v102" opacity=".55"/><rect x="18" y="12" width="324" height="120" rx="8"/></g>
+    <path d="M30 101h31l13-14h28l15-18h22l22 17h26l28-42 14 26h26l23-18h20l15-18h16" fill="none" stroke="#e6fb80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 101h31l13-14h28l15-18h22l22 17h26l28-42 14 26h26l23-18h20l15-18h16v89H30z" fill="#d5ef7e" opacity=".13"/>
+    <circle cx="215" cy="44" r="5" fill="#e6fb80"/><circle cx="215" cy="44" r="11" fill="none" stroke="#e6fb80" opacity=".7"/>
+  </symbol>
+  <symbol id="sync" viewBox="0 0 360 144">
+    <g fill="#243f3d" stroke="#8bd5c3" stroke-width="1.5"><rect x="47" y="32" width="88" height="80" rx="10"/><rect x="225" y="32" width="88" height="80" rx="10"/></g>
+    <g fill="none" stroke="#a7efdb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M66 64l6-12h38l6 12v5H66zm5 5v25h40V69M86 94V80h12v14m43-35h70l-7-7m7 7-7 7m14 18h-70l7-7m-7 7 7 7"/>
+      <path d="M245 54h49v38h-49zm0 12h49m-36 11h21m-21 7h15"/>
+    </g>
+  </symbol>
+  <symbol id="vision" viewBox="0 0 360 144">
+    <rect x="45" y="19" width="270" height="106" rx="9" fill="#292b43" stroke="#a69dc7"/>
+    <path d="M51 108l65-58 53 44 31-23 42 39 40-30 28 24" stroke="#8475a9" fill="none" stroke-width="2"/>
+    <g fill="none" stroke-width="2"><rect x="81" y="35" width="73" height="53" rx="3" stroke="#dcc5ff"/><rect x="182" y="62" width="94" height="43" rx="3" stroke="#9ce7d7"/><path d="M117 53v16m-8-8h16m104 15v16m-8-8h16" stroke="#ebdaff"/></g>
+    <circle cx="282" cy="42" r="8" fill="#cfc3f6"/>
+  </symbol>
+</svg>
