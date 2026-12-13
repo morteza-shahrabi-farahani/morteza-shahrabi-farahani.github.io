@@ -3,137 +3,346 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Backend portfolio of Morteza Shahrabi Farahani: e-commerce, Go services, and reliability under load.">
-  <meta name="theme-color" content="#101619">
+  <meta name="description" content="Software engineer at Sazito. Go services for online stores and payments, computer vision research, and teaching at Sharif and IUST.">
+  <meta name="theme-color" content="#090f21">
   <title>Morteza Shahrabi Farahani — Backend Software Engineer</title>
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="fa" href="./fa/">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles.css">
   <script src="./site.js" defer></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="topbar">
-    <div class="shell header-row">
-      <a class="brand" href="#top" aria-label="Home"><span class="brand-icon" dir="ltr" aria-hidden="true">&gt;_</span><span dir="ltr">MSF<span class="brand-dot">.</span></span></a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="#projects">Projects</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Home" dir="ltr">
+        <img src="./favicon.svg" width="42" height="42" alt="">MSF
+      </a>
+      <div class="tools">
+        <nav class="languages" aria-label="Language" dir="ltr">
+          <span lang="en" aria-current="page">EN</span><a href="./fa/" data-language lang="fa" hreflang="fa">فارسی</a>
+        </nav>
+        <button type="button" class="motion-control round" data-pause="Pause animations" data-play="Play animations" aria-label="Pause animations" hidden>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#pause"></use></svg><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#play"></use></svg>
+        </button>
+        <button type="button" class="menu round" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation" data-open="Open navigation" data-close="Close navigation" hidden>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#menu"></use></svg><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#close"></use></svg>
+        </button>
+      </div>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#projects">Work</a>
         <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-      </nav>
-      <nav class="language" aria-label="Language" dir="ltr">
-        <span lang="en" aria-current="page" aria-label="English">EN</span><a href="./fa/" lang="fa" hreflang="fa" aria-label="فارسی" data-language>فارسی</a>
       </nav>
     </div>
   </header>
-  <main id="main" class="shell" tabindex="-1">
-    <section class="hero" aria-labelledby="name">
-      <div class="hero-copy">
-        <p class="eyebrow hero-label"><span class="signal" aria-hidden="true"></span>Backend software engineer</p>
-        <h1 id="name">Morteza <span>Shahrabi Farahani</span></h1>
-        <p class="intro">I build the systems behind online stores: checkout, payments, and integrations that keep working through peak traffic.</p>
-        <p class="hero-note">Currently building e-commerce systems at Sazito.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">Explore my work<span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="./morteza-shahrabi-farahani-resume.pdf" download>Download résumé<small dir="ltr" aria-hidden="true">PDF</small></a>
+
+  <main id="main" tabindex="-1">
+    <section class="hero night" aria-labelledby="name">
+      <div class="sky" aria-hidden="true"><i></i><i></i></div>
+      <div class="wrap introduction">
+        <div class="hero-copy">
+          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>Backend software engineer</p>
+          <h1 id="name">Morteza <em>Shahrabi Farahani</em></h1>
+          <p class="bio">I build checkout and payment systems in Go at <strong>Sazito</strong>. I also study how computer vision models decide what they see.</p>
+          <div class="actions">
+            <a class="pill primary" href="#projects">View work<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#down"></use></svg></a>
+            <a class="pill outline" href="./morteza-shahrabi-farahani-resume.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#download"></use></svg>Download résumé</a>
+          </div>
         </div>
+        <figure class="portrait" dir="ltr">
+          <svg class="orbits" aria-hidden="true" viewBox="0 0 540 540" fill="none" stroke="currentColor">
+            <circle cx="270" cy="270" r="238" stroke-opacity=".24"/>
+            <circle class="ticks" cx="270" cy="270" r="209" stroke-width="7" stroke-dasharray="1 9.1" opacity=".55"/>
+            <ellipse rx="276" ry="113" cx="270" cy="270" transform="rotate(-28 270 270)" opacity=".72"/>
+            <ellipse rx="265" ry="188" cx="270" cy="270" transform="rotate(44 270 270)" opacity=".3" stroke-dasharray="4 7"/>
+          </svg>
+          <div class="sun"></div>
+          <div class="bust"><img src="./assets/morteza.webp" alt="Morteza Shahrabi Farahani" width="594" height="642" fetchpriority="high"></div>
+          <svg class="orbit-front" aria-hidden="true" viewBox="0 0 540 540" fill="none">
+            <g transform="rotate(-28 270 270)">
+              <path d="M-6 270a276 113 0 0 0 552 0" stroke="#fff3da" stroke-width="1.6"/>
+              <path class="trail" d="M-6 270a276 113 0 0 0 552 0" stroke="white" stroke-linecap="round" stroke-width="4" pathLength="100" stroke-dasharray=".4 100"/>
+            </g>
+          </svg>
+          <div class="satellites" aria-hidden="true">
+            <img class="planet" src="./assets/planet.webp" width="340" height="340" alt="">
+            <img class="moon" src="./assets/moon.webp" width="340" height="340" alt="">
+            <svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>
+          </div>
+        </figure>
       </div>
-      <figure class="hero-art" aria-hidden="true">
-        <div class="art-top"><span><i></i><i></i><i></i></span><span>COMMERCE SYSTEMS</span></div>
-        <svg class="diagram" aria-hidden="true" viewBox="0 0 520 430"><use href="./assets/illustrations.svg#system"></use></svg>
-        <figcaption><span>FIG. 01</span><span>A conceptual system sketch</span></figcaption>
-      </figure>
+      <ul class="stack wrap" role="list" aria-label="Technologies I work with" dir="ltr" lang="en">
+        <li><svg class="icon" role="img" aria-label="Go" viewBox="0 0 24 24"><use href="./assets/icons.svg#go"></use></svg></li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#postgresql"></use></svg>PostgreSQL</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#redis"></use></svg>Redis</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#docker"></use></svg>Docker</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#prometheus"></use></svg>Prometheus</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#grafana"></use></svg>Grafana</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#python"></use></svg>Python</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#django"></use></svg>Django</li>
+      </ul>
     </section>
-    <div class="tool-strip">
-      <p class="eyebrow">Tools I work with</p>
-      <ul class="tags" role="list"><li dir="ltr" lang="en">Go</li><li dir="ltr" lang="en">PostgreSQL</li><li dir="ltr" lang="en">Redis</li><li dir="ltr" lang="en">gRPC</li><li dir="ltr" lang="en">Docker</li><li dir="ltr" lang="en">Prometheus</li><li dir="ltr" lang="en">Grafana</li></ul>
-    </div>
-    <section class="section" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading" data-reveal><p class="eyebrow"><span>01 /</span> Selected work</p><h2 id="projects-title">Systems in practice</h2></div>
-      <p class="section-intro" data-reveal>Three projects across e-commerce reliability, business integrations, and computer vision.</p>
-      <div class="project-grid">
-        <article class="project project--checkout" data-reveal>
-          <div class="project-art">
-            <span class="project-number" aria-hidden="true">01</span>
-            <svg aria-hidden="true" viewBox="0 0 360 144"><use href="./assets/illustrations.svg#checkout"></use></svg>
+
+    <section class="wrap chapter-body" id="projects" aria-labelledby="projects-title">
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>01</span>Work</p>
+      <h2 id="projects-title">Selected <em>work</em></h2>
+      <div class="projects">
+        <article class="project" data-reveal>
+          <div class="cover">
+            <img src="./assets/retail.webp" width="1080" height="656" loading="lazy" alt="">
+            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#bag"></use></svg>E-commerce</span>
           </div>
-          <div class="project-copy">
-            <p class="eyebrow project-kind">Sazito / Reliability</p>
-            <h3>Checkout under peak traffic</h3>
-            <p>Redesigned cart, checkout, payment, and order workflows for high-traffic sales events such as Black Friday.</p>
-            <details><summary>What changed</summary><p>I addressed redundant database queries, lock contention, memory pressure, and overselling to improve reliability under load.</p></details>
-          </div>
+          <p class="org">Sazito</p>
+          <h3>Checkout on Black Friday</h3>
+          <p>I rebuilt the path from cart to payment for SnappPay’s Black Friday and the Nowruz sales rush.</p>
+          <details>
+            <summary>Engineering notes<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>I reworked store settings, carts, invoicing, shipping, and payments. Fewer database calls and less lock contention brought response times down. I also addressed memory spikes and overselling, and added tracing to follow a purchase across services.</p>
+          </details>
         </article>
-        <article class="project project--sync" data-reveal>
-          <div class="project-art">
-            <span class="project-number" aria-hidden="true">02</span>
-            <svg aria-hidden="true" viewBox="0 0 360 144"><use href="./assets/illustrations.svg#sync"></use></svg>
+        <article class="project" data-reveal>
+          <div class="cover">
+            <img src="./assets/inventory.webp" width="1080" height="656" loading="lazy" alt="">
+            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#sync"></use></svg>Integrations</span>
           </div>
-          <div class="project-copy">
-            <p class="eyebrow project-kind">Sazito / Integrations</p>
-            <h3>Store-to-accounting sync</h3>
-            <p>Built integrations that synchronize prices, stock, and other business data between online stores and accounting systems.</p>
-          </div>
+          <p class="org">Sazito</p>
+          <h3>One inventory, three connectors</h3>
+          <p>I built a shared way to sync prices and stock between online shops and three accounting products.</p>
+          <details>
+            <summary>Engineering notes<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>I connected Rahkaran, Sepidar, and Mahak to Sazito. A common integration structure lets each connector handle its own accounting format while stores receive inventory and price updates automatically.</p>
+          </details>
         </article>
-        <article class="project project--vision" data-reveal>
-          <div class="project-art">
-            <span class="project-number" aria-hidden="true">03</span>
-            <svg aria-hidden="true" viewBox="0 0 360 144"><use href="./assets/illustrations.svg#vision"></use></svg>
+        <article class="project" data-reveal>
+          <div class="cover">
+            <img src="./assets/transit.webp" width="1080" height="656" loading="lazy" alt="">
+            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#ticket"></use></svg>Payments</span>
           </div>
-          <div class="project-copy">
-            <p class="eyebrow project-kind">University / Computer vision</p>
-            <h3>Explaining DETR object queries</h3>
-            <p>Explored how object queries work in a transformer-based object detector. The notebook is public.</p>
-            <a class="text-link" href="https://github.com/morteza-shahrabi-farahani/Interpreted-DETR-model">View notebook on GitHub<span class="outbound" aria-hidden="true">↗</span></a>
+          <p class="org">Hafhashtad (780)</p>
+          <h3>From metro tickets to mobile data</h3>
+          <p>I designed services for metro tickets, travel card top-ups, taxi fares, and mobile purchases.</p>
+          <details>
+            <summary>Engineering notes<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>I moved Rightel’s top-up service from SOAP to REST and built Behsa for Hamrah-e Aval. I also worked on account validation, Ghabzino bill inquiries, and electricity payments through Tavanir.</p>
+          </details>
+        </article>
+        <article class="project" data-reveal>
+          <div class="cover">
+            <img src="./assets/finance.webp" width="1080" height="656" loading="lazy" alt="">
+            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#calendar"></use></svg>Financial software</span>
           </div>
+          <p class="org">System Group</p>
+          <h3>Closing the books</h3>
+          <p>I designed the workflows that move accounting teams from one financial period to the next.</p>
+          <details>
+            <summary>Engineering notes<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>The work covered monthly and annual periods, year-end closing, and reports that flag accounts whose balance is on the wrong side of the ledger.</p>
+          </details>
         </article>
       </div>
+      <div class="repository-links">
+        <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#github"></use></svg>More on GitHub</h3>
+        <a href="https://github.com/morteza-shahrabi-farahani/message-broker">Go message broker<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
+        <a href="https://github.com/morteza-shahrabi-farahani/django-and-flask/tree/main/django-rest">Django movie API<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
+        <a href="https://github.com/morteza-shahrabi-farahani/Turing-machine">Turing machine simulator<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
+      </div>
     </section>
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading" data-reveal><p class="eyebrow"><span>02 /</span> Career</p><h2 id="experience-title">Where I’ve worked</h2></div>
-      <ol class="timeline" role="list">
+
+    <section class="wrap chapter-body career" id="experience" aria-labelledby="experience-title">
+      <div class="career-intro">
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>02</span>Experience</p>
+        <h2 id="experience-title">Work <em>history</em></h2>
+        <p>I started in IT and web development, then moved into Go services, payments, and e-commerce. Along the way I joined a computer vision lab.</p>
+        <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>Backend toolkit</h3>
+        <p>Go, SQL, gRPC, REST, PostgreSQL, Redis, Docker, Prometheus, Grafana, and the basics of message queues.</p>
+      </div>
+      <ol class="positions" role="list">
         <li data-reveal>
-          <p class="date">Jan 2024 – Present</p>
-          <div><h3>Software Engineer</h3><p class="company">Sazito</p><p>E-commerce workflows, reliability during sales campaigns, and accounting integrations.</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/sazito.webp">
+          <div>
+            <h3>Sazito</h3>
+            <p class="position">Software Engineer</p>
+            <p>I work on storefront performance, the purchase flow, and connections to accounting software.</p>
+          </div>
+          <span class="date" title="Dey 1403">Since winter 2024–25</span>
         </li>
         <li data-reveal>
-          <p class="date">Nov 2023 – Nov 2024</p>
-          <div><h3>Backend Developer</h3><p class="company">System Group</p><p>Designed financial-period management, year-end closing operations, and exception reports.</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/system-group.webp">
+          <div>
+            <h3>System Group</h3>
+            <p class="position">Backend Developer</p>
+            <p>I built financial period and reporting features in Go.</p>
+          </div>
+          <span class="date">Nov 2023 – Nov 2024</span>
         </li>
         <li data-reveal>
-          <p class="date">Apr 2023 – Oct 2023</p>
-          <div><h3>AI Research Assistant</h3><p class="company">Iran University of Science and Technology</p><p>Computer vision research under the supervision of Dr. Mohammadreza Mohammadi.</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/vision.webp">
+          <div>
+            <h3>IUST Computer Vision Lab</h3>
+            <p class="position">AI Research Assistant</p>
+            <p>I studied transformer-based object detection with Dr. Mohammadreza Mohammadi.</p>
+          </div>
+          <span class="date">Apr – Oct 2023</span>
         </li>
         <li data-reveal>
-          <p class="date">May 2022 – Apr 2023</p>
-          <div><h3>Backend Developer</h3><p class="company">Hafhashtad (780)</p><p>Built payment and telecom integrations, including a migration from Rightel’s SOAP API to REST.</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/780.webp">
+          <div>
+            <h3>Hafhashtad (780)</h3>
+            <p class="position">Backend Developer</p>
+            <p>I developed Go services for telecom, transit, and bill payments.</p>
+          </div>
+          <span class="date">May 2022 – Apr 2023</span>
         </li>
         <li data-reveal>
-          <p class="date">Nov 2021 – Feb 2022</p>
-          <div><h3>Backend Developer Intern</h3><p class="company">Bale Messenger</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/bale.webp">
+          <div>
+            <h3>Bale Messenger</h3>
+            <p class="position">Backend Intern</p>
+            <p>I fixed issues in the Go backend of a banking messenger.</p>
+          </div>
+          <span class="date">Nov 2021 – Feb 2022</span>
+        </li>
+        <li data-reveal>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/roshan.webp">
+          <div>
+            <h3>Roshan</h3>
+            <p class="position">Machine Learning Intern</p>
+          </div>
+          <span class="date">Jul – Sep 2021</span>
+        </li>
+        <li data-reveal>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/uplance.webp">
+          <div>
+            <h3>Uplance</h3>
+            <p class="position">Web Developer</p>
+            <p>I delivered frontend and Django projects for freelance clients.</p>
+          </div>
+          <span class="date">2020 – 2021</span>
+        </li>
+        <li data-reveal>
+          <span class="mark"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#study"></use></svg></span>
+          <div>
+            <h3>Mabna</h3>
+            <p class="position">IT Intern</p>
+          </div>
+          <span class="date">Summer 2019</span>
         </li>
       </ol>
     </section>
-    <section class="section education" id="education" aria-labelledby="education-title">
-      <div class="section-heading" data-reveal><p class="eyebrow"><span>03 /</span> Education</p><h2 id="education-title">Education</h2></div>
-      <ul class="education-grid" role="list">
-        <li data-reveal><span aria-hidden="true">01</span><div><h3>Master’s in Bioinformatics</h3><p>Sharif University of Technology</p></div></li>
-        <li data-reveal><span aria-hidden="true">02</span><div><h3>Bachelor’s in Computer Engineering</h3><p>Iran University of Science and Technology</p></div></li>
-      </ul>
+
+    <section class="night research" id="research" aria-labelledby="research-title">
+      <div class="wrap chapter-body split">
+        <div class="research-copy" data-reveal>
+          <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>03</span>Research</p>
+          <h2 id="research-title">What does <em>DETR</em> see?</h2>
+          <p>My undergraduate thesis explored the “object queries” that a transformer uses to find objects in an image. My co-authors and I tracked which queries fired most often and where their detections landed.</p>
+          <p>In our experiment, removing the least active 10% of queries cut validation time from 978 to 946 seconds. Average precision dipped slightly, from 0.421 to 0.419.</p>
+          <div class="actions">
+            <a class="pill primary" href="https://www.researchsquare.com/article/rs-5659752/v1">Read the preprint<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
+            <a class="pill outline" href="https://github.com/morteza-shahrabi-farahani/Interpreted-DETR-model"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#github"></use></svg>View notebook</a>
+          </div>
+        </div>
+        <div class="figure-panel" data-reveal>
+          <fieldset class="queries">
+            <legend>Compare object queries</legend>
+            <input type="radio" name="query" id="query-72" value="72" aria-controls="plot-72" checked>
+            <label for="query-72">Query 72</label>
+            <input type="radio" name="query" id="query-65" value="65" aria-controls="plot-65">
+            <label for="query-65">Query 65</label>
+            <figure id="plot-72">
+              <img src="./assets/query-72.webp" alt="Centers of detected objects for the 72nd query, clustered near the middle of the image." width="1382" height="1035" loading="lazy">
+              <figcaption>Query 72 fired often. The centers of its detections cluster around the middle of the image.</figcaption>
+            </figure>
+            <figure id="plot-65">
+              <img src="./assets/query-65.webp" alt="Centers of detected objects for the 65th query, sparse and scattered." width="1400" height="1035" loading="lazy">
+              <figcaption>Query 65 fired much less often. Its detections show no clear pattern.</figcaption>
+            </figure>
+          </fieldset>
+          <p class="credit">Figures 6–7, recolored from <a href="https://www.researchsquare.com/article/rs-5659752/v1">Shahrabi Farahani et al. (2024)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap chapter-body" id="education" aria-labelledby="education-title">
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>04</span>Education</p>
+      <h2 id="education-title">Education <em>&amp; teaching</em></h2>
+      <div class="education split">
+        <div data-reveal>
+          <ul class="degrees" role="list">
+            <li>
+              <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/sharif.webp">
+              <div><h3>M.Sc. · Bioinformatics</h3><p>Sharif University of Technology</p><p>GPA 18.87 / 20</p></div>
+            </li>
+            <li>
+              <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/iust.webp">
+              <div><h3>B.Sc. · Computer Engineering</h3><p>Iran University of Science and Technology</p><p>GPA 18.03 / 20</p></div>
+            </li>
+            <li>
+              <span class="mark"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#book"></use></svg></span>
+              <div><h3>Diploma · Mathematics &amp; Physics</h3><p>Atomic Energy High School, Tehran</p><p>GPA 19.60 / 20</p></div>
+            </li>
+          </ul>
+          <figure class="teaching">
+            <img src="./assets/lecture.webp" alt="" loading="lazy" width="1080" height="656">
+            <figcaption>Teaching assistant for <strong>14 courses</strong> at two universities.</figcaption>
+          </figure>
+        </div>
+        <div class="background" data-reveal>
+          <details open>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#cap"></use></svg>Teaching assistantships<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p><strong>Sharif:</strong> Machine Learning, Deep Learning, and Natural Language Processing.</p>
+            <p><strong>IUST:</strong> Head TA for Database Design. I also assisted with programming fundamentals, advanced programming, discrete mathematics, data structures, algorithms, systems analysis and design, software engineering, AI, computational intelligence, and computer vision.</p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#people"></use></svg>Community &amp; leadership<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>I was editor-in-chief of <em>Turing</em>, IUST’s computer engineering magazine, and organized the first CESA College frontend and backend bootcamp.</p>
+            <p>I led the technical team for IUST’s first machine learning competition and worked on the Django backend for Sharif’s Webelopers competition. I also mentored incoming computer engineering students.</p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#medal"></use></svg>Honors<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>I placed 342nd in Iran’s 2019 national university entrance exam for mathematics and physics and earned a silver medal in the national WMTC mathematics competition.</p>
+            <p>I also placed first in District 14’s RoboCup and passed the first rounds of the astronomy and physics olympiads.</p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#book"></use></svg>Courses &amp; training<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>Algorithmic Toolbox · UC San Diego and HSE</p>
+            <p>Machine Learning in Python with scikit-learn · Inria</p>
+            <p>Machine Learning and Deep Learning specializations · Andrew Ng</p>
+            <p>Natural Language Processing with Deep Learning · Stanford</p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#language"></use></svg>Languages<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>Persian is my first language. My English IELTS overall score is <strong>7.5</strong>.</p>
+            <p>Listening 8.5 · Reading 8.5 · Writing 7 · Speaking 6.5</p>
+          </details>
+        </div>
+      </div>
     </section>
   </main>
-  <footer class="shell" id="contact" aria-labelledby="contact-title">
-    <div class="contact-panel" data-reveal>
-      <p class="eyebrow"><span>04 /</span> Contact</p>
-      <h2 id="contact-title">Let’s talk backend.</h2>
-      <p>Message me on LinkedIn, or take a look at my public code on GitHub.</p>
-      <div class="actions">
-        <a class="button primary" href="https://www.linkedin.com/in/morteza-shahrabi-farahani-70b618201/"><bdi lang="en" dir="ltr">LinkedIn</bdi><span class="outbound" aria-hidden="true">↗</span></a>
-        <a class="button secondary" href="https://github.com/morteza-shahrabi-farahani"><bdi lang="en" dir="ltr">GitHub</bdi><span class="outbound" aria-hidden="true">↗</span></a>
+
+  <footer class="night" id="contact" aria-labelledby="contact-title">
+    <div class="sky" aria-hidden="true"><i></i></div>
+    <div class="wrap">
+      <div class="outro" data-reveal>
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>05</span>Contact</p>
+        <h2 id="contact-title">Let’s <em>talk.</em></h2>
+        <p>For engineering roles, research, or a conversation about Go, send me a message on LinkedIn.</p>
+        <div class="profile-links">
+          <a href="https://www.linkedin.com/in/morteza-shahrabi-farahani-70b618201/" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#linkedin"></use></svg>LinkedIn<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
+          <a href="https://github.com/morteza-shahrabi-farahani" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#github"></use></svg>GitHub<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
+          <a href="https://codeforces.com/profile/mortezaShahrabiFarahani" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#codeforces"></use></svg>Codeforces<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
+        </div>
+      </div>
+      <div class="colophon">
+        <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>Morteza Shahrabi Farahani</span>
+        <a href="#top">Back to top<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#up"></use></svg></a>
       </div>
     </div>
-    <div class="footer-row"><p>Morteza Shahrabi Farahani</p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
   </footer>
 </body>
 </html>

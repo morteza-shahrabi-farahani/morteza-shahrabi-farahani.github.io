@@ -1,20 +1,113 @@
-const languageLink = document.querySelector('[data-language]');
-const otherLanguage = new URL(languageLink.href);
+const root = document.documentElement;
+const header = document.querySelector('.masthead');
+const menu = header.querySelector('.menu');
+const navigation = header.querySelector('#navigation');
+const languageLink = header.querySelector('[data-language]');
+const links = [...navigation.querySelectorAll('a')];
+const sections = links.map(link => document.querySelector(link.hash));
+const smallScreen = matchMedia('(max-width: 57rem)');
+
+function setMenu(open) {
+  header.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', String(open));
+  menu.setAttribute('aria-label', open ? menu.dataset.close : menu.dataset.open);
+}
+root.classList.add('enhanced');
+menu.hidden = false;
+menu.addEventListener('click', () => setMenu(!header.classList.contains('open')));
+smallScreen.addEventListener('change', () => setMenu(false));
+document.addEventListener('click', event => {
+  if (header.classList.contains('open') && !menu.contains(event.target)) setMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && header.classList.contains('open')) {
+    setMenu(false);
+    menu.focus();
+  }
+});
+header.addEventListener('focusout', event => {
+  if (!header.contains(event.relatedTarget)) setMenu(false);
+});
+
+// Preserve deep links, even if the destination is too short to reach the top.
 function syncLanguageLink() {
-  otherLanguage.hash = document.getElementById(location.hash.slice(1)) ? location.hash : '';
-  languageLink.href = otherLanguage.href;
+  languageLink.hash = document.getElementById(location.hash.slice(1)) ? location.hash : '';
 }
 syncLanguageLink();
 window.addEventListener('hashchange', syncLanguageLink);
 
-if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const observer = new IntersectionObserver(entries => {
+const motion = header.querySelector('.motion-control');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const portrait = document.querySelector('.portrait');
+const satellites = portrait.querySelector('.satellites');
+function moveSatellites(event) {
+  if (event.pointerType !== 'mouse') return;
+  const bounds = portrait.getBoundingClientRect();
+  satellites.style.setProperty('--dx', ((event.clientX - bounds.left) / bounds.width - .5) * 26 + 'px');
+  satellites.style.setProperty('--dy', ((event.clientY - bounds.top) / bounds.height - .5) * 26 + 'px');
+}
+function resetSatellites() {
+  satellites.style.removeProperty('--dx');
+  satellites.style.removeProperty('--dy');
+}
+function applyMotion() {
+  const paused = reduced.matches || root.classList.contains('still');
+  const label = paused ? motion.dataset.play : motion.dataset.pause;
+  motion.hidden = reduced.matches;
+  motion.setAttribute('aria-label', label);
+  motion.title = label;
+  if (paused) {
+    portrait.removeEventListener('pointermove', moveSatellites);
+    resetSatellites();
+  } else {
+    portrait.addEventListener('pointermove', moveSatellites);
+  }
+}
+portrait.addEventListener('pointerleave', resetSatellites);
+reduced.addEventListener('change', applyMotion);
+try {
+  root.classList.toggle('still', localStorage.getItem('motion') === 'off');
+} catch (error) {
+  if (error.name !== 'SecurityError') throw error;
+}
+applyMotion();
+motion.addEventListener('click', () => {
+  const paused = root.classList.toggle('still');
+  applyMotion();
+  try {
+    localStorage.setItem('motion', paused ? 'off' : 'on');
+  } catch (error) {
+    if (error.name !== 'SecurityError' && error.name !== 'QuotaExceededError') throw error;
+  }
+});
+
+if ('IntersectionObserver' in window) {
+  const reveal = new IntersectionObserver(entries => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
-      entry.target.classList.add('in-view');
-      observer.unobserve(entry.target);
+      entry.target.classList.add('revealed');
+      reveal.unobserve(entry.target);
     }
   });
-  document.documentElement.classList.add('motion');
-  for (const item of document.querySelectorAll('[data-reveal]')) observer.observe(item);
+  document.querySelectorAll('[data-reveal]').forEach(item => reveal.observe(item));
+
+  const scenery = new IntersectionObserver(entries => {
+    for (const entry of entries) entry.target.classList.toggle('outside', !entry.isIntersecting);
+  });
+  document.querySelectorAll('.hero, footer').forEach(item => scenery.observe(item));
 }
+
+let activeLink;
+function updateNavigation() {
+  const atBottom = scrollY + innerHeight >= root.scrollHeight - 1;
+  const index = atBottom ? sections.length - 1 :
+    sections.findLastIndex(section => section.getBoundingClientRect().top <= innerHeight * .35);
+  if (links[index] === activeLink) return;
+  activeLink?.removeAttribute('aria-current');
+  activeLink = links[index];
+  activeLink?.setAttribute('aria-current', 'location');
+  languageLink.hash = activeLink?.hash || '';
+}
+window.addEventListener('scroll', updateNavigation, { passive: true });
+window.addEventListener('resize', updateNavigation);
+updateNavigation();

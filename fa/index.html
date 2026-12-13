@@ -3,137 +3,346 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="رزومه و نمونه‌کارهای مرتضی شهرابی فراهانی، مهندس نرم‌افزار بک‌اند در حوزه تجارت الکترونیک و پایداری سیستم‌ها.">
-  <meta name="theme-color" content="#101619">
+  <meta name="description" content="رزومه و نمونه‌کارهای مرتضی شهرابی فراهانی؛ برنامه‌نویسی با گو در سازیتو، پژوهش بینایی ماشین و دستیاری آموزشی در دانشگاه‌های شریف و علم و صنعت.">
+  <meta name="theme-color" content="#090f21">
   <title>مرتضی شهرابی فراهانی — مهندس نرم‌افزار بک‌اند</title>
   <link rel="alternate" hreflang="en" href="../">
   <link rel="alternate" hreflang="fa" href="../fa/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../styles.css">
   <script src="../site.js" defer></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
-  <header class="topbar">
-    <div class="shell header-row">
-      <a class="brand" href="#top" aria-label="صفحه اصلی"><span class="brand-icon" dir="ltr" aria-hidden="true">&gt;_</span><span dir="ltr">MSF<span class="brand-dot">.</span></span></a>
-      <nav class="site-nav" aria-label="ناوبری اصلی">
+  <a class="skip" href="#main">رفتن به محتوای اصلی</a>
+  <header class="masthead">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="صفحهٔ اصلی" dir="ltr">
+        <img src="../favicon.svg" width="42" height="42" alt="">MSF
+      </a>
+      <div class="tools">
+        <nav class="languages" aria-label="انتخاب زبان" dir="ltr">
+          <a href="../" data-language lang="en" hreflang="en">EN</a><span lang="fa" aria-current="page">فارسی</span>
+        </nav>
+        <button type="button" class="motion-control round" data-pause="توقف حرکت‌ها" data-play="پخش حرکت‌ها" aria-label="توقف حرکت‌ها" hidden>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#pause"></use></svg><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#play"></use></svg>
+        </button>
+        <button type="button" class="menu round" aria-controls="navigation" aria-expanded="false" aria-label="باز کردن منو" data-open="باز کردن منو" data-close="بستن منو" hidden>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#menu"></use></svg><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#close"></use></svg>
+        </button>
+      </div>
+      <nav id="navigation" aria-label="منوی اصلی">
         <a href="#projects">پروژه‌ها</a>
-        <a href="#experience">تجربه کاری</a>
+        <a href="#experience">تجربهٔ کاری</a>
+        <a href="#research">پژوهش</a>
+        <a href="#education">تحصیلات</a>
         <a href="#contact">تماس</a>
-      </nav>
-      <nav class="language" aria-label="زبان" dir="ltr">
-        <a href="../" lang="en" hreflang="en" aria-label="English" data-language>EN</a><span lang="fa" aria-current="page">فارسی</span>
       </nav>
     </div>
   </header>
-  <main id="main" class="shell" tabindex="-1">
-    <section class="hero" aria-labelledby="name">
-      <div class="hero-copy">
-        <p class="eyebrow hero-label"><span class="signal" aria-hidden="true"></span>مهندس نرم‌افزار بک‌اند</p>
-        <h1 id="name">مرتضی <span>شهرابی فراهانی</span></h1>
-        <p class="intro">سیستم‌های پشت فروشگاه‌های آنلاین را می‌سازم؛ از ثبت سفارش و پرداخت تا یکپارچه‌سازی‌هایی که در اوج ترافیک هم پایدار می‌مانند.</p>
-        <p class="hero-note">در سازیتو روی سیستم‌های تجارت الکترونیک کار می‌کنم.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">دیدن پروژه‌ها<span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="../morteza-shahrabi-farahani-resume-fa.pdf" download>دانلود رزومه<small dir="ltr" aria-hidden="true">PDF</small></a>
+
+  <main id="main" tabindex="-1">
+    <section class="hero night" aria-labelledby="name">
+      <div class="sky" aria-hidden="true"><i></i><i></i></div>
+      <div class="wrap introduction">
+        <div class="hero-copy">
+          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>مهندس نرم‌افزار بک‌اند</p>
+          <h1 id="name">مرتضی <em>شهرابی فراهانی</em></h1>
+          <p class="bio">در <strong>سازیتو</strong> با زبان گو سیستم‌های ثبت سفارش و پرداخت می‌سازم. در پژوهش‌هایم هم بررسی می‌کنم که مدل‌های بینایی ماشین چطور اشیا را تشخیص می‌دهند.</p>
+          <div class="actions">
+            <a class="pill primary" href="#projects">دیدن پروژه‌ها<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#down"></use></svg></a>
+            <a class="pill outline" href="../morteza-shahrabi-farahani-resume-fa.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#download"></use></svg>دانلود رزومه</a>
+          </div>
         </div>
+        <figure class="portrait" dir="ltr">
+          <svg class="orbits" aria-hidden="true" viewBox="0 0 540 540" fill="none" stroke="currentColor">
+            <circle cx="270" cy="270" r="238" stroke-opacity=".24"/>
+            <circle class="ticks" cx="270" cy="270" r="209" stroke-width="7" stroke-dasharray="1 9.1" opacity=".55"/>
+            <ellipse rx="276" ry="113" cx="270" cy="270" transform="rotate(-28 270 270)" opacity=".72"/>
+            <ellipse rx="265" ry="188" cx="270" cy="270" transform="rotate(44 270 270)" opacity=".3" stroke-dasharray="4 7"/>
+          </svg>
+          <div class="sun"></div>
+          <div class="bust"><img src="../assets/morteza.webp" alt="مرتضی شهرابی فراهانی" width="594" height="642" fetchpriority="high"></div>
+          <svg class="orbit-front" aria-hidden="true" viewBox="0 0 540 540" fill="none">
+            <g transform="rotate(-28 270 270)">
+              <path d="M-6 270a276 113 0 0 0 552 0" stroke="#fff3da" stroke-width="1.6"/>
+              <path class="trail" d="M-6 270a276 113 0 0 0 552 0" stroke="white" stroke-linecap="round" stroke-width="4" pathLength="100" stroke-dasharray=".4 100"/>
+            </g>
+          </svg>
+          <div class="satellites" aria-hidden="true">
+            <img class="planet" src="../assets/planet.webp" width="340" height="340" alt="">
+            <img class="moon" src="../assets/moon.webp" width="340" height="340" alt="">
+            <svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>
+          </div>
+        </figure>
       </div>
-      <figure class="hero-art" aria-hidden="true">
-        <div class="art-top"><span><i></i><i></i><i></i></span><span>سیستم‌های تجارت الکترونیک</span></div>
-        <svg class="diagram" aria-hidden="true" viewBox="0 0 520 430"><use href="../assets/illustrations.svg#system"></use></svg>
-        <figcaption><span>FIG. 01</span><span>نمای مفهومی یک سیستم</span></figcaption>
-      </figure>
+      <ul class="stack wrap" role="list" aria-label="فناوری‌هایی که با آن‌ها کار می‌کنم" dir="ltr" lang="en">
+        <li><svg class="icon" role="img" aria-label="Go" viewBox="0 0 24 24"><use href="../assets/icons.svg#go"></use></svg></li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#postgresql"></use></svg>PostgreSQL</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#redis"></use></svg>Redis</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#docker"></use></svg>Docker</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#prometheus"></use></svg>Prometheus</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#grafana"></use></svg>Grafana</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#python"></use></svg>Python</li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#django"></use></svg>Django</li>
+      </ul>
     </section>
-    <div class="tool-strip">
-      <p class="eyebrow">ابزارهایی که با آن‌ها کار می‌کنم</p>
-      <ul class="tags" role="list"><li dir="ltr" lang="en">Go</li><li dir="ltr" lang="en">PostgreSQL</li><li dir="ltr" lang="en">Redis</li><li dir="ltr" lang="en">gRPC</li><li dir="ltr" lang="en">Docker</li><li dir="ltr" lang="en">Prometheus</li><li dir="ltr" lang="en">Grafana</li></ul>
-    </div>
-    <section class="section" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading" data-reveal><p class="eyebrow"><span>۰۱ /</span> پروژه‌های منتخب</p><h2 id="projects-title">از طراحی تا اجرا</h2></div>
-      <p class="section-intro" data-reveal>سه پروژه در زمینهٔ پایداری سیستم‌های فروش، یکپارچه‌سازی کسب‌وکار و بینایی ماشین.</p>
-      <div class="project-grid">
-        <article class="project project--checkout" data-reveal>
-          <div class="project-art">
-            <span class="project-number" aria-hidden="true">۰۱</span>
-            <svg aria-hidden="true" viewBox="0 0 360 144"><use href="../assets/illustrations.svg#checkout"></use></svg>
+
+    <section class="wrap chapter-body" id="projects" aria-labelledby="projects-title">
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۱</span>پروژه‌ها</p>
+      <h2 id="projects-title">پروژه‌های <em>منتخب</em></h2>
+      <div class="projects">
+        <article class="project" data-reveal>
+          <div class="cover">
+            <img src="../assets/retail.webp" width="1080" height="656" loading="lazy" alt="">
+            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#bag"></use></svg>تجارت الکترونیک</span>
           </div>
-          <div class="project-copy">
-            <p class="eyebrow project-kind">سازیتو / پایداری سیستم</p>
-            <h3>ثبت سفارش در اوج ترافیک</h3>
-            <p>فرایندهای سبد خرید، ثبت سفارش و پرداخت را برای کمپین‌های پرترافیکی مثل جمعهٔ سیاه بازطراحی کردم.</p>
-            <details><summary>چه چیزهایی تغییر کرد؟</summary><p>برای پایداری بیشتر زیر بار، پرس‌وجوهای تکراری، رقابت بر سر قفل‌های پایگاه داده، فشار حافظه و فروش بیش از موجودی را برطرف کردم.</p></details>
-          </div>
+          <p class="org">سازیتو</p>
+          <h3>ثبت سفارش در جمعهٔ سیاه</h3>
+          <p>برای کمپین بلک‌فرایدی اسنپ‌پی و خریدهای شب عید، مسیر سبد خرید تا پرداخت را بازنویسی کردم.</p>
+          <details>
+            <summary>جزئیات فنی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <p>اطلاعات فروشگاه، سبد خرید، صدور فاکتور، ارسال و پرداخت را بازطراحی کردم. با کاهش تعداد درخواست‌ها و رقابت بر سر قفل‌های پایگاه داده، زمان پاسخ کمتر شد. مصرف بالای حافظه و فروش بیش از موجودی را هم برطرف کردم و امکان ردیابی درخواست‌ها را به فرایند خرید اضافه کردم.</p>
+          </details>
         </article>
-        <article class="project project--sync" data-reveal>
-          <div class="project-art">
-            <span class="project-number" aria-hidden="true">۰۲</span>
-            <svg aria-hidden="true" viewBox="0 0 360 144"><use href="../assets/illustrations.svg#sync"></use></svg>
+        <article class="project" data-reveal>
+          <div class="cover">
+            <img src="../assets/inventory.webp" width="1080" height="656" loading="lazy" alt="">
+            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#sync"></use></svg>یکپارچه‌سازی</span>
           </div>
-          <div class="project-copy">
-            <p class="eyebrow project-kind">سازیتو / یکپارچه‌سازی</p>
-            <h3>همگام‌سازی فروشگاه و حسابداری</h3>
-            <p>یکپارچه‌سازی‌هایی ساختم که موجودی، قیمت و دیگر داده‌های کسب‌وکار را بین فروشگاه‌های آنلاین و سیستم‌های حسابداری همگام می‌کنند.</p>
-          </div>
+          <p class="org">سازیتو</p>
+          <h3>یک موجودی و سه نرم‌افزار حسابداری</h3>
+          <p>برای هماهنگ نگه داشتن قیمت و موجودی کالا بین فروشگاه و سه نرم‌افزار حسابداری، ساختاری مشترک طراحی کردم.</p>
+          <details>
+            <summary>جزئیات فنی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <p>راهکاران، سپیدار و محک را به سازیتو متصل کردم. هر اتصال با قالب دادهٔ نرم‌افزار خودش کار می‌کند و فروشگاه تغییرات موجودی و قیمت را به‌طور خودکار دریافت می‌کند.</p>
+          </details>
         </article>
-        <article class="project project--vision" data-reveal>
-          <div class="project-art">
-            <span class="project-number" aria-hidden="true">۰۳</span>
-            <svg aria-hidden="true" viewBox="0 0 360 144"><use href="../assets/illustrations.svg#vision"></use></svg>
+        <article class="project" data-reveal>
+          <div class="cover">
+            <img src="../assets/transit.webp" width="1080" height="656" loading="lazy" alt="">
+            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#ticket"></use></svg>پرداخت</span>
           </div>
-          <div class="project-copy">
-            <p class="eyebrow project-kind">پروژهٔ دانشگاهی / بینایی ماشین</p>
-            <h3>تفسیر کوئری‌های مدل <bdi dir="ltr">DETR</bdi></h3>
-            <p>بررسی کردم که کوئری‌ها در یک مدل تشخیص اشیای مبتنی بر ترنسفورمر چگونه کار می‌کنند. دفترچهٔ پروژه عمومی است.</p>
-            <a class="text-link" href="https://github.com/morteza-shahrabi-farahani/Interpreted-DETR-model">دیدن پروژه در گیت‌هاب<span class="outbound" aria-hidden="true">↗</span></a>
+          <p class="org">هف‌هشتاد (۷۸۰)</p>
+          <h3>از بلیت مترو تا بستهٔ اینترنت</h3>
+          <p>سرویس‌های خرید بلیت و شارژ کارت مترو، پرداخت کرایهٔ تاکسی و خرید شارژ و بستهٔ تلفن همراه را طراحی کردم.</p>
+          <details>
+            <summary>جزئیات فنی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <p>سرویس خرید شارژ رایتل را از <bdi>SOAP</bdi> به <bdi>REST</bdi> منتقل کردم و سرویس بهسا را برای ارتباط با همراه اول ساختم. روی اعتبارسنجی حساب بانکی، استعلام قبض با قبضینو و پرداخت قبض برق با توانیر هم کار کردم.</p>
+          </details>
+        </article>
+        <article class="project" data-reveal>
+          <div class="cover">
+            <img src="../assets/finance.webp" width="1080" height="656" loading="lazy" alt="">
+            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#calendar"></use></svg>نرم‌افزار مالی</span>
           </div>
+          <p class="org">همکاران سیستم</p>
+          <h3>بستن سال مالی</h3>
+          <p>فرایندهای لازم برای پایان یک دورهٔ مالی و شروع دورهٔ بعد را برای تیم‌های حسابداری طراحی کردم.</p>
+          <details>
+            <summary>جزئیات فنی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <p>این کار شامل مدیریت دوره‌های مالی ماهانه و سالانه، عملیات پایان سال و گزارش‌هایی برای شناسایی مانده‌حساب‌های خلاف ماهیت بود.</p>
+          </details>
         </article>
       </div>
+      <div class="repository-links">
+        <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#github"></use></svg>پروژه‌های دیگر در گیت‌هاب</h3>
+        <a href="https://github.com/morteza-shahrabi-farahani/message-broker">واسط پیام با زبان گو<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
+        <a href="https://github.com/morteza-shahrabi-farahani/django-and-flask/tree/main/django-rest">رابط برنامه‌نویسی فیلم‌ها با جنگو<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
+        <a href="https://github.com/morteza-shahrabi-farahani/Turing-machine">شبیه‌ساز ماشین تورینگ<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
+      </div>
     </section>
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading" data-reveal><p class="eyebrow"><span>۰۲ /</span> مسیر شغلی</p><h2 id="experience-title">تجربه کاری</h2></div>
-      <ol class="timeline" role="list">
+
+    <section class="wrap chapter-body career" id="experience" aria-labelledby="experience-title">
+      <div class="career-intro">
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۲</span>تجربهٔ کاری</p>
+        <h2 id="experience-title">مسیر <em>شغلی</em></h2>
+        <p>با کارآموزی فناوری اطلاعات و توسعهٔ وب شروع کردم و بعد سراغ سرویس‌های پرداخت و تجارت الکترونیک با گو رفتم. در این میان مدتی هم در آزمایشگاه بینایی ماشین پژوهش کردم.</p>
+        <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>ابزارهای بک‌اند</h3>
+        <p>گو، <bdi>SQL</bdi>، <bdi>gRPC</bdi>، <bdi>REST</bdi>، پستگرس، ردیس، داکر، پرومتئوس، گرافانا و آشنایی با مبانی صف پیام.</p>
+      </div>
+      <ol class="positions" role="list">
         <li data-reveal>
-          <p class="date">ژانویهٔ ۲۰۲۴ تا امروز</p>
-          <div><h3>مهندس نرم‌افزار</h3><p class="company">سازیتو</p><p>فرایندهای تجارت الکترونیک، پایداری در کمپین‌های فروش و یکپارچه‌سازی حسابداری.</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/sazito.webp">
+          <div>
+            <h3>سازیتو</h3>
+            <p class="position">مهندس نرم‌افزار</p>
+            <p>روی بهبود عملکرد فروشگاه‌ها، فرایند خرید و اتصال به نرم‌افزارهای حسابداری کار می‌کنم.</p>
+          </div>
+          <span class="date">دی ۱۴۰۳ تا امروز</span>
         </li>
         <li data-reveal>
-          <p class="date">نوامبر ۲۰۲۳ تا نوامبر ۲۰۲۴</p>
-          <div><h3>توسعه‌دهنده بک‌اند</h3><p class="company">همکاران سیستم</p><p>طراحی مدیریت دوره‌های مالی، عملیات بستن سال مالی و گزارش‌های مغایرت.</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/system-group.webp">
+          <div>
+            <h3>همکاران سیستم</h3>
+            <p class="position">توسعه‌دهندهٔ بک‌اند</p>
+            <p>امکانات مدیریت دوره‌های مالی و گزارش‌گیری را با زبان گو پیاده‌سازی کردم.</p>
+          </div>
+          <span class="date">آبان ۱۴۰۲ تا آذر ۱۴۰۳</span>
         </li>
         <li data-reveal>
-          <p class="date">آوریل ۲۰۲۳ تا اکتبر ۲۰۲۳</p>
-          <div><h3>دستیار پژوهشی هوش مصنوعی</h3><p class="company">دانشگاه علم و صنعت ایران</p><p>پژوهش در بینایی ماشین زیر نظر دکتر محمدرضا محمدی.</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/vision.webp">
+          <div>
+            <h3>آزمایشگاه بینایی ماشین علم و صنعت</h3>
+            <p class="position">دستیار پژوهشی هوش مصنوعی</p>
+            <p>زیر نظر دکتر محمدرضا محمدی روی تشخیص اشیا با مدل‌های مبتنی بر ترنسفورمر پژوهش کردم.</p>
+          </div>
+          <span class="date">فروردین تا شهریور ۱۴۰۲</span>
         </li>
         <li data-reveal>
-          <p class="date">مهٔ ۲۰۲۲ تا آوریل ۲۰۲۳</p>
-          <div><h3>توسعه‌دهنده بک‌اند</h3><p class="company">هف‌هشتاد (۷۸۰)</p><p>توسعهٔ یکپارچه‌سازی‌های پرداخت و مخابراتی، از جمله مهاجرت سرویس رایتل از <bdi dir="ltr">SOAP</bdi> به <bdi dir="ltr">REST</bdi>.</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/780.webp">
+          <div>
+            <h3>هف‌هشتاد (۷۸۰)</h3>
+            <p class="position">توسعه‌دهندهٔ بک‌اند</p>
+            <p>سرویس‌های مخابراتی، حمل‌ونقل و پرداخت قبوض را با گو توسعه دادم.</p>
+          </div>
+          <span class="date">اردیبهشت ۱۴۰۱ تا فروردین ۱۴۰۲</span>
         </li>
         <li data-reveal>
-          <p class="date">نوامبر ۲۰۲۱ تا فوریهٔ ۲۰۲۲</p>
-          <div><h3>کارآموز توسعه بک‌اند</h3><p class="company">پیام‌رسان بله</p></div>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/bale.webp">
+          <div>
+            <h3>پیام‌رسان بله</h3>
+            <p class="position">کارآموز بک‌اند</p>
+            <p>برخی از مشکلات بک‌اند پیام‌رسان بانکی بله را با گو رفع کردم.</p>
+          </div>
+          <span class="date">آبان تا دی ۱۴۰۰</span>
+        </li>
+        <li data-reveal>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/roshan.webp">
+          <div>
+            <h3>روشن</h3>
+            <p class="position">کارآموز یادگیری ماشین</p>
+          </div>
+          <span class="date">تابستان ۱۴۰۰</span>
+        </li>
+        <li data-reveal>
+          <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/uplance.webp">
+          <div>
+            <h3>آپلنس</h3>
+            <p class="position">توسعه‌دهندهٔ وب</p>
+            <p>در پروژه‌های فریلنسری وب، هم روی فرانت‌اند و هم روی بک‌اند با جنگو کار کردم.</p>
+          </div>
+          <span class="date">تیر تا اسفند ۱۳۹۹</span>
+        </li>
+        <li data-reveal>
+          <span class="mark"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#study"></use></svg></span>
+          <div>
+            <h3>مبنا</h3>
+            <p class="position">کارآموز فناوری اطلاعات</p>
+          </div>
+          <span class="date">تابستان ۱۳۹۸</span>
         </li>
       </ol>
     </section>
-    <section class="section education" id="education" aria-labelledby="education-title">
-      <div class="section-heading" data-reveal><p class="eyebrow"><span>۰۳ /</span> تحصیلات</p><h2 id="education-title">تحصیلات</h2></div>
-      <ul class="education-grid" role="list">
-        <li data-reveal><span aria-hidden="true">۰۱</span><div><h3>کارشناسی ارشد بیوانفورماتیک</h3><p>دانشگاه صنعتی شریف</p></div></li>
-        <li data-reveal><span aria-hidden="true">۰۲</span><div><h3>کارشناسی مهندسی کامپیوتر</h3><p>دانشگاه علم و صنعت ایران</p></div></li>
-      </ul>
+
+    <section class="night research" id="research" aria-labelledby="research-title">
+      <div class="wrap chapter-body split">
+        <div class="research-copy" data-reveal>
+          <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۳</span>پژوهش</p>
+          <h2 id="research-title"><em><bdi>DETR</bdi></em> چه می‌بیند؟</h2>
+          <p>در پروژهٔ کارشناسی‌ام به سراغ «کوئری‌های شیء» رفتم؛ بخش‌هایی از مدل ترنسفورمر که به پیدا کردن اشیا در تصویر کمک می‌کنند. با همکارانم بررسی کردیم کدام کوئری‌ها بیشتر فعال می‌شوند و اشیا را در کجای تصویر پیدا می‌کنند.</p>
+          <p>در آزمایش ما، با حذف ۱۰ درصد از کم‌فعال‌ترین کوئری‌ها، زمان اعتبارسنجی از ۹۷۸ به ۹۴۶ ثانیه رسید. میانگین دقت هم اندکی کاهش یافت و از ۰٫۴۲۱ به ۰٫۴۱۹ رسید.</p>
+          <div class="actions">
+            <a class="pill primary" href="https://www.researchsquare.com/article/rs-5659752/v1">خواندن پیش‌چاپ<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
+            <a class="pill outline" href="https://github.com/morteza-shahrabi-farahani/Interpreted-DETR-model"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#github"></use></svg>دیدن نوت‌بوک</a>
+          </div>
+        </div>
+        <div class="figure-panel" data-reveal>
+          <fieldset class="queries">
+            <legend>مقایسهٔ کوئری‌های شیء</legend>
+            <input type="radio" name="query" id="query-72" value="72" aria-controls="plot-72" checked>
+            <label for="query-72">کوئری ۷۲</label>
+            <input type="radio" name="query" id="query-65" value="65" aria-controls="plot-65">
+            <label for="query-65">کوئری ۶۵</label>
+            <figure id="plot-72">
+              <img src="../assets/query-72.webp" alt="مختصات مرکز اشیای تشخیص‌داده‌شده با کوئری ۷۲، متمرکز در میانهٔ تصویر." width="1382" height="1035" loading="lazy">
+              <figcaption>کوئری ۷۲ بارها فعال شد. مرکز اشیایی که پیدا کرد بیشتر در میانهٔ تصویر قرار داشت.</figcaption>
+            </figure>
+            <figure id="plot-65">
+              <img src="../assets/query-65.webp" alt="مختصات پراکندهٔ مرکز اشیای تشخیص‌داده‌شده با کوئری ۶۵." width="1400" height="1035" loading="lazy">
+              <figcaption>کوئری ۶۵ خیلی کمتر فعال شد. محل اشیایی که پیدا کرد الگوی مشخصی ندارد.</figcaption>
+            </figure>
+          </fieldset>
+          <p class="credit">شکل‌های ۶ و ۷ با تغییر رنگ، از <a href="https://www.researchsquare.com/article/rs-5659752/v1">شهرابی فراهانی و همکاران (۲۰۲۴)</a> · <a href="https://creativecommons.org/licenses/by/4.0/"><bdi>CC BY 4.0</bdi></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap chapter-body" id="education" aria-labelledby="education-title">
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۴</span>تحصیلات</p>
+      <h2 id="education-title">تحصیلات و <em>آموزش</em></h2>
+      <div class="education split">
+        <div data-reveal>
+          <ul class="degrees" role="list">
+            <li>
+              <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/sharif.webp">
+              <div><h3>کارشناسی ارشد بیوانفورماتیک</h3><p>دانشگاه صنعتی شریف</p><p>معدل ۱۸٫۸۷ از ۲۰</p></div>
+            </li>
+            <li>
+              <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/iust.webp">
+              <div><h3>کارشناسی مهندسی کامپیوتر</h3><p>دانشگاه علم و صنعت ایران</p><p>معدل ۱۸٫۰۳ از ۲۰</p></div>
+            </li>
+            <li>
+              <span class="mark"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#book"></use></svg></span>
+              <div><h3>دیپلم ریاضی و فیزیک</h3><p>دبیرستان انرژی اتمی تهران</p><p>معدل ۱۹٫۶۰ از ۲۰</p></div>
+            </li>
+          </ul>
+          <figure class="teaching">
+            <img src="../assets/lecture.webp" alt="" loading="lazy" width="1080" height="656">
+            <figcaption>دستیار آموزشی <strong>۱۴ درس</strong> در دو دانشگاه بوده‌ام.</figcaption>
+          </figure>
+        </div>
+        <div class="background" data-reveal>
+          <details open>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#cap"></use></svg>دستیاری آموزشی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <p><strong>دانشگاه شریف:</strong> یادگیری ماشین، یادگیری عمیق و پردازش زبان طبیعی.</p>
+            <p><strong>دانشگاه علم و صنعت:</strong> سرپرست دستیاران آموزشی درس طراحی پایگاه داده‌ها بودم. در درس‌های مبانی برنامه‌نویسی، برنامه‌نویسی پیشرفته، ریاضیات گسسته، ساختمان داده، طراحی الگوریتم، تحلیل و طراحی سیستم‌ها، مهندسی نرم‌افزار، هوش مصنوعی، هوش محاسباتی و بینایی ماشین هم دستیاری کردم.</p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#people"></use></svg>فعالیت‌های دانشجویی و مسئولیت‌ها<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <p>سردبیر نشریهٔ مهندسی کامپیوتر «تورینگ» در دانشگاه علم و صنعت و مسئول برگزاری اولین دورهٔ سزا کالج، بوت‌کمپ فرانت‌اند و بک‌اند، بودم.</p>
+            <p>مسئول فنی اولین مسابقهٔ یادگیری ماشین علم و صنعت بودم و در توسعهٔ بک‌اند مسابقهٔ وبلوپرز شریف با جنگو مشارکت داشتم. پشتیبانی آموزشی دانشجویان ورودی جدید هم بخشی از فعالیت‌هایم بود.</p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#medal"></use></svg>افتخارات<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <p>رتبهٔ ۳۴۲ کنکور سراسری ریاضی و فیزیک در سال ۱۳۹۸ و مدال نقرهٔ مسابقات کشوری ریاضی <bdi>WMTC</bdi> را کسب کردم.</p>
+            <p>در مسابقات روبوکاپ منطقهٔ ۱۴ مقام اول را کسب کردم و مرحلهٔ اول المپیادهای نجوم و فیزیک را هم گذراندم.</p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#book"></use></svg>دوره‌های تخصصی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <p>جعبه‌ابزار الگوریتم‌ها؛ دانشگاه کالیفرنیا سن‌دیگو و <bdi>HSE</bdi></p>
+            <p>یادگیری ماشین در پایتون با <bdi>scikit-learn</bdi>؛ اینریا</p>
+            <p>دوره‌های تخصصی یادگیری ماشین و یادگیری عمیق؛ اندرو اِن‌جی</p>
+            <p>پردازش زبان طبیعی با یادگیری عمیق؛ دانشگاه استنفورد</p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#language"></use></svg>زبان‌ها<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <p>فارسی زبان مادری من است. نمرهٔ کل آیلتس انگلیسی‌ام <strong>۷٫۵</strong> است.</p>
+            <p>شنیداری ۸٫۵ · خواندن ۸٫۵ · نوشتن ۷ · مکالمه ۶٫۵</p>
+          </details>
+        </div>
+      </div>
     </section>
   </main>
-  <footer class="shell" id="contact" aria-labelledby="contact-title">
-    <div class="contact-panel" data-reveal>
-      <p class="eyebrow"><span>۰۴ /</span> تماس</p>
-      <h2 id="contact-title">دربارهٔ بک‌اند گفت‌وگو کنیم.</h2>
-      <p>در لینکدین به من پیام بدهید یا کدهای عمومی‌ام را در گیت‌هاب ببینید.</p>
-      <div class="actions">
-        <a class="button primary" href="https://www.linkedin.com/in/morteza-shahrabi-farahani-70b618201/"><bdi lang="en" dir="ltr">LinkedIn</bdi><span class="outbound" aria-hidden="true">↗</span></a>
-        <a class="button secondary" href="https://github.com/morteza-shahrabi-farahani"><bdi lang="en" dir="ltr">GitHub</bdi><span class="outbound" aria-hidden="true">↗</span></a>
+
+  <footer class="night" id="contact" aria-labelledby="contact-title">
+    <div class="sky" aria-hidden="true"><i></i></div>
+    <div class="wrap">
+      <div class="outro" data-reveal>
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۵</span>تماس</p>
+        <h2 id="contact-title">در <em>ارتباط باشیم.</em></h2>
+        <p>برای همکاری مهندسی، پژوهش یا گفت‌وگو دربارهٔ گو، در لینکدین به من پیام بدهید.</p>
+        <div class="profile-links">
+          <a href="https://www.linkedin.com/in/morteza-shahrabi-farahani-70b618201/" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#linkedin"></use></svg>LinkedIn<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
+          <a href="https://github.com/morteza-shahrabi-farahani" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#github"></use></svg>GitHub<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
+          <a href="https://codeforces.com/profile/mortezaShahrabiFarahani" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#codeforces"></use></svg>Codeforces<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
+        </div>
+      </div>
+      <div class="colophon">
+        <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>مرتضی شهرابی فراهانی</span>
+        <a href="#top">بازگشت به بالا<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#up"></use></svg></a>
       </div>
     </div>
-    <div class="footer-row"><p>مرتضی شهرابی فراهانی</p><a href="#top">بازگشت به بالا <span aria-hidden="true">↑</span></a></div>
   </footer>
 </body>
 </html>
