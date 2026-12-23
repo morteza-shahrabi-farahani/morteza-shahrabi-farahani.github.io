@@ -96,24 +96,22 @@
       <h2 id="projects-title">Selected <em>work</em></h2>
       <div class="projects">
         <article class="project" data-reveal>
-          <div class="cover">
-            <img src="./assets/retail.webp" width="1080" height="656" loading="lazy" alt="">
-            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#bag"></use></svg>E-commerce</span>
-          </div>
-          <p class="org">Sazito</p>
-          <h3>Checkout on Black Friday</h3>
-          <p>I rebuilt the path from cart to payment for SnappPay’s Black Friday and the Nowruz sales rush.</p>
+          <svg class="cover" viewBox="0 0 640 300" role="img" aria-label="Illustration of a checkout traffic spike and the servers handling it.">
+            <use class="packet" href="./assets/cluster.svg#checkout"></use>
+          </svg>
+          <p class="org">Sazito<span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#bag"></use></svg>E-commerce</span></p>
+          <h3>Scaling checkout for Black Friday</h3>
+          <p>I redesigned the path from cart to payment to keep checkout fast and prevent overselling during Black Friday and Nowruz sales.</p>
           <details>
             <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Performance under load<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
-            <p>I reworked store settings, carts, invoicing, shipping, and payments. Fewer database calls and less lock contention brought response times down. I also addressed memory spikes and overselling, and added tracing to follow a purchase across services.</p>
+            <p>I reduced database calls and lock contention across carts, invoicing, shipping, and payments. I also addressed memory spikes and added tracing to follow a purchase across services.</p>
           </details>
         </article>
         <article class="project" data-reveal>
-          <div class="cover">
-            <img src="./assets/inventory.webp" width="1080" height="656" loading="lazy" alt="">
-            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#sync"></use></svg>Integrations</span>
-          </div>
-          <p class="org">Sazito</p>
+          <svg class="cover" viewBox="0 0 640 300" role="img" aria-label="Three accounting connectors send stock updates for the same product.">
+            <use class="packet" href="./assets/cluster.svg#inventory"></use>
+          </svg>
+          <p class="org">Sazito<span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#sync"></use></svg>Integrations</span></p>
           <h3>One inventory, three connectors</h3>
           <p>I built a shared way to sync prices and stock between online shops and three accounting products.</p>
           <details>
@@ -122,29 +120,27 @@
           </details>
         </article>
         <article class="project" data-reveal>
-          <div class="cover">
-            <img src="./assets/transit.webp" width="1080" height="656" loading="lazy" alt="">
-            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#ticket"></use></svg>Payments</span>
-          </div>
-          <p class="org">Hafhashtad (780)</p>
-          <h3>From metro tickets to mobile data</h3>
-          <p>I designed services for metro tickets, travel card top-ups, taxi fares, and mobile purchases.</p>
+          <svg class="cover" viewBox="0 0 640 300" role="img" aria-label="A mobile app exchanges data with a provider API through 780’s service, which keeps a local transaction record.">
+            <use class="packet" href="./assets/cluster.svg#providers"></use>
+          </svg>
+          <p class="org">Hafhashtad (780)<span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#link"></use></svg>Provider APIs</span></p>
+          <h3>Connecting users to external services</h3>
+          <p>I connected the 780 app to third-party providers for metro tickets, mobile top-ups, and bill payments. I designed the system to keep transaction records in our own database.</p>
           <details>
-            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>From SOAP to REST<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
-            <p>I moved Rightel’s top-up service from SOAP to REST and built Behsa for Hamrah-e Aval. I also worked on account validation, Ghabzino bill inquiries, and electricity payments through Tavanir.</p>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Provider APIs and local records<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>I mapped user requests to each provider’s API and used the responses to update local records. I migrated Rightel top-ups from SOAP to REST, built the Behsa integration for Hamrah-e Aval, and connected Ghabzino bill inquiries and Tavanir payments.</p>
           </details>
         </article>
         <article class="project" data-reveal>
-          <div class="cover">
-            <img src="./assets/finance.webp" width="1080" height="656" loading="lazy" alt="">
-            <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#calendar"></use></svg>Financial software</span>
-          </div>
-          <p class="org">System Group</p>
-          <h3>Closing the books</h3>
-          <p>I designed the workflows that move accounting teams from one financial period to the next.</p>
+          <svg class="cover" viewBox="0 0 640 300" role="img" aria-label="A balance and a check mark illustrate debit and credit checks in the ERP.">
+            <use class="packet" href="./assets/cluster.svg#accounting"></use>
+          </svg>
+          <p class="org">System Group<span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#ledger"></use></svg>ERP</span></p>
+          <h3>Accounting rules for an ERP system</h3>
+          <p>I designed accounting workflows for System Group’s ERP, translating the rules for closing financial periods and checking account balances into Go code.</p>
           <details>
-            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Period and balance checks<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
-            <p>The work covered monthly and annual periods, year-end closing, and reports that flag accounts whose balance is on the wrong side of the ledger.</p>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Closing periods and checking balances<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>A credit balance can be normal for one account and a warning sign for another. I built reports that flag balances on the wrong side of the ledger and designed the steps accountants follow at month-end and year-end.</p>
           </details>
         </article>
       </div>
@@ -187,8 +183,8 @@
           <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/system-group.webp">
           <div>
             <h3>System Group</h3>
-            <p class="position">Backend Developer</p>
-            <p>I built financial period and reporting features in Go.</p>
+            <p class="position">Backend Developer · ERP accounting</p>
+            <p>I implemented accounting rules in Go for the company’s ERP, including period closing and reports that flag unexpected debit or credit balances.</p>
           </div>
           <span class="date">Nov 2023 – Nov 2024</span>
         </li>
@@ -205,8 +201,8 @@
           <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/780.webp">
           <div>
             <h3>Hafhashtad (780)</h3>
-            <p class="position">Backend Developer</p>
-            <p>I developed Go services for telecom, transit, and bill payments.</p>
+            <p class="position">Backend Developer · Provider integrations</p>
+            <p>I built Go services that routed user requests to third-party APIs and kept transaction histories up to date in 780’s own database.</p>
           </div>
           <span class="date">May 2022 – Apr 2023</span>
         </li>

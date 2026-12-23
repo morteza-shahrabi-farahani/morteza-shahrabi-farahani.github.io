@@ -94,7 +94,7 @@ if ('IntersectionObserver' in window) {
   const scenery = new IntersectionObserver(entries => {
     for (const entry of entries) entry.target.classList.toggle('outside', !entry.isIntersecting);
   });
-  document.querySelectorAll('.hero, footer').forEach(item => scenery.observe(item));
+  document.querySelectorAll('.hero, .cover, .positions, footer').forEach(item => scenery.observe(item));
 }
 
 let activeLink;

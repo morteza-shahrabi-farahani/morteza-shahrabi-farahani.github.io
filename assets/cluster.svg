@@ -110,4 +110,230 @@
       <path d="m0-27 39 19L0 11-39-8Z"/><path d="M-39 6 0 25 39 6" stroke-linecap="round"/>
     </g>
   </g>
+
+  <!-- Project panels share the server materials and use a 640 × 300 viewport. -->
+  <defs>
+    <linearGradient id="violet-edge">
+      <stop stop-color="#9d9aff"/><stop offset=".18" stop-color="#5754bc"/>
+      <stop offset=".5" stop-color="#8378f7"/><stop offset=".55" stop-color="#46429e"/>
+      <stop offset=".92" stop-color="#222158"/><stop offset="1" stop-color="#8378e9"/>
+    </linearGradient>
+    <radialGradient id="violet-light">
+      <stop stop-color="#8060ff" stop-opacity=".46"/><stop offset="1" stop-color="#694aff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="circuit" stroke-dashoffset="0">
+      <g transform="translate(0 -78)" mask="url(#fade)">
+        <rect width="640" height="456" fill="url(#mesh)" opacity=".72"/>
+      </g>
+      <g fill="none" stroke="#598cae" stroke-width="1.25" opacity=".58">
+        <path d="M0 92 48 68 78 83 178 33M437 36l47 23 54-27 56 28 46-23M0 264l64-32 75 37 36-18M640 205l-86 43-38-19-77 38"/>
+        <path d="M0 107l48-24 30 15 68-34m330 216 40-20 38 19 86-43M300 24l48 24 48-24M0 175l51 26 61-30" stroke-dasharray="4 5"/>
+        <g fill="#081627" stroke="#a3c4e2" stroke-width="2">
+          <circle cx="178" cy="33" r="3"/><circle cx="437" cy="36" r="3"/>
+          <circle cx="175" cy="251" r="3"/><circle cx="439" cy="267" r="3"/>
+        </g>
+      </g>
+    </g>
+    <g id="dock" color="#62f8df">
+      <ellipse rx="196" ry="116" fill="url(#light)"/>
+      <use href="#tile" y="24" fill="#051120" stroke="#58adbe" stroke-width="2"/>
+      <use href="#rack"/>
+      <use href="#tile" transform="scale(.86)" fill="#0c2537" stroke="currentColor" stroke-width="2"/>
+    </g>
+    <g id="socket" color="#b1a3ff">
+      <ellipse rx="194" ry="97" fill="url(#violet-light)"/>
+      <use href="#tile" y="47" fill="#101321" stroke="#8374d5" stroke-width="2"/>
+      <use href="#rack" y="22"/>
+      <use href="#rim" fill="url(#violet-edge)" stroke="#b6a2ff"/>
+      <use href="#tile" fill="url(#indigo)" stroke="#e0e0ff" stroke-width="3"/>
+      <use href="#tile" transform="scale(.87)" fill="none" stroke="#e8e8ff" stroke-width="2" opacity=".6"/>
+    </g>
+    <g id="junction">
+      <circle r="13" fill="#28f8cb" opacity=".17"/>
+      <circle r="6" fill="#073948" stroke="#71ffe0" stroke-width="2.4"/>
+      <circle r="2" fill="#eaffff"/>
+    </g>
+
+    <!-- A schematic load curve, not measured request counts. -->
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#36ffe0" stop-opacity=".46"/><stop offset="1" stop-color="#36ffe0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bar" x2="0" y2="1">
+      <stop stop-color="#a19aff"/><stop offset="1" stop-color="#413bb3" stop-opacity=".36"/>
+    </linearGradient>
+    <g id="column">
+      <path d="M-14 0H14V100H-14Z" fill="url(#bar)"/>
+      <path d="M4 0H14V100H4Z" fill="#201654" opacity=".38"/>
+      <path d="M-14 0H14" stroke="#dedcff" stroke-width="2"/>
+    </g>
+    <path id="traffic" d="M46 224 80 206 108 212 144 168 174 181 208 141 236 151 259 108 278 121 316 52 343 96 367 82 398 133"/>
+  </defs>
+  <g id="checkout">
+    <use href="#circuit" opacity=".44"/>
+    <ellipse cx="198" cy="190" rx="239" ry="134" fill="url(#violet-light)" opacity=".58"/>
+    <g fill="none" stroke="#5784a5" stroke-linecap="round">
+      <path d="M39 54H401M39 102H401M39 150H401M39 198H401M80 54V246M144 54V246M208 54V246M272 54V246M336 54V246M400 54V246" stroke-dasharray="4 6" stroke-dashoffset="0" opacity=".5"/>
+      <path d="M32 44 39 36 46 44M39 36V246H414M406 239l8 7-8 7M31 54h8M31 102h8M31 150h8M31 198h8M80 246v7m64-7v7m64-7v7m64-7v7m64-7v7m64-7v7" stroke-width="2"/>
+    </g>
+    <path d="M46 224 80 206 108 212 144 168 174 181 208 141 236 151 259 108 278 121 316 52 343 96 367 82 398 133V246H46Z" fill="url(#area)"/>
+    <use href="#column" transform="translate(80 220) scale(1 .26)"/>
+    <use href="#column" transform="translate(127 207) scale(1 .39)"/>
+    <use href="#column" transform="translate(174 194) scale(1 .52)"/>
+    <use href="#column" transform="translate(221 167) scale(1 .79)"/>
+    <use href="#column" transform="translate(268 140) scale(1 1.06)"/>
+    <use href="#column" transform="translate(315 87) scale(1 1.59)"/>
+    <use href="#column" transform="translate(362 116) scale(1 1.3)"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#traffic" stroke="#39ebd5" stroke-width="14" opacity=".12"/>
+      <use href="#traffic" stroke="#48f8d5" stroke-width="4"/>
+      <use href="#traffic" stroke="#efffff" stroke-width="5" stroke-dasharray="18 102"/>
+      <circle cx="316" cy="52" r="18" stroke="#6af9d8" opacity=".48" stroke-width="2"/>
+    </g>
+    <use href="#junction" x="316" y="52"/>
+    <g transform="translate(514 89) scale(.8)" color="#6cfde1">
+      <use href="#dock" y="132"/>
+      <use href="#rack" y="104"/>
+      <use href="#rack" y="76"/>
+      <use href="#rack" y="48"/>
+      <use href="#rack" y="20"/>
+      <use href="#rim" fill="url(#edge)" stroke="#76ead4"/>
+      <use href="#tile" fill="url(#glass)" stroke="#deffff" stroke-width="2"/>
+      <use href="#tile" transform="scale(.86)" fill="none" stroke="white" opacity=".6"/>
+      <g fill="none" stroke="#06394c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-43-23h13l11 34h43M-26-13h60L26 3H-21"/>
+        <path d="M-15 22h1m31 0h1" stroke-width="10"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Three accounting feeds converge on one stock item. -->
+  <defs>
+    <path id="feeds" d="M496 68H406L323 155H193M496 155H323M496 242H406L323 155"/>
+  </defs>
+  <g id="inventory">
+    <use href="#circuit"/>
+    <g fill="none" stroke="#50ecd4" stroke-linejoin="round">
+      <use href="#feeds" stroke-width="13" opacity=".12"/>
+      <use href="#feeds" stroke-width="2.5" opacity=".7"/>
+      <use href="#feeds" stroke="#ccfff9" stroke-width="4" stroke-dasharray="17 103" stroke-linecap="round"/>
+    </g>
+    <use href="#junction" x="323" y="155"/>
+    <use href="#dock" transform="translate(163 186)"/>
+    <g transform="translate(163 48)" stroke-linejoin="round">
+      <path d="M0 0 84 42 0 84-84 42Z" fill="url(#glass)" stroke="#c2fff7" stroke-width="2.5"/>
+      <path d="M-84 42 0 84V177L-84 135Z" fill="#1eafaa" stroke="#81fdec" stroke-width="2.5"/>
+      <path d="M84 42 0 84V177L84 135Z" fill="#106675" stroke="#64ebdb" stroke-width="2.5"/>
+      <path d="M-52 16 32 58 52 48-32 6Z" fill="#0d5666"/>
+      <path d="M32 58 52 48V82L42 80 32 92Z" fill="#0c374a"/>
+      <g transform="matrix(1 .5 0 1 -70 89)">
+        <rect width="49" height="36" rx="4" fill="#cbfff6"/>
+        <path d="M6 6V23M10 6V23M19 6V23M31 6V23M35 6V23M42 6V23M6 29H42" stroke="#0a3947" stroke-width="2"/>
+        <path d="M14 6V23M25 6V23M39 6V23" stroke="#0a3947" stroke-width="4"/>
+      </g>
+      <path d="M47 135v-24m-6 10 6-10 6 4m13 11v-24m-6 10 6-10 6 4m-31 38 32-16" fill="none" stroke="#60e1d2" stroke-width="3"/>
+    </g>
+    <g transform="translate(490 50) scale(.49)">
+      <use href="#socket"/>
+      <path d="M-19-17-40 0-19 17M19-17 40 0 19 17M8-22-8 22" stroke="#202057" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <g transform="translate(490 137) scale(.49)">
+      <use href="#socket"/>
+      <path d="M-39-15H17L7-25M39 15H-17L-7 25M-24 0H24" stroke="#202057" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <g transform="translate(490 224) scale(.49)">
+      <use href="#socket"/>
+      <path d="M-34-18 2-1 35-18M-34 0 2 17 35 0" transform="translate(0 1)" stroke="#202057" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+  </g>
+
+  <!-- The device and external API exchange requests through a service with local storage. -->
+  <defs>
+    <path id="exchange" d="M105 150H197L231 117H409L443 150H530M530 171H443L409 204H231L197 171H105"/>
+    <g id="disk">
+      <path d="M-57 0V25A57 19 0 0 0 57 25V0Z" fill="url(#metal)" stroke="#58c2d1" stroke-width="2"/>
+      <ellipse rx="57" ry="19" fill="url(#lid)" stroke="#53efdc" stroke-width="2"/>
+      <path d="M-44 25l2 1m8 3 2 1m8 1 2 1" stroke="#78ffe1" stroke-linecap="round" stroke-width="4"/>
+    </g>
+    <path id="cloud" d="M-58 45C-104 45-105-24-58-27C-44-92 45-86 54-25C106-26 108 45 60 45Z"/>
+  </defs>
+  <g id="providers">
+    <use href="#circuit"/>
+    <g fill="none" stroke-linejoin="round">
+      <use href="#exchange" stroke="#4eefd9" stroke-width="12" opacity=".1"/>
+      <use href="#exchange" stroke="#5fe4da" stroke-width="2" opacity=".65"/>
+      <use href="#exchange" stroke="#a8fff6" stroke-width="4" stroke-dasharray="16 104" stroke-linecap="round"/>
+    </g>
+    <use href="#junction" x="197" y="150"/>
+    <use href="#junction" x="443" y="171"/>
+    <use href="#dock" transform="translate(110 205) scale(.74)"/>
+    <g transform="matrix(1 -.22 0 1 57 69)">
+      <rect x="9" y="3" width="104" height="168" rx="18" fill="url(#edge)" stroke="#7ee1d5" stroke-width="2"/>
+      <rect width="104" height="168" rx="18" fill="#102c41" stroke="#a1fff1" stroke-width="2"/>
+      <rect x="6" y="6" width="92" height="156" rx="13" fill="#091a2b" stroke="#45889b"/>
+      <path d="M41 14H63M36 153H68" stroke="#90d5db" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="52" cy="61" r="30" fill="url(#glass)"/>
+      <circle cx="52" cy="53" r="10" fill="#12364a"/>
+      <path d="M33 78C33 60 71 60 71 78Q52 94 33 78" fill="#12364a"/>
+      <path d="M23 104H81M32 114H72" stroke="#adcce7" stroke-width="4" stroke-linecap="round"/>
+      <rect x="23" y="127" width="58" height="12" rx="6" fill="#65f8d6"/>
+    </g>
+    <use href="#dock" transform="translate(320 175) scale(.72)"/>
+    <g transform="translate(320 89)">
+      <use href="#disk" y="60"/>
+      <use href="#disk" y="30"/>
+      <use href="#disk"/>
+      <ellipse rx="57" ry="19" fill="url(#glass)" stroke="#b6fff1" stroke-width="2"/>
+      <ellipse rx="46" ry="13" fill="none" stroke="white" opacity=".64"/>
+    </g>
+    <g transform="translate(516 128)">
+      <ellipse rx="144" ry="128" fill="url(#violet-light)"/>
+      <ellipse cy="84" rx="77" ry="20" fill="#806bff" opacity=".19"/>
+      <ellipse cy="84" rx="59" ry="14" stroke="#9785ff" stroke-width="2" fill="none"/>
+      <use href="#cloud" y="13" fill="url(#violet-edge)" stroke="#9e8fff" stroke-width="2"/>
+      <use href="#cloud" fill="url(#indigo)" stroke="#dfd8ff" stroke-width="2.5"/>
+      <path d="M-20-19-42-2-20 15M20-19 42-2 20 15M8-25-8 21" fill="none" stroke="#211f58" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Ledger checks: balanced trays and a validated entry. -->
+  <defs>
+    <g id="coin">
+      <path d="M-41 0V10A41 11 0 0 0 41 10V0Z" fill="currentColor"/>
+      <path d="M-41 0V10A41 11 0 0 0 41 10V0Z" fill="url(#metal)" opacity=".68"/>
+      <ellipse rx="41" ry="11" fill="currentColor" stroke="#deffff" stroke-width="1.6"/>
+      <ellipse rx="31" ry="7" fill="#18285c" opacity=".3"/>
+    </g>
+    <g id="pan">
+      <path d="M-77 112 0 0 77 112" fill="none" stroke="currentColor" stroke-width="2.8"/>
+      <circle r="7" fill="#0c172d" stroke="currentColor" stroke-width="4"/>
+      <ellipse cy="137" rx="91" ry="20" fill="currentColor" opacity=".1"/>
+      <ellipse cy="112" rx="77" ry="17" fill="#112a43" stroke="currentColor" stroke-width="2"/>
+      <use href="#coin" y="95"/>
+      <use href="#coin" y="81"/>
+      <use href="#coin" y="67"/>
+      <path d="M-77 112C-60 131 60 131 77 112 61 158-61 158-77 112Z" fill="url(#metal)" stroke="currentColor" stroke-width="2.5"/>
+    </g>
+    <path id="checks" d="M0 205 79 246 135 218 187 244 275 200M640 205 561 246 505 218 453 244 365 200M135 71H505"/>
+  </defs>
+  <g id="accounting">
+    <use href="#circuit"/>
+    <ellipse cx="135" cy="149" rx="122" ry="109" fill="url(#light)" opacity=".62"/>
+    <ellipse cx="505" cy="149" rx="122" ry="109" fill="url(#violet-light)" opacity=".72"/>
+    <g fill="none" stroke-linejoin="round">
+      <use href="#checks" stroke="#49f9df" stroke-width="12" opacity=".1"/>
+      <use href="#checks" stroke="#48b3b0" stroke-width="2"/>
+      <path d="M135 71H505" stroke="#6de6d8" stroke-width="4" stroke-linecap="round"/>
+      <use href="#checks" stroke="#d4fff8" stroke-width="4" stroke-dasharray="16 104" stroke-linecap="round"/>
+    </g>
+    <use href="#junction" x="135" y="218"/>
+    <use href="#junction" x="505" y="218"/>
+    <use href="#pan" x="135" y="71" color="#5cf1da"/>
+    <use href="#pan" x="505" y="71" color="#a8a2ff"/>
+    <use href="#dock" transform="translate(320 211) scale(.82)"/>
+    <path d="M307 210 313 47 320 33 327 47 333 210Q320 220 307 210Z" fill="url(#edge)" stroke="#abfff2" stroke-width="2"/>
+    <circle cx="320" cy="71" r="16" stroke="#acfff2" stroke-width="3" fill="url(#lid)"/>
+    <circle cx="320" cy="71" r="7" fill="url(#glass)"/>
+    <path d="M320 99 365 114V145Q365 179 320 201 275 179 275 145V114Z" fill="url(#glass)" stroke="#dff" stroke-width="2"/>
+    <path d="M299 146 313 160 341 131" stroke="#07374b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  </g>
 </svg>
