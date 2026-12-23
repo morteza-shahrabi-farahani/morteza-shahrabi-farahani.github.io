@@ -38,17 +38,17 @@ window.addEventListener('hashchange', syncLanguageLink);
 
 const motion = header.querySelector('.motion-control');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-const portrait = document.querySelector('.portrait');
-const satellites = portrait.querySelector('.satellites');
-function moveSatellites(event) {
+const techVisual = document.querySelector('.tech-visual');
+const signalLayer = techVisual.querySelector('.signal-layer');
+function moveTech(event) {
   if (event.pointerType !== 'mouse') return;
-  const bounds = portrait.getBoundingClientRect();
-  satellites.style.setProperty('--dx', ((event.clientX - bounds.left) / bounds.width - .5) * 26 + 'px');
-  satellites.style.setProperty('--dy', ((event.clientY - bounds.top) / bounds.height - .5) * 26 + 'px');
+  const bounds = techVisual.getBoundingClientRect();
+  signalLayer.style.setProperty('--shift-x', ((event.clientX - bounds.left) / bounds.width - .5) * 18 + 'px');
+  signalLayer.style.setProperty('--shift-y', ((event.clientY - bounds.top) / bounds.height - .5) * 18 + 'px');
 }
-function resetSatellites() {
-  satellites.style.removeProperty('--dx');
-  satellites.style.removeProperty('--dy');
+function resetTech() {
+  signalLayer.style.removeProperty('--shift-x');
+  signalLayer.style.removeProperty('--shift-y');
 }
 function applyMotion() {
   const paused = reduced.matches || root.classList.contains('still');
@@ -57,13 +57,13 @@ function applyMotion() {
   motion.setAttribute('aria-label', label);
   motion.title = label;
   if (paused) {
-    portrait.removeEventListener('pointermove', moveSatellites);
-    resetSatellites();
+    techVisual.removeEventListener('pointermove', moveTech);
+    resetTech();
   } else {
-    portrait.addEventListener('pointermove', moveSatellites);
+    techVisual.addEventListener('pointermove', moveTech);
   }
 }
-portrait.addEventListener('pointerleave', resetSatellites);
+techVisual.addEventListener('pointerleave', resetTech);
 reduced.addEventListener('change', applyMotion);
 try {
   root.classList.toggle('still', localStorage.getItem('motion') === 'off');

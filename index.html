@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Software engineer at Sazito. Go services for online stores and payments, computer vision research, and teaching at Sharif and IUST.">
-  <meta name="theme-color" content="#090f21">
+  <meta name="theme-color" content="#07111f">
   <title>Morteza Shahrabi Farahani — Backend Software Engineer</title>
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="fa" href="./fa/">
@@ -18,7 +18,7 @@
   <header class="masthead">
     <div class="wrap header-row">
       <a class="brand" href="#top" aria-label="Home" dir="ltr">
-        <img src="./favicon.svg" width="42" height="42" alt="">MSF
+        <img src="./favicon.svg" width="42" height="42" alt="">MoShFa
       </a>
       <div class="tools">
         <nav class="languages" aria-label="Language" dir="ltr">
@@ -42,11 +42,11 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero night" aria-labelledby="name">
-      <div class="sky" aria-hidden="true"><i></i><i></i></div>
+    <section class="hero dark-panel" aria-labelledby="name">
+      <div class="tech-backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="wrap introduction">
         <div class="hero-copy">
-          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>Backend software engineer</p>
+          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>Backend software engineer</p>
           <h1 id="name">Morteza <em>Shahrabi Farahani</em></h1>
           <p class="bio">I build checkout and payment systems in Go at <strong>Sazito</strong>. I also study how computer vision models decide what they see.</p>
           <div class="actions">
@@ -54,26 +54,32 @@
             <a class="pill outline" href="./morteza-shahrabi-farahani-resume.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#download"></use></svg>Download résumé</a>
           </div>
         </div>
-        <figure class="portrait" dir="ltr">
-          <svg class="orbits" aria-hidden="true" viewBox="0 0 540 540" fill="none" stroke="currentColor">
-            <circle cx="270" cy="270" r="238" stroke-opacity=".24"/>
-            <circle class="ticks" cx="270" cy="270" r="209" stroke-width="7" stroke-dasharray="1 9.1" opacity=".55"/>
-            <ellipse rx="276" ry="113" cx="270" cy="270" transform="rotate(-28 270 270)" opacity=".72"/>
-            <ellipse rx="265" ry="188" cx="270" cy="270" transform="rotate(44 270 270)" opacity=".3" stroke-dasharray="4 7"/>
-          </svg>
-          <div class="sun"></div>
-          <div class="bust"><img src="./assets/morteza.webp" alt="Morteza Shahrabi Farahani" width="594" height="642" fetchpriority="high"></div>
-          <svg class="orbit-front" aria-hidden="true" viewBox="0 0 540 540" fill="none">
-            <g transform="rotate(-28 270 270)">
-              <path d="M-6 270a276 113 0 0 0 552 0" stroke="#fff3da" stroke-width="1.6"/>
-              <path class="trail" d="M-6 270a276 113 0 0 0 552 0" stroke="white" stroke-linecap="round" stroke-width="4" pathLength="100" stroke-dasharray=".4 100"/>
-            </g>
-          </svg>
-          <div class="satellites" aria-hidden="true">
-            <img class="planet" src="./assets/planet.webp" width="340" height="340" alt="">
-            <img class="moon" src="./assets/moon.webp" width="340" height="340" alt="">
-            <svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>
+        <figure class="tech-visual" aria-label="Interactive systems dashboard showing backend services, observability and live signals" dir="ltr">
+          <div class="tech-grid" aria-hidden="true"></div>
+          <div class="tech-frame" aria-hidden="true">
+            <div class="window-bar">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="window-title">morteza://systems</span>
+              <span class="window-state"><i></i>LIVE</span>
+            </div>
+            <div class="window-body">
+              <div class="code-rail"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span></div>
+              <pre class="code-snippet"><code><span class="code-comment">// reliable systems, clear signals</span>
+<span class="code-key">func</span> <span class="code-name">ProcessOrder</span>(ctx <span class="code-type">context.Context</span>) {
+  <span class="code-key">return</span> <span class="code-call">checkout</span>.<span class="code-call">Commit</span>(ctx)
+}</code></pre>
+              <div class="signal-layer">
+                <span class="signal-line signal-line--one"></span><span class="signal-line signal-line--two"></span><span class="signal-line signal-line--three"></span>
+                <i class="signal-node signal-node--one"></i><i class="signal-node signal-node--two"></i><i class="signal-node signal-node--three"></i>
+                <div class="metric metric--latency"><span>p95 latency</span><strong>42ms</strong><i></i></div>
+                <div class="metric metric--uptime"><span>uptime</span><strong>99.98%</strong><i></i></div>
+                <div class="metric metric--stream"><span>events / sec</span><strong>1,280</strong><i></i></div>
+              </div>
+            </div>
+            <div class="window-footer"><span>go · postgres · redis</span><span class="footer-online"><i></i> connected</span></div>
           </div>
+          <div class="tech-badge" aria-hidden="true"><span>02</span><strong>systems that scale</strong><b>●</b></div>
+          <figcaption class="visually-hidden">A technology-inspired dashboard visualizing backend services, performance metrics and observability signals.</figcaption>
         </figure>
       </div>
       <ul class="stack wrap" role="list" aria-label="Technologies I work with" dir="ltr" lang="en">
@@ -89,7 +95,7 @@
     </section>
 
     <section class="wrap chapter-body" id="projects" aria-labelledby="projects-title">
-      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>01</span>Work</p>
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>01</span>Work</p>
       <h2 id="projects-title">Selected <em>work</em></h2>
       <div class="projects">
         <article class="project" data-reveal>
@@ -155,7 +161,7 @@
 
     <section class="wrap chapter-body career" id="experience" aria-labelledby="experience-title">
       <div class="career-intro">
-        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>02</span>Experience</p>
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>02</span>Experience</p>
         <h2 id="experience-title">Work <em>history</em></h2>
         <p>I started in IT and web development, then moved into Go services, payments, and e-commerce. Along the way I joined a computer vision lab.</p>
         <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>Backend toolkit</h3>
@@ -235,10 +241,10 @@
       </ol>
     </section>
 
-    <section class="night research" id="research" aria-labelledby="research-title">
+    <section class="dark-panel research" id="research" aria-labelledby="research-title">
       <div class="wrap chapter-body split">
         <div class="research-copy" data-reveal>
-          <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>03</span>Research</p>
+          <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>03</span>Research</p>
           <h2 id="research-title">What does <em>DETR</em> see?</h2>
           <p>My undergraduate thesis explored the “object queries” that a transformer uses to find objects in an image. My co-authors and I tracked which queries fired most often and where their detections landed.</p>
           <p>In our experiment, removing the least active 10% of queries cut validation time from 978 to 946 seconds. Average precision dipped slightly, from 0.421 to 0.419.</p>
@@ -269,7 +275,7 @@
     </section>
 
     <section class="wrap chapter-body" id="education" aria-labelledby="education-title">
-      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>04</span>Education</p>
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>04</span>Education</p>
       <h2 id="education-title">Education <em>&amp; teaching</em></h2>
       <div class="education split">
         <div data-reveal>
@@ -325,11 +331,11 @@
     </section>
   </main>
 
-  <footer class="night" id="contact" aria-labelledby="contact-title">
-    <div class="sky" aria-hidden="true"><i></i></div>
+  <footer class="dark-panel" id="contact" aria-labelledby="contact-title">
+    <div class="tech-backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="wrap">
       <div class="outro" data-reveal>
-        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>05</span>Contact</p>
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>05</span>Contact</p>
         <h2 id="contact-title">Let’s <em>talk.</em></h2>
         <p>For engineering roles, research, or a conversation about Go, send me a message on LinkedIn.</p>
         <div class="profile-links">
@@ -339,7 +345,7 @@
         </div>
       </div>
       <div class="colophon">
-        <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#star"></use></svg>Morteza Shahrabi Farahani</span>
+        <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>Morteza Shahrabi Farahani</span>
         <a href="#top">Back to top<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#up"></use></svg></a>
       </div>
     </div>

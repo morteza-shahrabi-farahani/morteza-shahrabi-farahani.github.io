@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="رزومه و نمونه‌کارهای مرتضی شهرابی فراهانی؛ برنامه‌نویسی با گو در سازیتو، پژوهش بینایی ماشین و دستیاری آموزشی در دانشگاه‌های شریف و علم و صنعت.">
-  <meta name="theme-color" content="#090f21">
+  <meta name="theme-color" content="#07111f">
   <title>مرتضی شهرابی فراهانی — مهندس نرم‌افزار بک‌اند</title>
   <link rel="alternate" hreflang="en" href="../">
   <link rel="alternate" hreflang="fa" href="../fa/">
@@ -18,7 +18,7 @@
   <header class="masthead">
     <div class="wrap header-row">
       <a class="brand" href="#top" aria-label="صفحهٔ اصلی" dir="ltr">
-        <img src="../favicon.svg" width="42" height="42" alt="">MSF
+        <img src="../favicon.svg" width="42" height="42" alt="">MoShFa
       </a>
       <div class="tools">
         <nav class="languages" aria-label="انتخاب زبان" dir="ltr">
@@ -42,11 +42,11 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero night" aria-labelledby="name">
-      <div class="sky" aria-hidden="true"><i></i><i></i></div>
+    <section class="hero dark-panel" aria-labelledby="name">
+      <div class="tech-backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="wrap introduction">
         <div class="hero-copy">
-          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>مهندس نرم‌افزار بک‌اند</p>
+          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>مهندس نرم‌افزار بک‌اند</p>
           <h1 id="name">مرتضی <em>شهرابی فراهانی</em></h1>
           <p class="bio">در <strong>سازیتو</strong> با زبان گو سیستم‌های ثبت سفارش و پرداخت می‌سازم. در پژوهش‌هایم هم بررسی می‌کنم که مدل‌های بینایی ماشین چطور اشیا را تشخیص می‌دهند.</p>
           <div class="actions">
@@ -54,26 +54,32 @@
             <a class="pill outline" href="../morteza-shahrabi-farahani-resume-fa.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#download"></use></svg>دانلود رزومه</a>
           </div>
         </div>
-        <figure class="portrait" dir="ltr">
-          <svg class="orbits" aria-hidden="true" viewBox="0 0 540 540" fill="none" stroke="currentColor">
-            <circle cx="270" cy="270" r="238" stroke-opacity=".24"/>
-            <circle class="ticks" cx="270" cy="270" r="209" stroke-width="7" stroke-dasharray="1 9.1" opacity=".55"/>
-            <ellipse rx="276" ry="113" cx="270" cy="270" transform="rotate(-28 270 270)" opacity=".72"/>
-            <ellipse rx="265" ry="188" cx="270" cy="270" transform="rotate(44 270 270)" opacity=".3" stroke-dasharray="4 7"/>
-          </svg>
-          <div class="sun"></div>
-          <div class="bust"><img src="../assets/morteza.webp" alt="مرتضی شهرابی فراهانی" width="594" height="642" fetchpriority="high"></div>
-          <svg class="orbit-front" aria-hidden="true" viewBox="0 0 540 540" fill="none">
-            <g transform="rotate(-28 270 270)">
-              <path d="M-6 270a276 113 0 0 0 552 0" stroke="#fff3da" stroke-width="1.6"/>
-              <path class="trail" d="M-6 270a276 113 0 0 0 552 0" stroke="white" stroke-linecap="round" stroke-width="4" pathLength="100" stroke-dasharray=".4 100"/>
-            </g>
-          </svg>
-          <div class="satellites" aria-hidden="true">
-            <img class="planet" src="../assets/planet.webp" width="340" height="340" alt="">
-            <img class="moon" src="../assets/moon.webp" width="340" height="340" alt="">
-            <svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg><svg class="icon spark" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>
+        <figure class="tech-visual" aria-label="نمایش تعاملی سامانه‌های بک‌اند، پایش و شاخص‌های زندهٔ عملکرد" dir="ltr">
+          <div class="tech-grid" aria-hidden="true"></div>
+          <div class="tech-frame" aria-hidden="true">
+            <div class="window-bar">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="window-title">morteza://systems</span>
+              <span class="window-state"><i></i>LIVE</span>
+            </div>
+            <div class="window-body">
+              <div class="code-rail"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span></div>
+              <pre class="code-snippet"><code><span class="code-comment">// reliable systems, clear signals</span>
+<span class="code-key">func</span> <span class="code-name">ProcessOrder</span>(ctx <span class="code-type">context.Context</span>) {
+  <span class="code-key">return</span> <span class="code-call">checkout</span>.<span class="code-call">Commit</span>(ctx)
+}</code></pre>
+              <div class="signal-layer">
+                <span class="signal-line signal-line--one"></span><span class="signal-line signal-line--two"></span><span class="signal-line signal-line--three"></span>
+                <i class="signal-node signal-node--one"></i><i class="signal-node signal-node--two"></i><i class="signal-node signal-node--three"></i>
+                <div class="metric metric--latency"><span>p95 latency</span><strong>42ms</strong><i></i></div>
+                <div class="metric metric--uptime"><span>uptime</span><strong>99.98%</strong><i></i></div>
+                <div class="metric metric--stream"><span>events / sec</span><strong>1,280</strong><i></i></div>
+              </div>
+            </div>
+            <div class="window-footer"><span>go · postgres · redis</span><span class="footer-online"><i></i> connected</span></div>
           </div>
+          <div class="tech-badge" aria-hidden="true"><span>۰۲</span><strong>سیستم‌های مقیاس‌پذیر</strong><b>●</b></div>
+          <figcaption class="visually-hidden">یک داشبورد تکنولوژی برای نمایش سرویس‌های بک‌اند، شاخص‌های عملکرد و سیگنال‌های پایش.</figcaption>
         </figure>
       </div>
       <ul class="stack wrap" role="list" aria-label="فناوری‌هایی که با آن‌ها کار می‌کنم" dir="ltr" lang="en">
@@ -89,7 +95,7 @@
     </section>
 
     <section class="wrap chapter-body" id="projects" aria-labelledby="projects-title">
-      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۱</span>پروژه‌ها</p>
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۱</span>پروژه‌ها</p>
       <h2 id="projects-title">پروژه‌های <em>منتخب</em></h2>
       <div class="projects">
         <article class="project" data-reveal>
@@ -155,7 +161,7 @@
 
     <section class="wrap chapter-body career" id="experience" aria-labelledby="experience-title">
       <div class="career-intro">
-        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۲</span>تجربهٔ کاری</p>
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۲</span>تجربهٔ کاری</p>
         <h2 id="experience-title">مسیر <em>شغلی</em></h2>
         <p>با کارآموزی فناوری اطلاعات و توسعهٔ وب شروع کردم و بعد سراغ سرویس‌های پرداخت و تجارت الکترونیک با گو رفتم. در این میان مدتی هم در آزمایشگاه بینایی ماشین پژوهش کردم.</p>
         <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>ابزارهای بک‌اند</h3>
@@ -235,10 +241,10 @@
       </ol>
     </section>
 
-    <section class="night research" id="research" aria-labelledby="research-title">
+    <section class="dark-panel research" id="research" aria-labelledby="research-title">
       <div class="wrap chapter-body split">
         <div class="research-copy" data-reveal>
-          <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۳</span>پژوهش</p>
+          <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۳</span>پژوهش</p>
           <h2 id="research-title"><em><bdi>DETR</bdi></em> چه می‌بیند؟</h2>
           <p>در پروژهٔ کارشناسی‌ام به سراغ «کوئری‌های شیء» رفتم؛ بخش‌هایی از مدل ترنسفورمر که به پیدا کردن اشیا در تصویر کمک می‌کنند. با همکارانم بررسی کردیم کدام کوئری‌ها بیشتر فعال می‌شوند و اشیا را در کجای تصویر پیدا می‌کنند.</p>
           <p>در آزمایش ما، با حذف ۱۰ درصد از کم‌فعال‌ترین کوئری‌ها، زمان اعتبارسنجی از ۹۷۸ به ۹۴۶ ثانیه رسید. میانگین دقت هم اندکی کاهش یافت و از ۰٫۴۲۱ به ۰٫۴۱۹ رسید.</p>
@@ -269,7 +275,7 @@
     </section>
 
     <section class="wrap chapter-body" id="education" aria-labelledby="education-title">
-      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۴</span>تحصیلات</p>
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۴</span>تحصیلات</p>
       <h2 id="education-title">تحصیلات و <em>آموزش</em></h2>
       <div class="education split">
         <div data-reveal>
@@ -325,11 +331,11 @@
     </section>
   </main>
 
-  <footer class="night" id="contact" aria-labelledby="contact-title">
-    <div class="sky" aria-hidden="true"><i></i></div>
+  <footer class="dark-panel" id="contact" aria-labelledby="contact-title">
+    <div class="tech-backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="wrap">
       <div class="outro" data-reveal>
-        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>۰۵</span>تماس</p>
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۵</span>تماس</p>
         <h2 id="contact-title">در <em>ارتباط باشیم.</em></h2>
         <p>برای همکاری مهندسی، پژوهش یا گفت‌وگو دربارهٔ گو، در لینکدین به من پیام بدهید.</p>
         <div class="profile-links">
@@ -339,7 +345,7 @@
         </div>
       </div>
       <div class="colophon">
-        <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#star"></use></svg>مرتضی شهرابی فراهانی</span>
+        <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>مرتضی شهرابی فراهانی</span>
         <a href="#top">بازگشت به بالا<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#up"></use></svg></a>
       </div>
     </div>
