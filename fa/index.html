@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="رزومه و نمونه‌کارهای مرتضی شهرابی فراهانی؛ برنامه‌نویسی با گو در سازیتو، پژوهش بینایی ماشین و دستیاری آموزشی در دانشگاه‌های شریف و علم و صنعت.">
+  <meta name="description" content="مرتضی شهرابی فراهانی، مهندس نرم‌افزار بک‌اند؛ طراحی سیستم‌های قابل‌اعتماد و تفسیرپذیر و بهبود عملکرد آن‌ها در مقیاس بالا.">
   <meta name="theme-color" content="#07111f">
   <title>مرتضی شهرابی فراهانی — مهندس نرم‌افزار بک‌اند</title>
   <link rel="alternate" hreflang="en" href="../">
@@ -17,7 +17,7 @@
   <a class="skip" href="#main">رفتن به محتوای اصلی</a>
   <header class="masthead">
     <div class="wrap header-row">
-      <a class="brand" href="#top" aria-label="صفحهٔ اصلی" dir="ltr">
+      <a class="brand" href="#top" aria-label="MoShFa — صفحهٔ اصلی" dir="ltr">
         <img src="../favicon.svg" width="42" height="42" alt="">MoShFa
       </a>
       <div class="tools">
@@ -43,44 +43,41 @@
 
   <main id="main" tabindex="-1">
     <section class="hero dark-panel" aria-labelledby="name">
-      <div class="tech-backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="wrap introduction">
         <div class="hero-copy">
-          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>مهندس نرم‌افزار بک‌اند</p>
+          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#terminal"></use></svg>مهندس نرم‌افزار بک‌اند</p>
           <h1 id="name">مرتضی <em>شهرابی فراهانی</em></h1>
-          <p class="bio">در <strong>سازیتو</strong> با زبان گو سیستم‌های ثبت سفارش و پرداخت می‌سازم. در پژوهش‌هایم هم بررسی می‌کنم که مدل‌های بینایی ماشین چطور اشیا را تشخیص می‌دهند.</p>
+          <p class="bio">متناسب با نیازهای هر پروژه، <strong>سیستم‌های قابل‌اعتماد</strong> طراحی می‌کنم که بتوان رفتارشان را ردیابی و تفسیر کرد. سیستم‌های موجود را هم طوری بازطراحی می‌کنم که <strong>در مقیاس بالا</strong> سریع و پایدار بمانند.</p>
           <div class="actions">
             <a class="pill primary" href="#projects">دیدن پروژه‌ها<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#down"></use></svg></a>
             <a class="pill outline" href="../morteza-shahrabi-farahani-resume-fa.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#download"></use></svg>دانلود رزومه</a>
           </div>
         </div>
-        <figure class="tech-visual" aria-label="نمایش تعاملی سامانه‌های بک‌اند، پایش و شاخص‌های زندهٔ عملکرد" dir="ltr">
-          <div class="tech-grid" aria-hidden="true"></div>
-          <div class="tech-frame" aria-hidden="true">
-            <div class="window-bar">
-              <span class="window-dots"><i></i><i></i><i></i></span>
-              <span class="window-title">morteza://systems</span>
-              <span class="window-state"><i></i>LIVE</span>
-            </div>
-            <div class="window-body">
-              <div class="code-rail"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span></div>
-              <pre class="code-snippet"><code><span class="code-comment">// reliable systems, clear signals</span>
-<span class="code-key">func</span> <span class="code-name">ProcessOrder</span>(ctx <span class="code-type">context.Context</span>) {
-  <span class="code-key">return</span> <span class="code-call">checkout</span>.<span class="code-call">Commit</span>(ctx)
-}</code></pre>
-              <div class="signal-layer">
-                <span class="signal-line signal-line--one"></span><span class="signal-line signal-line--two"></span><span class="signal-line signal-line--three"></span>
-                <i class="signal-node signal-node--one"></i><i class="signal-node signal-node--two"></i><i class="signal-node signal-node--three"></i>
-                <div class="metric metric--latency"><span>p95 latency</span><strong>42ms</strong><i></i></div>
-                <div class="metric metric--uptime"><span>uptime</span><strong>99.98%</strong><i></i></div>
-                <div class="metric metric--stream"><span>events / sec</span><strong>1,280</strong><i></i></div>
-              </div>
-            </div>
-            <div class="window-footer"><span>go · postgres · redis</span><span class="footer-online"><i></i> connected</span></div>
-          </div>
-          <div class="tech-badge" aria-hidden="true"><span>۰۲</span><strong>سیستم‌های مقیاس‌پذیر</strong><b>●</b></div>
-          <figcaption class="visually-hidden">یک داشبورد تکنولوژی برای نمایش سرویس‌های بک‌اند، شاخص‌های عملکرد و سیگنال‌های پایش.</figcaption>
-        </figure>
+        <fieldset class="scaling">
+          <legend class="sr-only">نمایش مقیاس‌پذیری افقی. انتخاب کنید درخواست‌های ورودی بین چند نمونه از سرویس تقسیم شوند.</legend>
+          <span aria-hidden="true">تعداد نمونه‌های سرویس</span>
+          <input type="radio" name="instances" id="one" value="1"><label for="one">۱</label>
+          <input type="radio" name="instances" id="two" value="2"><label for="two">۲</label>
+          <input type="radio" name="instances" id="three" value="3" checked><label for="three">۳</label>
+          <svg class="tech-visual" viewBox="0 0 640 456" aria-hidden="true">
+            <use href="../assets/cluster.svg#board"></use>
+            <g class="signal-layer">
+              <use class="packet" href="../assets/cluster.svg#inbound"></use>
+              <use class="packet" href="../assets/cluster.svg#inbound" transform="translate(640 0) scale(-1 1)"></use>
+              <g class="pair">
+                <use class="packet" href="../assets/cluster.svg#fork"></use>
+                <use class="packet" href="../assets/cluster.svg#fork" transform="translate(640 0) scale(-1 1)"></use>
+                <use href="../assets/cluster.svg#worker" x="108" y="263"></use>
+                <use href="../assets/cluster.svg#worker" x="532" y="263"></use>
+              </g>
+              <g class="single">
+                <use class="packet" href="../assets/cluster.svg#straight"></use>
+                <use href="../assets/cluster.svg#worker" x="320" y="362"></use>
+              </g>
+              <use href="../assets/cluster.svg#gateway"></use>
+            </g>
+          </svg>
+        </fieldset>
       </div>
       <ul class="stack wrap" role="list" aria-label="فناوری‌هایی که با آن‌ها کار می‌کنم" dir="ltr" lang="en">
         <li><svg class="icon" role="img" aria-label="Go" viewBox="0 0 24 24"><use href="../assets/icons.svg#go"></use></svg></li>
@@ -107,7 +104,7 @@
           <h3>ثبت سفارش در جمعهٔ سیاه</h3>
           <p>برای کمپین بلک‌فرایدی اسنپ‌پی و خریدهای شب عید، مسیر سبد خرید تا پرداخت را بازنویسی کردم.</p>
           <details>
-            <summary>جزئیات فنی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#terminal"></use></svg>بهبود عملکرد در اوج ترافیک<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
             <p>اطلاعات فروشگاه، سبد خرید، صدور فاکتور، ارسال و پرداخت را بازطراحی کردم. با کاهش تعداد درخواست‌ها و رقابت بر سر قفل‌های پایگاه داده، زمان پاسخ کمتر شد. مصرف بالای حافظه و فروش بیش از موجودی را هم برطرف کردم و امکان ردیابی درخواست‌ها را به فرایند خرید اضافه کردم.</p>
           </details>
         </article>
@@ -120,7 +117,7 @@
           <h3>یک موجودی و سه نرم‌افزار حسابداری</h3>
           <p>برای هماهنگ نگه داشتن قیمت و موجودی کالا بین فروشگاه و سه نرم‌افزار حسابداری، ساختاری مشترک طراحی کردم.</p>
           <details>
-            <summary>جزئیات فنی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#terminal"></use></svg>طراحی رابط مشترک<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
             <p>راهکاران، سپیدار و محک را به سازیتو متصل کردم. هر اتصال با قالب دادهٔ نرم‌افزار خودش کار می‌کند و فروشگاه تغییرات موجودی و قیمت را به‌طور خودکار دریافت می‌کند.</p>
           </details>
         </article>
@@ -133,7 +130,7 @@
           <h3>از بلیت مترو تا بستهٔ اینترنت</h3>
           <p>سرویس‌های خرید بلیت و شارژ کارت مترو، پرداخت کرایهٔ تاکسی و خرید شارژ و بستهٔ تلفن همراه را طراحی کردم.</p>
           <details>
-            <summary>جزئیات فنی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#terminal"></use></svg><span>مهاجرت از <bdi>SOAP</bdi> به <bdi>REST</bdi></span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
             <p>سرویس خرید شارژ رایتل را از <bdi>SOAP</bdi> به <bdi>REST</bdi> منتقل کردم و سرویس بهسا را برای ارتباط با همراه اول ساختم. روی اعتبارسنجی حساب بانکی، استعلام قبض با قبضینو و پرداخت قبض برق با توانیر هم کار کردم.</p>
           </details>
         </article>
@@ -146,7 +143,7 @@
           <h3>بستن سال مالی</h3>
           <p>فرایندهای لازم برای پایان یک دورهٔ مالی و شروع دورهٔ بعد را برای تیم‌های حسابداری طراحی کردم.</p>
           <details>
-            <summary>جزئیات فنی<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#terminal"></use></svg>بررسی دوره‌ها و مانده‌حساب‌ها<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#plus"></use></svg></summary>
             <p>این کار شامل مدیریت دوره‌های مالی ماهانه و سالانه، عملیات پایان سال و گزارش‌هایی برای شناسایی مانده‌حساب‌های خلاف ماهیت بود.</p>
           </details>
         </article>
@@ -164,8 +161,17 @@
         <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۲</span>تجربهٔ کاری</p>
         <h2 id="experience-title">مسیر <em>شغلی</em></h2>
         <p>با کارآموزی فناوری اطلاعات و توسعهٔ وب شروع کردم و بعد سراغ سرویس‌های پرداخت و تجارت الکترونیک با گو رفتم. در این میان مدتی هم در آزمایشگاه بینایی ماشین پژوهش کردم.</p>
-        <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>ابزارهای بک‌اند</h3>
-        <p>گو، <bdi>SQL</bdi>، <bdi>gRPC</bdi>، <bdi>REST</bdi>، پستگرس، ردیس، داکر، پرومتئوس، گرافانا و آشنایی با مبانی صف پیام.</p>
+        <div class="toolkit">
+          <h3>ابزارهای بک‌اند<code dir="ltr">stack.go</code></h3>
+          <pre dir="ltr" lang="en"><code><b>var</b> stack = <b>map</b>[<b>string</b>][]<b>string</b>{
+  <span>"core"</span>:    {"Go", "SQL"},
+  <span>"api"</span>:     {"gRPC", "REST"},
+  <span>"data"</span>:    {"PostgreSQL", "Redis"},
+  <span>"deploy"</span>:  {"Docker"},
+  <span>"metrics"</span>: {"Prometheus", "Grafana"},
+  <span>"basics"</span>:  {"Message queues"},
+}</code></pre>
+        </div>
       </div>
       <ol class="positions" role="list">
         <li data-reveal>
@@ -247,7 +253,14 @@
           <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۳</span>پژوهش</p>
           <h2 id="research-title"><em><bdi>DETR</bdi></em> چه می‌بیند؟</h2>
           <p>در پروژهٔ کارشناسی‌ام به سراغ «کوئری‌های شیء» رفتم؛ بخش‌هایی از مدل ترنسفورمر که به پیدا کردن اشیا در تصویر کمک می‌کنند. با همکارانم بررسی کردیم کدام کوئری‌ها بیشتر فعال می‌شوند و اشیا را در کجای تصویر پیدا می‌کنند.</p>
-          <p>در آزمایش ما، با حذف ۱۰ درصد از کم‌فعال‌ترین کوئری‌ها، زمان اعتبارسنجی از ۹۷۸ به ۹۴۶ ثانیه رسید. میانگین دقت هم اندکی کاهش یافت و از ۰٫۴۲۱ به ۰٫۴۱۹ رسید.</p>
+          <p id="experiment">۱۰ درصد از کم‌فعال‌ترین کوئری‌ها را حذف کردیم. زمان اعتبارسنجی کمتر شد و میانگین دقت اندکی کاهش یافت.</p>
+          <table class="benchmark" aria-describedby="experiment">
+            <thead><tr><th scope="col">شاخص</th><th scope="col">پیش از حذف</th><th scope="col">پس از حذف</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">زمان اعتبارسنجی</th><td>۹۷۸ ثانیه</td><td>۹۴۶ ثانیه</td></tr>
+              <tr><th scope="row">میانگین دقت</th><td>۰٫۴۲۱</td><td>۰٫۴۱۹</td></tr>
+            </tbody>
+          </table>
           <div class="actions">
             <a class="pill primary" href="https://www.researchsquare.com/article/rs-5659752/v1">خواندن پیش‌چاپ<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
             <a class="pill outline" href="https://github.com/morteza-shahrabi-farahani/Interpreted-DETR-model"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#github"></use></svg>دیدن نوت‌بوک</a>
@@ -332,12 +345,13 @@
   </main>
 
   <footer class="dark-panel" id="contact" aria-labelledby="contact-title">
-    <div class="tech-backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="wrap">
       <div class="outro" data-reveal>
         <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۵</span>تماس</p>
-        <h2 id="contact-title">در <em>ارتباط باشیم.</em></h2>
-        <p>برای همکاری مهندسی، پژوهش یا گفت‌وگو دربارهٔ گو، در لینکدین به من پیام بدهید.</p>
+        <div>
+          <h2 id="contact-title">در <em>ارتباط باشیم.</em></h2>
+          <p>برای همکاری مهندسی، پژوهش یا گفت‌وگو دربارهٔ مقیاس‌پذیری سیستم‌ها، در لینکدین به من پیام بدهید.</p>
+        </div>
         <div class="profile-links">
           <a href="https://www.linkedin.com/in/morteza-shahrabi-farahani-70b618201/" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#linkedin"></use></svg>LinkedIn<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
           <a href="https://github.com/morteza-shahrabi-farahani" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#github"></use></svg>GitHub<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>

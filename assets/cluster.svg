@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 456">
+  <defs>
+    <pattern id="mesh" width="64" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 16 32 0 64 16 32 32Z" fill="none" stroke="#5d9bbf" stroke-width=".8" opacity=".32"/>
+      <circle cx="32" r="1.7" fill="#8ac0dc"/>
+    </pattern>
+    <radialGradient id="shade">
+      <stop stop-color="white"/><stop offset=".62" stop-color="white" stop-opacity=".9"/><stop offset="1"/>
+    </radialGradient>
+    <mask id="fade"><rect width="640" height="456" fill="url(#shade)"/></mask>
+    <radialGradient id="light">
+      <stop stop-color="#25f7c7" stop-opacity=".39"/><stop offset="1" stop-color="#11dfec" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#31617d"/><stop offset=".08" stop-color="#18364c"/>
+      <stop offset=".46" stop-color="#10253f"/><stop offset=".495" stop-color="#2b5267"/>
+      <stop offset=".54" stop-color="#091727"/><stop offset=".94" stop-color="#10213e"/>
+      <stop offset="1" stop-color="#2b4369"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" x2=".8" y1="0" y2="1">
+      <stop stop-color="#4297a4"/><stop offset=".46" stop-color="#21465b"/><stop offset="1" stop-color="#0c223d"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".2" y1="0" x2=".85" y2="1">
+      <stop stop-color="#dcfff5"/><stop offset=".38" stop-color="#73fada"/>
+      <stop offset=".78" stop-color="#29d5bf"/><stop offset="1" stop-color="#139daa"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#adffe6"/><stop offset=".12" stop-color="#46d9c2"/>
+      <stop offset=".46" stop-color="#17968e"/><stop offset=".5" stop-color="#8dffe1"/>
+      <stop offset=".55" stop-color="#118397"/><stop offset=".91" stop-color="#0d6179"/>
+      <stop offset="1" stop-color="#64edd6"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" x2="1" y1="0" y2=".65">
+      <stop stop-color="#c4c6ff"/><stop offset=".42" stop-color="#8b8bf5"/><stop offset="1" stop-color="#574ec2"/>
+    </linearGradient>
+    <path id="tile" d="M-116 -6-12-58Q0-64 12-58L116-6Q128 0 116 6L12 58Q0 64-12 58L-116 6Q-128 0-116-6Z"/>
+    <path id="rim" d="M-122 0V17Q-122 20-116 23L-12 75Q0 81 12 75L116 23Q122 20 122 17V0Z"/>
+    <g id="rack">
+      <use href="#rim" fill="url(#metal)" stroke="#487393"/>
+      <use href="#tile" fill="url(#lid)" stroke="#78b9cc"/>
+      <path d="M-116 7-12 59Q0 65 12 59L116 7" fill="none" stroke="currentColor" stroke-width="2"/>
+      <g transform="matrix(1 .5 0 1 -105 20)" stroke-linecap="round">
+        <path d="M0 0h44" stroke="#051829" stroke-width="6"/>
+        <path d="M1 0h27M36 0h1M43 0h1" stroke="currentColor" stroke-width="3"/>
+        <path d="M74 0h1m6 0h1m6 0h1" stroke="#bff5fc" stroke-width="3"/>
+      </g>
+      <g transform="matrix(1 -.5 0 1 32 52)" stroke="#030d1a" stroke-width="3" stroke-linecap="round">
+        <path d="M0 0v4m6-4v4m6-4v4m6-4v4m6-4v4m6-4v4m6-4v4m6-4v4m6-4v4m6-4v4m6-4v4m6-4v4m6-4v4"/>
+      </g>
+    </g>
+    <path id="feed" d="M0 67 92 113 175 71 320 144"/>
+    <path id="branch" d="M320 157 108 263"/>
+    <path id="direct" d="M320 158V363"/>
+  </defs>
+
+  <g id="board">
+    <rect width="640" height="456" fill="url(#mesh)" mask="url(#fade)"/>
+    <ellipse cx="320" cy="187" rx="260" ry="174" fill="url(#light)"/>
+    <g fill="none" stroke="#598cae" stroke-width="1.2" stroke-linejoin="round" opacity=".65">
+      <path d="m37 188 42-21 25 12 50-25 34 17 65-32M499 144l39 20 28-14 40 20M116 31l46 23 48-24 34 17M417 53l33-17 68 34 43-21"/>
+      <path d="m31 353 77 38 62-31 45 23m212-2 57-29 31 16 95-48M164 394l41 20m237-14 30-15"/>
+      <path d="m54 200 25-12 34 17 64-32m300 6 38 19 52-26 20 10M230 407l-117-59m297 59 129-65" stroke-dasharray="3 5"/>
+      <g fill="#0a1422" stroke="#9abada" stroke-width="1.8">
+        <circle cx="37" cy="188" r="3"/><circle cx="606" cy="170" r="3"/>
+        <circle cx="116" cy="31" r="3"/><circle cx="561" cy="49" r="3"/>
+        <circle cx="108" cy="391" r="3"/><circle cx="515" cy="368" r="3"/>
+      </g>
+    </g>
+    <g fill="none" stroke="#879bd1" opacity=".42">
+      <use href="#tile" transform="translate(320 192) scale(1.33)"/>
+      <use href="#tile" transform="translate(108 307) scale(.8)"/>
+      <use href="#tile" transform="translate(532 307) scale(.8)"/>
+      <use href="#tile" transform="translate(320 406) scale(.8)"/>
+    </g>
+  </g>
+  <!-- Each track has a halo, a rail and a short packet. The host animates the dash offset. -->
+  <g id="inbound" fill="none" stroke="#59eddb" stroke-linejoin="round">
+    <use href="#feed" stroke-width="9" opacity=".07"/>
+    <use href="#feed" stroke-width="1.7" opacity=".54"/>
+    <use href="#feed" stroke-width="3" stroke-dasharray="18 102" stroke-linecap="round"/>
+  </g>
+  <g id="fork" fill="none" stroke="#80fbe7">
+    <use href="#branch" stroke-width="12" opacity=".11"/>
+    <use href="#branch" stroke-width="2" opacity=".75"/>
+    <use href="#branch" stroke-width="4" stroke="#eeffff" stroke-dasharray="13 107" stroke-linecap="round"/>
+  </g>
+  <g id="straight" fill="none" stroke="#80fbe7">
+    <use href="#direct" stroke-width="12" opacity=".11"/>
+    <use href="#direct" stroke-width="2" opacity=".75"/>
+    <use href="#direct" stroke-width="4" stroke="#eeffff" stroke-dasharray="13 107" stroke-linecap="round"/>
+  </g>
+  <g id="gateway" transform="translate(320 100) scale(1.08)" color="#66fbe3">
+    <use href="#tile" y="91" fill="#01141e" stroke="#54d8e7"/>
+    <use href="#rack" y="66"/>
+    <use href="#rack" y="43"/>
+    <use href="#rack" y="20"/>
+    <use href="#rim" fill="url(#edge)" stroke="#84ffea"/>
+    <use href="#tile" fill="url(#glass)" stroke="#d5fff9" stroke-width="2"/>
+    <use href="#tile" transform="scale(.86)" fill="none" stroke="#fff" opacity=".6"/>
+    <path d="M-21-19-46 0-21 19M21-19 46 0 21 19M10-25-10 25" fill="none" stroke="#073342" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="worker" transform="scale(.62)" color="#aea7ff">
+    <use href="#tile" y="75" fill="#070d20" stroke="#8d91fb" stroke-width="2"/>
+    <use href="#rack" y="42"/>
+    <use href="#rack" y="21"/>
+    <use href="#rim" fill="url(#metal)" stroke="#9180fe"/>
+    <use href="#tile" fill="url(#indigo)" stroke="#dadbff" stroke-width="2.5"/>
+    <use href="#tile" transform="scale(.86)" fill="none" stroke="#ecefff" stroke-width="2" opacity=".48"/>
+    <g fill="none" stroke="#191b49" stroke-linejoin="round" stroke-width="6">
+      <path d="m0-27 39 19L0 11-39-8Z"/><path d="M-39 6 0 25 39 6" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

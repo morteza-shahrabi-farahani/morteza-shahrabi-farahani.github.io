@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Software engineer at Sazito. Go services for online stores and payments, computer vision research, and teaching at Sharif and IUST.">
+  <meta name="description" content="Morteza Shahrabi Farahani, backend software engineer. Designing reliable systems, tracing their behavior, and improving performance under heavy load.">
   <meta name="theme-color" content="#07111f">
   <title>Morteza Shahrabi Farahani — Backend Software Engineer</title>
   <link rel="alternate" hreflang="en" href="./">
@@ -17,7 +17,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="wrap header-row">
-      <a class="brand" href="#top" aria-label="Home" dir="ltr">
+      <a class="brand" href="#top" aria-label="MoShFa home" dir="ltr">
         <img src="./favicon.svg" width="42" height="42" alt="">MoShFa
       </a>
       <div class="tools">
@@ -43,44 +43,41 @@
 
   <main id="main" tabindex="-1">
     <section class="hero dark-panel" aria-labelledby="name">
-      <div class="tech-backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="wrap introduction">
         <div class="hero-copy">
-          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>Backend software engineer</p>
+          <p class="role"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Backend software engineer</p>
           <h1 id="name">Morteza <em>Shahrabi Farahani</em></h1>
-          <p class="bio">I build checkout and payment systems in Go at <strong>Sazito</strong>. I also study how computer vision models decide what they see.</p>
+          <p class="bio">I design <strong>reliable systems</strong> around each project’s requirements and make their behavior easy to trace and explain. I also rework existing systems to keep them <strong>fast at scale</strong>.</p>
           <div class="actions">
             <a class="pill primary" href="#projects">View work<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#down"></use></svg></a>
             <a class="pill outline" href="./morteza-shahrabi-farahani-resume.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#download"></use></svg>Download résumé</a>
           </div>
         </div>
-        <figure class="tech-visual" aria-label="Interactive systems dashboard showing backend services, observability and live signals" dir="ltr">
-          <div class="tech-grid" aria-hidden="true"></div>
-          <div class="tech-frame" aria-hidden="true">
-            <div class="window-bar">
-              <span class="window-dots"><i></i><i></i><i></i></span>
-              <span class="window-title">morteza://systems</span>
-              <span class="window-state"><i></i>LIVE</span>
-            </div>
-            <div class="window-body">
-              <div class="code-rail"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span></div>
-              <pre class="code-snippet"><code><span class="code-comment">// reliable systems, clear signals</span>
-<span class="code-key">func</span> <span class="code-name">ProcessOrder</span>(ctx <span class="code-type">context.Context</span>) {
-  <span class="code-key">return</span> <span class="code-call">checkout</span>.<span class="code-call">Commit</span>(ctx)
-}</code></pre>
-              <div class="signal-layer">
-                <span class="signal-line signal-line--one"></span><span class="signal-line signal-line--two"></span><span class="signal-line signal-line--three"></span>
-                <i class="signal-node signal-node--one"></i><i class="signal-node signal-node--two"></i><i class="signal-node signal-node--three"></i>
-                <div class="metric metric--latency"><span>p95 latency</span><strong>42ms</strong><i></i></div>
-                <div class="metric metric--uptime"><span>uptime</span><strong>99.98%</strong><i></i></div>
-                <div class="metric metric--stream"><span>events / sec</span><strong>1,280</strong><i></i></div>
-              </div>
-            </div>
-            <div class="window-footer"><span>go · postgres · redis</span><span class="footer-online"><i></i> connected</span></div>
-          </div>
-          <div class="tech-badge" aria-hidden="true"><span>02</span><strong>systems that scale</strong><b>●</b></div>
-          <figcaption class="visually-hidden">A technology-inspired dashboard visualizing backend services, performance metrics and observability signals.</figcaption>
-        </figure>
+        <fieldset class="scaling">
+          <legend class="sr-only">Horizontal scaling demo. Choose how many service instances share incoming requests.</legend>
+          <span aria-hidden="true">Service instances</span>
+          <input type="radio" name="instances" id="one" value="1"><label for="one">1</label>
+          <input type="radio" name="instances" id="two" value="2"><label for="two">2</label>
+          <input type="radio" name="instances" id="three" value="3" checked><label for="three">3</label>
+          <svg class="tech-visual" viewBox="0 0 640 456" aria-hidden="true">
+            <use href="./assets/cluster.svg#board"></use>
+            <g class="signal-layer">
+              <use class="packet" href="./assets/cluster.svg#inbound"></use>
+              <use class="packet" href="./assets/cluster.svg#inbound" transform="translate(640 0) scale(-1 1)"></use>
+              <g class="pair">
+                <use class="packet" href="./assets/cluster.svg#fork"></use>
+                <use class="packet" href="./assets/cluster.svg#fork" transform="translate(640 0) scale(-1 1)"></use>
+                <use href="./assets/cluster.svg#worker" x="108" y="263"></use>
+                <use href="./assets/cluster.svg#worker" x="532" y="263"></use>
+              </g>
+              <g class="single">
+                <use class="packet" href="./assets/cluster.svg#straight"></use>
+                <use href="./assets/cluster.svg#worker" x="320" y="362"></use>
+              </g>
+              <use href="./assets/cluster.svg#gateway"></use>
+            </g>
+          </svg>
+        </fieldset>
       </div>
       <ul class="stack wrap" role="list" aria-label="Technologies I work with" dir="ltr" lang="en">
         <li><svg class="icon" role="img" aria-label="Go" viewBox="0 0 24 24"><use href="./assets/icons.svg#go"></use></svg></li>
@@ -107,7 +104,7 @@
           <h3>Checkout on Black Friday</h3>
           <p>I rebuilt the path from cart to payment for SnappPay’s Black Friday and the Nowruz sales rush.</p>
           <details>
-            <summary>Engineering notes<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Performance under load<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
             <p>I reworked store settings, carts, invoicing, shipping, and payments. Fewer database calls and less lock contention brought response times down. I also addressed memory spikes and overselling, and added tracing to follow a purchase across services.</p>
           </details>
         </article>
@@ -120,7 +117,7 @@
           <h3>One inventory, three connectors</h3>
           <p>I built a shared way to sync prices and stock between online shops and three accounting products.</p>
           <details>
-            <summary>Engineering notes<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Connector design<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
             <p>I connected Rahkaran, Sepidar, and Mahak to Sazito. A common integration structure lets each connector handle its own accounting format while stores receive inventory and price updates automatically.</p>
           </details>
         </article>
@@ -133,7 +130,7 @@
           <h3>From metro tickets to mobile data</h3>
           <p>I designed services for metro tickets, travel card top-ups, taxi fares, and mobile purchases.</p>
           <details>
-            <summary>Engineering notes<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>From SOAP to REST<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
             <p>I moved Rightel’s top-up service from SOAP to REST and built Behsa for Hamrah-e Aval. I also worked on account validation, Ghabzino bill inquiries, and electricity payments through Tavanir.</p>
           </details>
         </article>
@@ -146,7 +143,7 @@
           <h3>Closing the books</h3>
           <p>I designed the workflows that move accounting teams from one financial period to the next.</p>
           <details>
-            <summary>Engineering notes<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Period and balance checks<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
             <p>The work covered monthly and annual periods, year-end closing, and reports that flag accounts whose balance is on the wrong side of the ledger.</p>
           </details>
         </article>
@@ -164,8 +161,17 @@
         <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>02</span>Experience</p>
         <h2 id="experience-title">Work <em>history</em></h2>
         <p>I started in IT and web development, then moved into Go services, payments, and e-commerce. Along the way I joined a computer vision lab.</p>
-        <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>Backend toolkit</h3>
-        <p>Go, SQL, gRPC, REST, PostgreSQL, Redis, Docker, Prometheus, Grafana, and the basics of message queues.</p>
+        <div class="toolkit">
+          <h3>Backend toolkit<code dir="ltr">stack.go</code></h3>
+          <pre dir="ltr" lang="en"><code><b>var</b> stack = <b>map</b>[<b>string</b>][]<b>string</b>{
+  <span>"core"</span>:    {"Go", "SQL"},
+  <span>"api"</span>:     {"gRPC", "REST"},
+  <span>"data"</span>:    {"PostgreSQL", "Redis"},
+  <span>"deploy"</span>:  {"Docker"},
+  <span>"metrics"</span>: {"Prometheus", "Grafana"},
+  <span>"basics"</span>:  {"Message queues"},
+}</code></pre>
+        </div>
       </div>
       <ol class="positions" role="list">
         <li data-reveal>
@@ -247,7 +253,14 @@
           <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>03</span>Research</p>
           <h2 id="research-title">What does <em>DETR</em> see?</h2>
           <p>My undergraduate thesis explored the “object queries” that a transformer uses to find objects in an image. My co-authors and I tracked which queries fired most often and where their detections landed.</p>
-          <p>In our experiment, removing the least active 10% of queries cut validation time from 978 to 946 seconds. Average precision dipped slightly, from 0.421 to 0.419.</p>
+          <p id="experiment">We removed the least active 10% of queries. Validation ran faster, with a small drop in average precision.</p>
+          <table class="benchmark" aria-describedby="experiment">
+            <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Validation time</th><td>978 s</td><td>946 s</td></tr>
+              <tr><th scope="row">Average precision</th><td>0.421</td><td>0.419</td></tr>
+            </tbody>
+          </table>
           <div class="actions">
             <a class="pill primary" href="https://www.researchsquare.com/article/rs-5659752/v1">Read the preprint<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
             <a class="pill outline" href="https://github.com/morteza-shahrabi-farahani/Interpreted-DETR-model"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#github"></use></svg>View notebook</a>
@@ -332,12 +345,13 @@
   </main>
 
   <footer class="dark-panel" id="contact" aria-labelledby="contact-title">
-    <div class="tech-backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="wrap">
       <div class="outro" data-reveal>
         <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>05</span>Contact</p>
-        <h2 id="contact-title">Let’s <em>talk.</em></h2>
-        <p>For engineering roles, research, or a conversation about Go, send me a message on LinkedIn.</p>
+        <div>
+          <h2 id="contact-title">Let’s <em>talk.</em></h2>
+          <p>For engineering roles, research, or a conversation about scaling a system, send me a message on LinkedIn.</p>
+        </div>
         <div class="profile-links">
           <a href="https://www.linkedin.com/in/morteza-shahrabi-farahani-70b618201/" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#linkedin"></use></svg>LinkedIn<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
           <a href="https://github.com/morteza-shahrabi-farahani" dir="ltr" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#github"></use></svg>GitHub<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
