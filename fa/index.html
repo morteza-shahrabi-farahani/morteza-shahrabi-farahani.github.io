@@ -144,12 +144,6 @@
           </details>
         </article>
       </div>
-      <div class="repository-links">
-        <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#github"></use></svg>پروژه‌های دیگر در گیت‌هاب</h3>
-        <a href="https://github.com/morteza-shahrabi-farahani/message-broker">واسط پیام با زبان گو<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
-        <a href="https://github.com/morteza-shahrabi-farahani/django-and-flask/tree/main/django-rest">رابط برنامه‌نویسی فیلم‌ها با جنگو<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
-        <a href="https://github.com/morteza-shahrabi-farahani/Turing-machine">شبیه‌ساز ماشین تورینگ<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
-      </div>
     </section>
 
     <section class="wrap chapter-body career" id="experience" aria-labelledby="experience-title">
@@ -243,11 +237,41 @@
       </ol>
     </section>
 
-    <section class="dark-panel research" id="research" aria-labelledby="research-title">
-      <div class="wrap chapter-body split">
+    <section class="dark-panel research chapter-body" id="research" aria-labelledby="research-title">
+      <h2 class="chapter wrap" id="research-title"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۳</span>پژوهش</h2>
+      <article class="wrap split" id="epitopes" aria-labelledby="epitopes-title">
         <div class="research-copy" data-reveal>
-          <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۳</span>پژوهش</p>
-          <h2 id="research-title"><em><bdi>DETR</bdi></em> چه می‌بیند؟</h2>
+          <p class="org">پایان‌نامهٔ کارشناسی ارشد · دانشگاه صنعتی شریف · ۱۴۰۵</p>
+          <h3 id="epitopes-title">دسته‌بندی <em>اپیتوپ‌ها</em> با استفاده از روش‌های محاسباتی</h3>
+          <p>اپیتوپ بخش کوچکی از یک پروتئین است که آنتی‌بادی آن را تشخیص می‌دهد. در پایان‌نامه‌ام بررسی کردم که آیا شباهت این نواحی می‌تواند توضیح دهد چرا یک آنتی‌بادی گاهی به چند پروتئین متفاوت، از جمله پروتئین‌های بدن انسان، متصل می‌شود.</p>
+          <p>دو روش محاسباتی را در چهار ارزیابی مقایسه کردم. در یکی از آزمون‌ها، تنها معیار تشخیص اپیتوپ‌ها از سایر نواحی، شکل سطح پروتئین بود. مساحت زیر منحنی (<bdi>AUC</bdi>) در این آزمون <strong>۰٫۷۲</strong> بود.</p>
+        </div>
+        <div class="figure-panel" data-reveal>
+          <fieldset class="queries">
+            <legend>بررسی سطح پروتئین</legend>
+            <input type="radio" name="protein" id="show-surface" aria-controls="surface-view">
+            <label for="show-surface">کل پروتئین</label>
+            <input type="radio" name="protein" id="show-epitope" aria-controls="epitope-view" checked>
+            <label for="show-epitope">اپیتوپ</label>
+            <figure id="surface-view">
+              <svg viewBox="0 0 480 300" aria-hidden="true"><use href="../assets/epitope.svg#surface"></use></svg>
+              <figcaption>این تصویر شماتیک سطح یک پروتئین تاشده را نشان می‌دهد. هر آنتی‌بادی تنها بخش کوچکی از این سطح را تشخیص می‌دهد.</figcaption>
+            </figure>
+            <figure id="epitope-view">
+              <svg viewBox="0 0 480 300" aria-hidden="true">
+                <use href="../assets/epitope.svg#surface"></use>
+                <use href="../assets/epitope.svg#epitope"></use>
+              </svg>
+              <figcaption>در این تصویر شماتیک، ناحیهٔ سبز یک اپیتوپ را نشان می‌دهد. آنتی‌بادی دیگری ممکن است بخش متفاوتی از همین پروتئین را تشخیص دهد.</figcaption>
+            </figure>
+          </fieldset>
+        </div>
+      </article>
+
+      <article class="wrap split" id="detr" aria-labelledby="detr-title">
+        <div class="research-copy" data-reveal>
+          <p class="org">پروژهٔ کارشناسی · دانشگاه علم و صنعت ایران</p>
+          <h3 id="detr-title"><em><bdi>DETR</bdi></em> چه می‌بیند؟</h3>
           <p>در پروژهٔ کارشناسی‌ام به سراغ «کوئری‌های شیء» رفتم؛ بخش‌هایی از مدل ترنسفورمر که به پیدا کردن اشیا در تصویر کمک می‌کنند. با همکارانم بررسی کردیم کدام کوئری‌ها بیشتر فعال می‌شوند و اشیا را در کجای تصویر پیدا می‌کنند.</p>
           <p id="experiment">۱۰ درصد از کم‌فعال‌ترین کوئری‌ها را حذف کردیم. زمان اعتبارسنجی کمتر شد و میانگین دقت اندکی کاهش یافت.</p>
           <table class="benchmark" aria-describedby="experiment">
@@ -280,7 +304,35 @@
           </fieldset>
           <p class="credit">شکل‌های ۶ و ۷ با تغییر رنگ، از <a href="https://www.researchsquare.com/article/rs-5659752/v1">شهرابی فراهانی و همکاران (۲۰۲۴)</a> · <a href="https://creativecommons.org/licenses/by/4.0/"><bdi>CC BY 4.0</bdi></a></p>
         </div>
-      </div>
+      </article>
+
+      <article class="wrap split" id="nlp" aria-labelledby="nlp-title">
+        <div class="research-copy" data-reveal>
+          <p class="org">درس پردازش زبان طبیعی · دانشگاه علم و صنعت ایران · بهار ۱۴۰۲</p>
+          <h3 id="nlp-title">تشخیص <em>دیدگاه‌های توهین‌آمیز و مخرب</em></h3>
+          <p>یک دیدگاه می‌تواند هم توهین‌آمیز باشد و هم تهدیدآمیز. در پروژهٔ درس پردازش زبان طبیعی، دیدگاه‌های ویکی‌پدیا را با شش برچسب بررسی کردم که می‌توانستند هم‌زمان به یک متن تعلق بگیرند. با <bdi>NLTK</bdi> متن‌ها را به جمله و توکن تقسیم کردم و کاربرد طول متن و بردارهای <bdi>Word2Vec</bdi> را در دسته‌بندی دیدگاه‌ها بررسی کردم.</p>
+          <p>هر ۶٬۴۴۸ توکن متمایز گروه «بسیار مخرب» در گروه‌های دیگر هم دیده می‌شدند. پس اگر فقط به دنبال واژه‌های مختص این برچسب می‌گشتیم، هیچ‌یک از دیدگاه‌های این گروه را پیدا نمی‌کردیم.</p>
+          <div class="actions">
+            <a class="pill primary" href="https://github.com/morteza-shahrabi-farahani/NLP-project"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#github"></use></svg>دیدن پروژه</a>
+            <a class="pill outline" href="https://huggingface.co/datasets/Morteza-Shahrabi-Farahani/Detecting-toxic-comments">دیدن مجموعه‌داده<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
+          </div>
+        </div>
+        <div class="figure-panel" data-reveal>
+          <table class="benchmark vocabulary" aria-describedby="token-note">
+            <caption>تعداد توکن‌های متمایز هر برچسب</caption>
+            <thead><tr><th scope="col">برچسب</th><th scope="col">مشترک</th><th scope="col">اختصاصی</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">مخرب</th><td>۳۳٬۵۶۵</td><td>۴٬۵۵۷</td></tr>
+              <tr><th scope="row">رکیک</th><td>۲۳٬۹۴۴</td><td>۳۷۴</td></tr>
+              <tr><th scope="row">توهین</th><td>۲۲٬۳۳۸</td><td>۲۶۱</td></tr>
+              <tr><th scope="row">نفرت‌پراکنی هویتی</th><td>۷٬۷۹۴</td><td>۱۰۴</td></tr>
+              <tr><th scope="row">بسیار مخرب</th><td>۶٬۴۴۸</td><td>۰</td></tr>
+              <tr><th scope="row">تهدید</th><td>۳٬۱۴۷</td><td>۵</td></tr>
+            </tbody>
+          </table>
+          <p class="credit" id="token-note">توکن مشترک دست‌کم در یک گروه دیگر هم دیده شده است. دیدگاه‌های بدون برچسب هم در این مقایسه لحاظ شده‌اند. توکن اختصاصی فقط در همان گروه آمده است.</p>
+        </div>
+      </article>
     </section>
 
     <section class="wrap chapter-body" id="education" aria-labelledby="education-title">

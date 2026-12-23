@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <!-- Abstract surface for the thesis illustration, not a measured structure. -->
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" stroke="#81bcdf" stroke-opacity=".14" fill="none"/>
+      <circle r="1.7" fill="#81bcdf" opacity=".55"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop stop-color="#525bab" stop-opacity=".62"/><stop offset="1" stop-color="#373987" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="indigo" cx=".3" cy=".19" r=".84">
+      <stop stop-color="#d5dcff"/><stop offset=".24" stop-color="#a59fff"/>
+      <stop offset=".65" stop-color="#625ac9"/><stop offset=".94" stop-color="#2b2b70"/><stop offset="1" stop-color="#434386"/>
+    </radialGradient>
+    <radialGradient id="blue" cx=".3" cy=".19" r=".84">
+      <stop stop-color="#b9dfff"/><stop offset=".26" stop-color="#769eec"/>
+      <stop offset=".65" stop-color="#364a9a"/><stop offset=".94" stop-color="#19245c"/><stop offset="1" stop-color="#31447e"/>
+    </radialGradient>
+    <radialGradient id="mint" cx=".29" cy=".2" r=".83">
+      <stop stop-color="#eeffff"/><stop offset=".27" stop-color="#78ffe1"/>
+      <stop offset=".68" stop-color="#24d7be"/><stop offset=".94" stop-color="#098078"/><stop offset="1" stop-color="#1caa9b"/>
+    </radialGradient>
+    <g id="patch">
+      <circle cx="264" cy="91" r="31"/>
+      <circle cx="311" cy="104" r="35"/>
+      <circle cx="320" cy="151" r="24"/>
+      <circle cx="276" cy="141" r="36"/>
+      <circle cx="232" cy="119" r="24"/>
+      <circle cx="279" cy="109" r="23"/>
+    </g>
+    <path id="corner" d="M18 45V18H45" fill="none" stroke="#6e9ac4" stroke-width="2"/>
+  </defs>
+  <g id="surface">
+    <rect width="480" height="300" rx="13" fill="#09162b"/>
+    <rect width="480" height="300" rx="13" fill="url(#grid)"/>
+    <ellipse cx="240" cy="151" rx="239" ry="150" fill="url(#glow)"/>
+    <use href="#corner"/><use href="#corner" transform="translate(480 0) scale(-1 1)"/>
+    <use href="#corner" transform="translate(0 300) scale(1 -1)"/><use href="#corner" transform="translate(480 300) scale(-1)"/>
+    <g fill="url(#blue)">
+      <circle cx="216" cy="76" r="45"/><circle cx="268" cy="70" r="30"/>
+      <circle cx="148" cy="99" r="34"/><circle cx="114" cy="153" r="42"/>
+      <circle cx="148" cy="202" r="39"/><circle cx="220" cy="204" r="59"/>
+      <circle cx="295" cy="218" r="46"/><circle cx="347" cy="193" r="36"/>
+      <circle cx="367" cy="139" r="32"/><circle cx="351" cy="104" r="24"/>
+      <circle cx="252" cy="159" r="71"/><circle cx="181" cy="134" r="47"/>
+    </g>
+    <g fill="url(#indigo)">
+      <circle cx="122" cy="173" r="28"/><circle cx="148" cy="116" r="25"/>
+      <circle cx="185" cy="85" r="35"/><circle cx="217" cy="66" r="19"/>
+      <circle cx="182" cy="197" r="39"/><circle cx="218" cy="224" r="24"/>
+      <circle cx="265" cy="213" r="39"/><circle cx="303" cy="195" r="30"/>
+      <circle cx="348" cy="157" r="29"/><circle cx="196" cy="146" r="42"/>
+      <circle cx="231" cy="177" r="29"/><circle cx="155" cy="149" r="21"/>
+      <use href="#patch"/>
+    </g>
+  </g>
+  <g id="epitope">
+    <use href="#patch" fill="url(#mint)" stroke="#98ffed" stroke-width=".8"/>
+    <g fill="none" stroke="#7effe2" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M222 91Q241 39 292 57Q349 56 356 103Q365 154 339 176Q323 189 300 181Q256 204 232 156Q182 138 222 91Z" stroke-dasharray="5 5"/>
+      <path d="M337 69 380 36H416"/>
+      <circle cx="337" cy="69" r="4" fill="#072937"/>
+      <circle cx="416" cy="36" r="4" fill="#98ffed"/>
+    </g>
+  </g>
+</svg>

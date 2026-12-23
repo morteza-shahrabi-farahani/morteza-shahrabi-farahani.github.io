@@ -4,7 +4,12 @@ const menu = header.querySelector('.menu');
 const navigation = header.querySelector('#navigation');
 const languageLink = header.querySelector('[data-language]');
 const links = [...navigation.querySelectorAll('a')];
-const sections = links.map(link => document.querySelector(link.hash));
+// Each research article has a translation but shares the Research navigation link.
+const sections = links.flatMap(link => {
+  const section = document.querySelector(link.hash);
+  const articles = section.querySelectorAll(':scope > article[id]');
+  return [section, ...articles].map(target => ({ link, target }));
+});
 const smallScreen = matchMedia('(max-width: 57rem)');
 
 function setMenu(open) {
@@ -97,16 +102,16 @@ if ('IntersectionObserver' in window) {
   document.querySelectorAll('.hero, .cover, .positions, footer').forEach(item => scenery.observe(item));
 }
 
-let activeLink;
+let activeSection;
 function updateNavigation() {
   const atBottom = scrollY + innerHeight >= root.scrollHeight - 1;
-  const index = atBottom ? sections.length - 1 :
-    sections.findLastIndex(section => section.getBoundingClientRect().top <= innerHeight * .35);
-  if (links[index] === activeLink) return;
-  activeLink?.removeAttribute('aria-current');
-  activeLink = links[index];
-  activeLink?.setAttribute('aria-current', 'location');
-  languageLink.hash = activeLink?.hash || '';
+  const current = atBottom ? sections.at(-1) :
+    sections.findLast(({ target }) => target.getBoundingClientRect().top <= innerHeight * .35);
+  if (current === activeSection) return;
+  activeSection?.link.removeAttribute('aria-current');
+  activeSection = current;
+  current?.link.setAttribute('aria-current', 'location');
+  languageLink.hash = current?.target.id ?? '';
 }
 window.addEventListener('scroll', updateNavigation, { passive: true });
 window.addEventListener('resize', updateNavigation);

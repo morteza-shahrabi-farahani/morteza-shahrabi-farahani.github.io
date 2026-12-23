@@ -144,12 +144,6 @@
           </details>
         </article>
       </div>
-      <div class="repository-links">
-        <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#github"></use></svg>More on GitHub</h3>
-        <a href="https://github.com/morteza-shahrabi-farahani/message-broker">Go message broker<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
-        <a href="https://github.com/morteza-shahrabi-farahani/django-and-flask/tree/main/django-rest">Django movie API<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
-        <a href="https://github.com/morteza-shahrabi-farahani/Turing-machine">Turing machine simulator<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
-      </div>
     </section>
 
     <section class="wrap chapter-body career" id="experience" aria-labelledby="experience-title">
@@ -243,11 +237,41 @@
       </ol>
     </section>
 
-    <section class="dark-panel research" id="research" aria-labelledby="research-title">
-      <div class="wrap chapter-body split">
+    <section class="dark-panel research chapter-body" id="research" aria-labelledby="research-title">
+      <h2 class="chapter wrap" id="research-title"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>03</span>Research</h2>
+      <article class="wrap split" id="epitopes" aria-labelledby="epitopes-title">
         <div class="research-copy" data-reveal>
-          <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>03</span>Research</p>
-          <h2 id="research-title">What does <em>DETR</em> see?</h2>
+          <p class="org">Master’s thesis · Sharif University of Technology · 2026</p>
+          <h3 id="epitopes-title">Computational Approach for <em>Epitope Classification</em></h3>
+          <p>An epitope is the small part of a protein that an antibody recognizes. I studied how similarities between these regions might explain why the same antibody can bind to different proteins, including human proteins.</p>
+          <p>I compared two computational approaches across four evaluations. In one test, surface shape alone distinguished epitopes from other regions with an area under the curve (AUC) of <strong>0.72</strong>.</p>
+        </div>
+        <div class="figure-panel" data-reveal>
+          <fieldset class="queries">
+            <legend>Explore the protein surface</legend>
+            <input type="radio" name="protein" id="show-surface" aria-controls="surface-view">
+            <label for="show-surface">Whole protein</label>
+            <input type="radio" name="protein" id="show-epitope" aria-controls="epitope-view" checked>
+            <label for="show-epitope">Epitope</label>
+            <figure id="surface-view">
+              <svg viewBox="0 0 480 300" aria-hidden="true"><use href="./assets/epitope.svg#surface"></use></svg>
+              <figcaption>This illustration shows the folded surface of a protein. An antibody recognizes only a small part of it.</figcaption>
+            </figure>
+            <figure id="epitope-view">
+              <svg viewBox="0 0 480 300" aria-hidden="true">
+                <use href="./assets/epitope.svg#surface"></use>
+                <use href="./assets/epitope.svg#epitope"></use>
+              </svg>
+              <figcaption>The mint patch illustrates one epitope. A different antibody could recognize another part of the same protein.</figcaption>
+            </figure>
+          </fieldset>
+        </div>
+      </article>
+
+      <article class="wrap split" id="detr" aria-labelledby="detr-title">
+        <div class="research-copy" data-reveal>
+          <p class="org">Undergraduate thesis · IUST</p>
+          <h3 id="detr-title">What does <em>DETR</em> see?</h3>
           <p>My undergraduate thesis explored the “object queries” that a transformer uses to find objects in an image. My co-authors and I tracked which queries fired most often and where their detections landed.</p>
           <p id="experiment">We removed the least active 10% of queries. Validation ran faster, with a small drop in average precision.</p>
           <table class="benchmark" aria-describedby="experiment">
@@ -280,7 +304,35 @@
           </fieldset>
           <p class="credit">Figures 6–7, recolored from <a href="https://www.researchsquare.com/article/rs-5659752/v1">Shahrabi Farahani et al. (2024)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
         </div>
-      </div>
+      </article>
+
+      <article class="wrap split" id="nlp" aria-labelledby="nlp-title">
+        <div class="research-copy" data-reveal>
+          <p class="org">Natural language processing · IUST · Spring 2023</p>
+          <h3 id="nlp-title">Detecting <em>toxic comments</em></h3>
+          <p>A single comment can be both an insult and a threat. For my NLP course, I studied Wikipedia comments with six overlapping labels. I used NLTK to split the text into sentences and tokens, then explored classifiers using comment length and Word2Vec embeddings.</p>
+          <p>All 6,448 distinct tokens in the “severely toxic” group also appeared in other groups. A filter that looked only for words exclusive to that label would miss every example.</p>
+          <div class="actions">
+            <a class="pill primary" href="https://github.com/morteza-shahrabi-farahani/NLP-project"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#github"></use></svg>View project</a>
+            <a class="pill outline" href="https://huggingface.co/datasets/Morteza-Shahrabi-Farahani/Detecting-toxic-comments">View dataset<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
+          </div>
+        </div>
+        <div class="figure-panel" data-reveal>
+          <table class="benchmark vocabulary" aria-describedby="token-note">
+            <caption>Distinct tokens by label</caption>
+            <thead><tr><th scope="col">Label</th><th scope="col">Shared</th><th scope="col">Exclusive</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Toxic</th><td>33,565</td><td>4,557</td></tr>
+              <tr><th scope="row">Obscene</th><td>23,944</td><td>374</td></tr>
+              <tr><th scope="row">Insult</th><td>22,338</td><td>261</td></tr>
+              <tr><th scope="row">Identity hate</th><td>7,794</td><td>104</td></tr>
+              <tr><th scope="row">Severely toxic</th><td>6,448</td><td>0</td></tr>
+              <tr><th scope="row">Threat</th><td>3,147</td><td>5</td></tr>
+            </tbody>
+          </table>
+          <p class="credit" id="token-note">Shared tokens appeared in at least one other group, including unflagged comments. Exclusive tokens appeared only in the listed group.</p>
+        </div>
+      </article>
     </section>
 
     <section class="wrap chapter-body" id="education" aria-labelledby="education-title">
