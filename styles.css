@@ -322,7 +322,7 @@ img.mark { background: #bdcfe0; }
 .year:lang(en) { font: 600 .85rem/1.5 var(--mono); letter-spacing: .04em; }
 .moments figure > a { display: block; cursor: zoom-in; }
 .moments img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.moments li:first-child img { object-position: 80% center; }
+.moments .school-yard { object-position: 80% center; }
 .album figcaption p:not(.credit) { color: var(--muted); font-size: 1rem; margin-top: .5rem; text-wrap: pretty; }
 
 /* A continuous wire across each row. Pin the paper by its top edge. */
