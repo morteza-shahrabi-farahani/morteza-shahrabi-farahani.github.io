@@ -36,6 +36,7 @@
         <a href="#experience">تجربهٔ کاری</a>
         <a href="#research">پژوهش</a>
         <a href="#education">تحصیلات</a>
+        <a href="#timeline">مسیر من</a>
         <a href="#contact">تماس</a>
       </nav>
     </div>
@@ -305,34 +306,6 @@
           <p class="credit">شکل‌های ۶ و ۷ با تغییر رنگ، از <a href="https://www.researchsquare.com/article/rs-5659752/v1">شهرابی فراهانی و همکاران (۲۰۲۴)</a> · <a href="https://creativecommons.org/licenses/by/4.0/"><bdi>CC BY 4.0</bdi></a></p>
         </div>
       </article>
-
-      <article class="wrap split" id="nlp" aria-labelledby="nlp-title">
-        <div class="research-copy" data-reveal>
-          <p class="org">درس پردازش زبان طبیعی · دانشگاه علم و صنعت ایران · بهار ۱۴۰۲</p>
-          <h3 id="nlp-title">تشخیص <em>دیدگاه‌های توهین‌آمیز و مخرب</em></h3>
-          <p>یک دیدگاه می‌تواند هم توهین‌آمیز باشد و هم تهدیدآمیز. در پروژهٔ درس پردازش زبان طبیعی، دیدگاه‌های ویکی‌پدیا را با شش برچسب بررسی کردم که می‌توانستند هم‌زمان به یک متن تعلق بگیرند. با <bdi>NLTK</bdi> متن‌ها را به جمله و توکن تقسیم کردم و کاربرد طول متن و بردارهای <bdi>Word2Vec</bdi> را در دسته‌بندی دیدگاه‌ها بررسی کردم.</p>
-          <p>هر ۶٬۴۴۸ توکن متمایز گروه «بسیار مخرب» در گروه‌های دیگر هم دیده می‌شدند. پس اگر فقط به دنبال واژه‌های مختص این برچسب می‌گشتیم، هیچ‌یک از دیدگاه‌های این گروه را پیدا نمی‌کردیم.</p>
-          <div class="actions">
-            <a class="pill primary" href="https://github.com/morteza-shahrabi-farahani/NLP-project"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#github"></use></svg>دیدن پروژه</a>
-            <a class="pill outline" href="https://huggingface.co/datasets/Morteza-Shahrabi-Farahani/Detecting-toxic-comments">دیدن مجموعه‌داده<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#outbound"></use></svg></a>
-          </div>
-        </div>
-        <div class="figure-panel" data-reveal>
-          <table class="benchmark vocabulary" aria-describedby="token-note">
-            <caption>تعداد توکن‌های متمایز هر برچسب</caption>
-            <thead><tr><th scope="col">برچسب</th><th scope="col">مشترک</th><th scope="col">اختصاصی</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">مخرب</th><td>۳۳٬۵۶۵</td><td>۴٬۵۵۷</td></tr>
-              <tr><th scope="row">رکیک</th><td>۲۳٬۹۴۴</td><td>۳۷۴</td></tr>
-              <tr><th scope="row">توهین</th><td>۲۲٬۳۳۸</td><td>۲۶۱</td></tr>
-              <tr><th scope="row">نفرت‌پراکنی هویتی</th><td>۷٬۷۹۴</td><td>۱۰۴</td></tr>
-              <tr><th scope="row">بسیار مخرب</th><td>۶٬۴۴۸</td><td>۰</td></tr>
-              <tr><th scope="row">تهدید</th><td>۳٬۱۴۷</td><td>۵</td></tr>
-            </tbody>
-          </table>
-          <p class="credit" id="token-note">توکن مشترک دست‌کم در یک گروه دیگر هم دیده شده است. دیدگاه‌های بدون برچسب هم در این مقایسه لحاظ شده‌اند. توکن اختصاصی فقط در همان گروه آمده است.</p>
-        </div>
-      </article>
     </section>
 
     <section class="wrap chapter-body" id="education" aria-labelledby="education-title">
@@ -349,9 +322,10 @@
               <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/iust.webp">
               <div><h3>کارشناسی مهندسی کامپیوتر</h3><p>دانشگاه علم و صنعت ایران</p><p>معدل ۱۸٫۰۳ از ۲۰</p></div>
             </li>
-            <li>
-              <span class="mark"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#book"></use></svg></span>
+            <li class="school">
+              <img class="mark" loading="lazy" alt="" width="56" height="56" src="../assets/atomic-energy.webp">
               <div><h3>دیپلم ریاضی و فیزیک</h3><p>دبیرستان انرژی اتمی تهران</p><p>معدل ۱۹٫۶۰ از ۲۰</p></div>
+              <a class="school-photo" href="../assets/timeline/school.webp"><img src="../assets/timeline/school.webp" loading="lazy" alt="دیدن عکس حیاط دبیرستان انرژی اتمی" width="1000" height="691"></a>
             </li>
           </ul>
           <figure class="teaching">
@@ -390,12 +364,101 @@
         </div>
       </div>
     </section>
+
+    <section class="wrap chapter-body album" id="timeline" aria-labelledby="timeline-title">
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۵</span>مسیر من</p>
+      <div class="album-heading">
+        <h2 id="timeline-title">زندگی در <em>چند قاب</em></h2>
+        <fieldset>
+          <legend class="sr-only">شیوهٔ نمایش مسیر من</legend>
+          <input type="radio" name="view" id="photos" checked><label for="photos">عکس‌ها</label>
+          <input type="radio" name="view" id="stories"><label for="stories">روایت‌ها</label>
+        </fieldset>
+      </div>
+      <ol class="moments" role="list" data-reveal>
+        <li>
+          <span class="year">پیش از ۱۳۹۸</span>
+          <figure>
+            <a href="../assets/timeline/school.webp"><img src="../assets/timeline/school.webp" loading="lazy" alt="ساختمان آجری دبیرستان انرژی اتمی تهران از حیاط مدرسه" width="1000" height="691"></a>
+            <figcaption>
+              <h3>دبیرستان</h3>
+              <p>قبل از اینکه سراغ مهندسی کامپیوتر بروم، در دبیرستان انرژی اتمی تهران ریاضی و فیزیک می‌خواندم.</p>
+              <p class="credit">عکس و نشان: <a href="https://aeschools.com/Home/IndexSchoolWebsite?websiteId=34732ad2-bf25-45ec-9e91-11468df0b649">دبیرستان انرژی اتمی</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2019">۱۳۹۸</time>
+          <figure>
+            <a href="../assets/timeline/iust.webp"><img src="../assets/timeline/iust.webp" loading="lazy" alt="مسیر پردرخت محوطهٔ دانشگاه علم و صنعت ایران" width="1000" height="750"></a>
+            <figcaption>
+              <h3>ورود به علم و صنعت</h3>
+              <p>برای خواندن مهندسی کامپیوتر وارد دانشگاه علم و صنعت ایران شدم. بیرون از کلاس‌ها هم عضو انجمن علمی دانشکده بودم و سردبیری نشریهٔ «تورینگ» را به عهده داشتم.</p>
+              <p class="credit">عکس: <a href="https://commons.wikimedia.org/wiki/File:Martyr_Asa_Park_of_Iran_University_of_Science_and_Technology_01.jpg">Mondephile</a> · تغییر اندازه · <a dir="ltr" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2020">۱۳۹۹</time>
+          <figure>
+            <a href="../assets/timeline/teaching.webp"><img src="../assets/timeline/teaching.webp" loading="lazy" alt="نور پنجره‌ها روی میزهای کلاس خوارزمی در دانشگاه علم و صنعت" width="1000" height="751"></a>
+            <figcaption>
+              <h3>دستیاری آموزشی</h3>
+              <p>یک سال از ورودم به دانشگاه گذشته بود که در درس مبانی برنامه‌نویسی دستیار آموزشی شدم. این بار به ورودی‌های جدید کمک می‌کردم اولین برنامه‌هایشان را بنویسند.</p>
+              <p class="credit">عکس: <a href="https://commons.wikimedia.org/wiki/File:Kharazmiـhall.jpg">همایون سلیمانی</a> · <a dir="ltr" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2021">۱۴۰۰</time>
+          <figure>
+            <a href="../assets/timeline/programming.webp"><img src="../assets/timeline/programming.webp" loading="lazy" alt="ویرایشگر کد روی صفحهٔ لپ‌تاپ زیر نور آبی" width="1000" height="666"></a>
+            <figcaption>
+              <h3>برنامه‌نویسی با <bdi>Go</bdi></h3>
+              <p>تابستان در «روشن» روی یادگیری ماشین کار کردم. پاییز همان سال به تیم بک‌اند «بله» پیوستم و در دورهٔ کارآموزی روی سرویس‌های این پیام‌رسان با زبان <bdi>Go</bdi> کار کردم.</p>
+              <p class="credit">عکس مرتبط: <a dir="ltr" href="https://www.pexels.com/photo/programming-code-on-laptop-screen-6424590/">Nemuel Sereti · Pexels</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2023">۱۴۰۲</time>
+          <figure>
+            <a href="../assets/timeline/sharif.webp"><img src="../assets/timeline/sharif.webp" loading="lazy" alt="دانشگاه صنعتی شریف با چشم‌انداز کوه‌های البرز" width="1000" height="750"></a>
+            <figcaption>
+              <h3>دانشگاه شریف</h3>
+              <p>از بینایی ماشین در علم و صنعت به بیوانفورماتیک در شریف رسیدم. تا آن زمان می‌پرسیدم مدل چطور اشیا را در تصویر پیدا می‌کند. حالا سوالم این بود که آنتی‌بادی کدام بخش از یک پروتئین را می‌شناسد.</p>
+              <p class="credit">عکس: <a href="https://commons.wikimedia.org/wiki/File:Sharif_University_of_Technology.jpg">Masoud K</a> · تغییر اندازه · <a dir="ltr" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2025">۱۴۰۳</time>
+          <figure>
+            <a href="../assets/timeline/tehran.webp"><img src="../assets/timeline/tehran.webp" loading="lazy" alt="برج میلاد در غروب آفتاب تهران" width="960" height="720"></a>
+            <figcaption>
+              <h3>ورود به سازیتو</h3>
+              <p>در سازیتو روی بخشی از فروشگاه کار کردم که سبد خرید به سفارش تبدیل می‌شود. در شلوغی بلک‌فرایدی بود که عملکرد این مسیر زیر بار بالا محک خورد.</p>
+              <p class="credit">عکس: <a href="https://commons.wikimedia.org/wiki/File:Sunset_Over_Milad_Tower.jpg">Salehi1990mohsen</a> · تغییر اندازه · <a dir="ltr" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+            </figcaption>
+          </figure>
+        </li>
+      </ol>
+      <dialog class="viewer" aria-label="عکس و روایت">
+        <div class="viewer-bar">
+          <button type="button" class="round" data-step="-1" aria-label="عکس قبلی"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#up"></use></svg></button>
+          <output dir="ltr"></output>
+          <button type="button" class="round" data-step="1" aria-label="عکس بعدی"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#up"></use></svg></button>
+          <button type="button" class="round dismiss" autofocus aria-label="بستن عکس"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#close"></use></svg></button>
+        </div>
+        <div class="slide" aria-live="polite" aria-atomic="true"></div>
+      </dialog>
+    </section>
   </main>
 
   <footer class="dark-panel" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
       <div class="outro" data-reveal>
-        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۵</span>تماس</p>
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/icons.svg#code"></use></svg>۰۶</span>تماس</p>
         <div>
           <h2 id="contact-title">در <em>ارتباط باشیم.</em></h2>
           <p>برای همکاری مهندسی، پژوهش یا گفت‌وگو دربارهٔ مقیاس‌پذیری سیستم‌ها، در لینکدین به من پیام بدهید.</p>

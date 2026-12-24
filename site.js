@@ -102,6 +102,70 @@ if ('IntersectionObserver' in window) {
   document.querySelectorAll('.hero, .cover, .positions, footer').forEach(item => scenery.observe(item));
 }
 
+// Keep the full-size image links usable without the dialog or JavaScript.
+const viewer = document.querySelector('.viewer');
+if (viewer.showModal) {
+  const pictures = [...document.querySelectorAll('.moments figure > a')];
+  const slide = viewer.querySelector('.slide');
+  const counter = viewer.querySelector('output');
+  const number = new Intl.NumberFormat(root.lang);
+  const direction = root.dir === 'rtl' ? -1 : 1;
+  let photoIndex;
+
+  function showPhoto(index) {
+    photoIndex = (index + pictures.length) % pictures.length;
+    const moment = pictures[photoIndex].closest('li');
+    const image = moment.querySelector('img').cloneNode();
+    image.loading = 'eager';
+    const caption = moment.querySelector('figcaption').cloneNode(true);
+    caption.querySelector('h3').prepend(moment.querySelector('.year').cloneNode(true));
+    const frame = document.createElement('figure');
+    frame.append(image, caption);
+    slide.replaceChildren(frame);
+    counter.value = `${number.format(photoIndex + 1)} / ${number.format(pictures.length)}`;
+    viewer.scrollTop = 0;
+  }
+
+  function enableViewer(link, index) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      showPhoto(index);
+      viewer.showModal();
+    });
+  }
+  pictures.forEach(enableViewer);
+  const school = document.querySelector('.school-photo');
+  const schoolIndex = pictures.findIndex(photo => photo.href === school.href);
+  if (schoolIndex !== -1) enableViewer(school, schoolIndex);
+
+  viewer.querySelectorAll('[data-step]').forEach(button => {
+    button.addEventListener('click', () => showPhoto(photoIndex + Number(button.dataset.step)));
+  });
+  viewer.querySelector('.dismiss').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+  viewer.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') showPhoto(photoIndex - direction);
+    if (event.key === 'ArrowRight') showPhoto(photoIndex + direction);
+  });
+
+  let start;
+  slide.addEventListener('touchstart', event => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  slide.addEventListener('touchend', event => {
+    if (!start) return;
+    const end = event.changedTouches[0];
+    const dx = start.clientX - end.clientX;
+    if (Math.abs(dx) > Math.max(48, Math.abs(start.clientY - end.clientY))) {
+      showPhoto(photoIndex + direction * Math.sign(dx));
+    }
+  });
+}
+
 let activeSection;
 function updateNavigation() {
   const atBottom = scrollY + innerHeight >= root.scrollHeight - 1;

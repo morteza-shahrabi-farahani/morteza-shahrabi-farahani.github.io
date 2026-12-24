@@ -36,6 +36,7 @@
         <a href="#experience">Experience</a>
         <a href="#research">Research</a>
         <a href="#education">Education</a>
+        <a href="#timeline">Timeline</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -305,34 +306,6 @@
           <p class="credit">Figures 6–7, recolored from <a href="https://www.researchsquare.com/article/rs-5659752/v1">Shahrabi Farahani et al. (2024)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
         </div>
       </article>
-
-      <article class="wrap split" id="nlp" aria-labelledby="nlp-title">
-        <div class="research-copy" data-reveal>
-          <p class="org">Natural language processing · IUST · Spring 2023</p>
-          <h3 id="nlp-title">Detecting <em>toxic comments</em></h3>
-          <p>A single comment can be both an insult and a threat. For my NLP course, I studied Wikipedia comments with six overlapping labels. I used NLTK to split the text into sentences and tokens, then explored classifiers using comment length and Word2Vec embeddings.</p>
-          <p>All 6,448 distinct tokens in the “severely toxic” group also appeared in other groups. A filter that looked only for words exclusive to that label would miss every example.</p>
-          <div class="actions">
-            <a class="pill primary" href="https://github.com/morteza-shahrabi-farahani/NLP-project"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#github"></use></svg>View project</a>
-            <a class="pill outline" href="https://huggingface.co/datasets/Morteza-Shahrabi-Farahani/Detecting-toxic-comments">View dataset<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#outbound"></use></svg></a>
-          </div>
-        </div>
-        <div class="figure-panel" data-reveal>
-          <table class="benchmark vocabulary" aria-describedby="token-note">
-            <caption>Distinct tokens by label</caption>
-            <thead><tr><th scope="col">Label</th><th scope="col">Shared</th><th scope="col">Exclusive</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Toxic</th><td>33,565</td><td>4,557</td></tr>
-              <tr><th scope="row">Obscene</th><td>23,944</td><td>374</td></tr>
-              <tr><th scope="row">Insult</th><td>22,338</td><td>261</td></tr>
-              <tr><th scope="row">Identity hate</th><td>7,794</td><td>104</td></tr>
-              <tr><th scope="row">Severely toxic</th><td>6,448</td><td>0</td></tr>
-              <tr><th scope="row">Threat</th><td>3,147</td><td>5</td></tr>
-            </tbody>
-          </table>
-          <p class="credit" id="token-note">Shared tokens appeared in at least one other group, including unflagged comments. Exclusive tokens appeared only in the listed group.</p>
-        </div>
-      </article>
     </section>
 
     <section class="wrap chapter-body" id="education" aria-labelledby="education-title">
@@ -349,9 +322,10 @@
               <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/iust.webp">
               <div><h3>B.Sc. · Computer Engineering</h3><p>Iran University of Science and Technology</p><p>GPA 18.03 / 20</p></div>
             </li>
-            <li>
-              <span class="mark"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#book"></use></svg></span>
+            <li class="school">
+              <img class="mark" loading="lazy" alt="" width="56" height="56" src="./assets/atomic-energy.webp">
               <div><h3>Diploma · Mathematics &amp; Physics</h3><p>Atomic Energy High School, Tehran</p><p>GPA 19.60 / 20</p></div>
+              <a class="school-photo" href="./assets/timeline/school.webp"><img src="./assets/timeline/school.webp" loading="lazy" alt="View the courtyard of Atomic Energy High School" width="1000" height="691"></a>
             </li>
           </ul>
           <figure class="teaching">
@@ -390,12 +364,101 @@
         </div>
       </div>
     </section>
+
+    <section class="wrap chapter-body album" id="timeline" aria-labelledby="timeline-title">
+      <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>05</span>Timeline</p>
+      <div class="album-heading">
+        <h2 id="timeline-title">Life in <em>frames</em></h2>
+        <fieldset>
+          <legend class="sr-only">Timeline view</legend>
+          <input type="radio" name="view" id="photos" checked><label for="photos">Photos</label>
+          <input type="radio" name="view" id="stories"><label for="stories">Stories</label>
+        </fieldset>
+      </div>
+      <ol class="moments" role="list" data-reveal>
+        <li>
+          <span class="year">Pre-2019</span>
+          <figure>
+            <a href="./assets/timeline/school.webp"><img src="./assets/timeline/school.webp" loading="lazy" alt="The brick courtyard of Atomic Energy High School in Tehran" width="1000" height="691"></a>
+            <figcaption>
+              <h3>High school</h3>
+              <p>Before I studied computers, I studied mathematics and physics at Atomic Energy High School in Tehran.</p>
+              <p class="credit">Photo and emblem: <a href="https://aeschools.com/Home/IndexSchoolWebsite?websiteId=34732ad2-bf25-45ec-9e91-11468df0b649">Atomic Energy High School</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2019">2019</time>
+          <figure>
+            <a href="./assets/timeline/iust.webp"><img src="./assets/timeline/iust.webp" loading="lazy" alt="A tree-lined path through the IUST campus" width="1000" height="750"></a>
+            <figcaption>
+              <h3>Starting at IUST</h3>
+              <p>I went to Iran University of Science and Technology to study computer engineering. Outside class, I joined the student association and edited our magazine, Turing.</p>
+              <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Martyr_Asa_Park_of_Iran_University_of_Science_and_Technology_01.jpg">Mondephile</a> · Resized · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2020">2020</time>
+          <figure>
+            <a href="./assets/timeline/teaching.webp"><img src="./assets/timeline/teaching.webp" loading="lazy" alt="Daylight falling across desks in Kharazmi Hall at IUST" width="1000" height="751"></a>
+            <figcaption>
+              <h3>Teaching</h3>
+              <p>A year after starting university, I was helping new students write their first programs. Fundamentals of Programming was my first course as a teaching assistant.</p>
+              <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kharazmiـhall.jpg">Homayoon Soleimani</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2021">2021</time>
+          <figure>
+            <a href="./assets/timeline/programming.webp"><img src="./assets/timeline/programming.webp" loading="lazy" alt="A laptop with an open code editor in blue light" width="1000" height="666"></a>
+            <figcaption>
+              <h3>Writing Go</h3>
+              <p>I spent the summer working on machine learning at Roshan. That autumn, I joined Bale as a backend intern and worked on the Go services behind its messaging app.</p>
+              <p class="credit">Illustrative photo: <a href="https://www.pexels.com/photo/programming-code-on-laptop-screen-6424590/">Nemuel Sereti · Pexels</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2023">2023</time>
+          <figure>
+            <a href="./assets/timeline/sharif.webp"><img src="./assets/timeline/sharif.webp" loading="lazy" alt="Sharif University of Technology with the Alborz mountains beyond" width="1000" height="750"></a>
+            <figcaption>
+              <h3>Sharif</h3>
+              <p>I moved from computer vision at IUST to bioinformatics at Sharif. Instead of asking how a model finds objects in an image, I was asking what antibodies recognize on a protein.</p>
+              <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sharif_University_of_Technology.jpg">Masoud K</a> · Resized · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></p>
+            </figcaption>
+          </figure>
+        </li>
+        <li>
+          <time class="year" datetime="2025">2025</time>
+          <figure>
+            <a href="./assets/timeline/tehran.webp"><img src="./assets/timeline/tehran.webp" loading="lazy" alt="Milad Tower silhouetted against the setting sun in Tehran" width="960" height="720"></a>
+            <figcaption>
+              <h3>Joining Sazito</h3>
+              <p>At Sazito, I started working on the part of an online shop where a full cart turns into an order. Black Friday put that checkout flow to the test.</p>
+              <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sunset_Over_Milad_Tower.jpg">Salehi1990mohsen</a> · Resized · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+            </figcaption>
+          </figure>
+        </li>
+      </ol>
+      <dialog class="viewer" aria-label="Photo and story">
+        <div class="viewer-bar">
+          <button type="button" class="round" data-step="-1" aria-label="Previous photo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#up"></use></svg></button>
+          <output dir="ltr"></output>
+          <button type="button" class="round" data-step="1" aria-label="Next photo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#up"></use></svg></button>
+          <button type="button" class="round dismiss" autofocus aria-label="Close photo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#close"></use></svg></button>
+        </div>
+        <div class="slide" aria-live="polite" aria-atomic="true"></div>
+      </dialog>
+    </section>
   </main>
 
   <footer class="dark-panel" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
       <div class="outro" data-reveal>
-        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>05</span>Contact</p>
+        <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>06</span>Contact</p>
         <div>
           <h2 id="contact-title">Let’s <em>talk.</em></h2>
           <p>For engineering roles, research, or a conversation about scaling a system, send me a message on LinkedIn.</p>
