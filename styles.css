@@ -52,20 +52,63 @@ button, summary, label { cursor: pointer; }
 .icon { width: 1.2em; height: 1.2em; flex: none; fill: currentColor; vertical-align: middle; }
 .skip { position: fixed; z-index: 11; top: .6rem; inset-inline-start: .6rem; padding: .5rem 1rem; background: var(--surface); }
 .skip:not(:focus), .sr-only, fieldset input { position: absolute; inline-size: 1px; block-size: 1px; clip-path: inset(50%); overflow: hidden; }
-.dark-panel { position: relative; isolation: isolate; overflow: clip; }
-.dark-panel::before {
-  content: '';
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  background:
-    radial-gradient(ellipse at 75% 40%, #11455477, transparent 46%),
-    radial-gradient(ellipse at 12% 52%, #25225e4a, transparent 55%),
-    linear-gradient(#84bfff0a 1px, transparent 1px) center / 3.5rem 3.5rem,
-    linear-gradient(90deg, #84bfff0a 1px, transparent 1px) center / 3.5rem 3.5rem;
-  mask-image: linear-gradient(transparent, black 23%, black 70%, transparent);
+
+/* A dotted board with staggered traces at the edges, behind the page content. */
+@media screen {
+  body {
+    --rail-width: clamp(13rem, 28vw, 32rem);
+    position: relative;
+    isolation: isolate;
+    background-image: radial-gradient(circle, #82cafa24 .8px, transparent 1.15px);
+    background-size: 1.75rem 1.75rem;
+    background-position: center top;
+  }
+  .dark-panel { position: relative; isolation: isolate; overflow: clip; }
+  body::before, body::after, .dark-panel::before, .dark-panel::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+  }
+  body::before, body::after {
+    inset: 0 auto 0 0;
+    width: var(--rail-width);
+    background: url('assets/traces.svg') left top / 100% auto repeat-y;
+  }
+  body::after {
+    left: auto;
+    right: 0;
+    transform: scaleX(-1);
+    background-position-y: calc(-1.5 * var(--rail-width));
+  }
+  .dark-panel::before {
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 75% 40%, #0e596680, transparent 46%),
+      radial-gradient(ellipse at 14% 55%, #3b2a8059, transparent 54%);
+    mask-image: linear-gradient(transparent, black 23%, black 70%, transparent);
+  }
+  .dark-panel::after {
+    inset: 0 0 12%;
+    background: url('assets/stream.svg') center / 100% 100% no-repeat;
+  }
+  [dir="rtl"] .dark-panel::before, [dir="rtl"] .dark-panel::after { transform: scaleX(-1); }
+  .research::after {
+    inset: 0;
+    height: clamp(17rem, 36vw, 34rem);
+    margin-block: auto;
+    scale: 1 -1;
+    opacity: .52;
+  }
+  footer.dark-panel::after { inset: 0; opacity: .65; }
+  @media (width > 48rem) {
+    .hero::after { mask-image: radial-gradient(ellipse 28% 23% at 25% 60%, #0005 68%, black); }
+  }
+  @media (max-width: 48rem) {
+    .hero::after { inset: 38% 0 auto; height: clamp(16rem, 54vw, 25rem); }
+    footer.dark-panel::after { height: 16rem; }
+  }
 }
-[dir="rtl"] .dark-panel::before { transform: scaleX(-1); }
 
 /* Navigation */
 .masthead {
@@ -415,6 +458,10 @@ img.mark { background: #bdcfe0; }
 @keyframes rise { from { opacity: 0; translate: 0 1.2rem; } }
 @keyframes appear { from { opacity: 0; scale: .94; } }
 @keyframes route { to { stroke-dashoffset: -120; } }
+@keyframes drift {
+  from { translate: 0 -2%; }
+  to { translate: 0 2%; scale: 1.07 1.04; }
+}
 @keyframes current {
   from { background-position: center bottom; }
   32%, to { background-position: center top; }
@@ -429,6 +476,8 @@ img.mark { background: #bdcfe0; }
   .hero-copy .bio { animation-delay: .16s; }
   .hero-copy .actions { animation-delay: .24s; }
   .tech-visual { animation: appear .85s ease-out backwards; }
+  .hero::after, footer::after { animation: drift 12s ease-in-out infinite alternate; }
+  footer::after { animation-direction: alternate-reverse; }
   .packet { animation: route 1.8s linear infinite; }
   .packet:nth-child(2) { animation-delay: -.72s; }
   .single .packet { animation-delay: -1.2s; }
@@ -446,7 +495,7 @@ img.mark { background: #bdcfe0; }
   .positions li:nth-child(3n+2)::after { animation-delay: -3.5s; }
   .positions li:nth-child(3n)::after { animation-delay: -2s; }
   .outro h2::after { animation: caret 1.6s ease-in-out infinite; }
-  .outside .packet, .outside .outro h2::after, .positions.outside li::after { animation-play-state: paused; }
+  .outside::after, .outside .packet, .outside .outro h2::after, .positions.outside li::after { animation-play-state: paused; }
   .revealed, details[open] > p, .queries figure { animation: rise .52s ease-out; }
   .album:has(#photos:checked) .moments.revealed figure { animation: settle 1.35s ease-in-out; }
   .album:has(#photos:checked) .moments.revealed li:nth-child(even) figure { animation-delay: .16s; }
@@ -550,7 +599,7 @@ img.mark { background: #bdcfe0; }
 @media print {
   :root { color-scheme: light; --space: 1.5rem; --gutter: 0px; --ink: #111; --muted: #333; --accent: #12443f; --violet: #302956; --navy: white; --surface: white; --line: #aaa; }
   body { font-size: 10pt; }
-  .masthead, .dark-panel::before, .actions, .scaling, .cover, .teaching img, .teaching::after, .stack, .colophon, .queries label, .chapter, .outro h2::after, .album { display: none; }
+  .masthead, .actions, .scaling, .cover, .teaching img, .teaching::after, .stack, .colophon, .queries label, .chapter, .outro h2::after, .album { display: none; }
   .introduction, .split, .career { display: block; padding: 0; }
   .career-intro { position: static; margin-bottom: 1rem; }
   .dark-panel, .teaching, .figure-panel, .toolkit { background: white; overflow: visible; padding: 0; min-height: 0; border: 0; }

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="signal" gradientUnits="userSpaceOnUse" x1="0" x2="1440">
+      <stop stop-color="#b698ff" stop-opacity=".66"/>
+      <stop offset=".13" stop-color="#a293ff" stop-opacity=".16"/>
+      <stop offset=".25" stop-color="#8a8bff" stop-opacity=".09"/>
+      <stop offset=".46" stop-color="#69beff" stop-opacity=".29"/>
+      <stop offset=".63" stop-color="#5beadd" stop-opacity=".08"/>
+      <stop offset=".8" stop-color="#53efcf" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#5effdf" stop-opacity=".68"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#16eed5" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#16eed5" stop-opacity="0"/>
+    </radialGradient>
+    <path id="front" d="M-40 120C120 120 80 440 360 460S660 100 860 140S1180 520 1480 40"/>
+    <path id="middle" d="M-40 240C120 300 140 400 360 430S670 190 860 230S1200 230 1480 160"/>
+    <path id="back" d="M-40 360C120 480 200 360 360 400S680 280 860 320S1220-60 1480 280"/>
+  </defs>
+  <ellipse cx="1390" cy="182" rx="245" ry="176" fill="url(#light)"/>
+  <g stroke="url(#signal)" stroke-linecap="round">
+    <g stroke-width="14" opacity=".08">
+      <use href="#front"/><use href="#middle"/><use href="#back"/>
+    </g>
+    <g stroke-width="1.15" opacity=".74">
+      <use href="#front"/>
+      <path d="M-40 132C120 138 86 436 360 457S661 109 860 149S1182 491 1480 52"/>
+      <path d="M-40 144C120 156 92 432 360 454S662 118 860 158S1184 462 1480 64"/>
+      <path d="M-40 156C120 174 98 428 360 451S663 127 860 167S1186 433 1480 76"/>
+      <path d="M-40 168C120 192 104 424 360 448S664 136 860 176S1188 404 1480 88"/>
+      <path d="M-40 180C120 210 110 420 360 445S665 145 860 185S1190 375 1480 100"/>
+      <path d="M-40 192C120 228 116 416 360 442S666 154 860 194S1192 346 1480 112"/>
+      <path d="M-40 204C120 246 122 412 360 439S667 163 860 203S1194 317 1480 124"/>
+      <path d="M-40 216C120 264 128 408 360 436S668 172 860 212S1196 288 1480 136"/>
+      <path d="M-40 228C120 282 134 404 360 433S669 181 860 221S1198 259 1480 148"/>
+      <use href="#middle"/>
+      <path d="M-40 252C120 318 146 396 360 427S671 199 860 239S1202 201 1480 172"/>
+      <path d="M-40 264C120 336 152 392 360 424S672 208 860 248S1204 172 1480 184"/>
+      <path d="M-40 276C120 354 158 388 360 421S673 217 860 257S1206 143 1480 196"/>
+      <path d="M-40 288C120 372 164 384 360 418S674 226 860 266S1208 114 1480 208"/>
+      <path d="M-40 300C120 390 170 380 360 415S675 235 860 275S1210 85 1480 220"/>
+      <path d="M-40 312C120 408 176 376 360 412S676 244 860 284S1212 56 1480 232"/>
+      <path d="M-40 324C120 426 182 372 360 409S677 253 860 293S1214 27 1480 244"/>
+      <path d="M-40 336C120 444 188 368 360 406S678 262 860 302S1216-2 1480 256"/>
+      <path d="M-40 348C120 462 194 364 360 403S679 271 860 311S1218-31 1480 268"/>
+      <use href="#back"/>
+    </g>
+    <use href="#front" stroke-dasharray="2 55 18 134" stroke-width="2.6"/>
+    <use href="#middle" stroke-dasharray="3 119" stroke-width="3"/>
+    <use href="#back" stroke-dasharray="21 171 2 50" stroke-width="2.4"/>
+  </g>
+</svg>
