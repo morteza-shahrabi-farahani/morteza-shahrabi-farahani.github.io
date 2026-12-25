@@ -157,6 +157,7 @@ h1:lang(fa), h2:lang(fa), h3:lang(fa) { letter-spacing: 0; line-height: 1.35; }
 h1:lang(fa) { font-size: clamp(3.4rem, 7.1vw, 6.1rem); line-height: 1.13; font-weight: 830; }
 h1 em:lang(fa) { font-size: .83em; line-height: 1.3; font-weight: 800; letter-spacing: 0; }
 .bio { max-width: min(94%, 33rem); font-size: clamp(1.05rem, 1.42vw, 1.22rem); color: var(--muted); text-wrap: pretty; }
+.bio + .bio { margin-top: .65rem; }
 .bio strong, .background strong { color: var(--ink); font-weight: 650; }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .85rem; margin-top: 2rem; }
 .pill {
@@ -542,6 +543,7 @@ img.mark { background: #bdcfe0; }
   .actions { gap: .55rem; }
   .pill { font-size: .9rem; gap: .4rem; min-height: 3rem; padding-inline: .83rem; }
   .bio { max-width: 95%; }
+  .bio:lang(fa) { text-align: start; }
   .career { grid-template-columns: 1fr; gap: 2.5rem; }
 }
 @media (max-width: 48rem) {

@@ -10,7 +10,7 @@
   <link rel="alternate" hreflang="fa" href="./fa/">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="preload" href="./assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./styles.css?v=2">
+  <link rel="stylesheet" href="./styles.css?v=3">
   <script src="./site.js" defer></script>
 </head>
 <body id="top">
@@ -102,22 +102,22 @@
           </svg>
           <p class="org">Sazito<span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#bag"></use></svg>E-commerce</span></p>
           <h3>Scaling checkout for Black Friday</h3>
-          <p>I redesigned the path from cart to payment to keep checkout fast and prevent overselling during Black Friday and Nowruz sales.</p>
+          <p>At Sazito, my teammates and I redesigned the flow from cart to payment so stores could keep operating normally during the rush of Black Friday and Nowruz sales. We also prevented overselling by improving how we managed inventory.</p>
           <details>
             <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Performance under load<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
-            <p>I reduced database calls and lock contention across carts, invoicing, shipping, and payments. I also addressed memory spikes and added tracing to follow a purchase across services.</p>
+            <p>We reduced database calls and lock contention across the cart, invoicing, shipping, and payment services. We also addressed spikes in memory usage and added tracing so we could follow each purchase across services.</p>
           </details>
         </article>
         <article class="project" data-reveal>
-          <svg class="cover" viewBox="0 0 640 300" role="img" aria-label="Three accounting connectors send stock updates for the same product.">
+          <svg class="cover" viewBox="0 0 640 300" role="img" aria-label="Accounting integrations send stock updates for the same product to the store.">
             <use class="packet" href="./assets/cluster.svg#inventory"></use>
           </svg>
           <p class="org">Sazito<span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#sync"></use></svg>Integrations</span></p>
-          <h3>One inventory, three connectors</h3>
-          <p>I built a shared way to sync prices and stock between online shops and three accounting products.</p>
+          <h3>Connecting stores to accounting software</h3>
+          <p>Working with Sazito’s engineering team, I built an integration that keeps prices and stock in sync between a store and several accounting systems. It also records sales invoices in those systems.</p>
           <details>
-            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Connector design<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
-            <p>I connected Rahkaran, Sepidar, and Mahak to Sazito. A common integration structure lets each connector handle its own accounting format while stores receive inventory and price updates automatically.</p>
+            <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>How the data flows<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
+            <p>We built a connector for each accounting system to handle its data format. The store automatically receives price and stock updates from the accounting system and sends sales data back to it for invoicing.</p>
           </details>
         </article>
         <article class="project" data-reveal>
@@ -138,7 +138,7 @@
           </svg>
           <p class="org">System Group<span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#ledger"></use></svg>ERP</span></p>
           <h3>Accounting rules for an ERP system</h3>
-          <p>I designed accounting workflows for System Group’s ERP, translating the rules for closing financial periods and checking account balances into Go code.</p>
+          <p>I designed accounting workflows for System Group’s ERP and implemented the rules for closing financial periods and checking account balances.</p>
           <details>
             <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#terminal"></use></svg>Closing periods and checking balances<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
             <p>A credit balance can be normal for one account and a warning sign for another. I built reports that flag balances on the wrong side of the ledger and designed the steps accountants follow at month-end and year-end.</p>
@@ -151,7 +151,7 @@
       <div class="career-intro">
         <p class="chapter"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#code"></use></svg>02</span>Experience</p>
         <h2 id="experience-title">Work <em>history</em></h2>
-        <p>I started in IT and web development, then moved into Go services, payments, and e-commerce. Along the way, I gained a working knowledge of AI through hands-on projects in industry and academia.</p>
+        <p>I was eager to start working, so I tried a few different fields. I started with an IT internship and web development, then explored Android development and AI. Eventually, I decided to focus on software engineering and building systems.</p>
         <div class="toolkit">
           <h3>Backend toolkit<code dir="ltr">stack.go</code></h3>
           <pre dir="ltr" lang="en"><code><b>var</b> stack = <b>map</b>[<b>string</b>][]<b>string</b>{
@@ -170,7 +170,7 @@
           <div>
             <h3>Sazito</h3>
             <p class="position">Software Engineer</p>
-            <p>I work on storefront performance, the purchase flow, and connections to accounting software.</p>
+            <p>Our engineering team works on keeping stores responsive under heavy traffic, improving checkout, and connecting stores to accounting software.</p>
           </div>
           <span class="date" title="Dey 1403">Since winter 2024–25</span>
         </li>
@@ -179,7 +179,7 @@
           <div>
             <h3>System Group</h3>
             <p class="position">Backend Developer · ERP accounting</p>
-            <p>I implemented accounting rules in Go for the company’s ERP, including period closing and reports that flag unexpected debit or credit balances.</p>
+            <p>On the general ledger and accounting team for Rahkaran Ayand, I worked on closing financial periods and reporting unexpected debit and credit balances.</p>
           </div>
           <span class="date">Nov 2023 – Nov 2024</span>
         </li>
@@ -244,8 +244,8 @@
         <div class="research-copy" data-reveal>
           <p class="org">Master’s thesis · Sharif University of Technology · 2026</p>
           <h3 id="epitopes-title">Computational Approach for <em>Epitope Classification</em></h3>
-          <p>An epitope is the small part of a protein that an antibody recognizes. I studied how similarities between these regions might explain why the same antibody can bind to different proteins, including human proteins.</p>
-          <p>I compared two computational approaches across four evaluations. In one test, surface shape alone distinguished epitopes from other regions with an area under the curve (AUC) of <strong>0.72</strong>.</p>
+          <p>An epitope is a small part of a protein that an antibody recognizes. Some of the body’s own proteins can have similar regions. For my master’s thesis, I worked on a way to identify epitopes and check whether human proteins have similar regions that the antibody might bind to by mistake.</p>
+          <p>I compared two computational approaches across four evaluations. In one test, I used only the shape of the protein surface to distinguish epitopes from other regions. The area under the curve (AUC) was <strong>0.72</strong>.</p>
         </div>
         <div class="figure-panel" data-reveal>
           <fieldset class="queries">
@@ -263,7 +263,7 @@
                 <use href="./assets/epitope.svg#surface"></use>
                 <use href="./assets/epitope.svg#epitope"></use>
               </svg>
-              <figcaption>The mint patch illustrates one epitope. A different antibody could recognize another part of the same protein.</figcaption>
+              <figcaption>The mint patch illustrates one epitope.</figcaption>
             </figure>
           </fieldset>
         </div>
@@ -273,7 +273,7 @@
         <div class="research-copy" data-reveal>
           <p class="org">Undergraduate thesis · IUST</p>
           <h3 id="detr-title">What does <em>DETR</em> see?</h3>
-          <p>My undergraduate thesis explored the “object queries” that a transformer uses to find objects in an image. My co-authors and I tracked which queries fired most often and where their detections landed.</p>
+          <p>For my undergraduate thesis, I studied “object queries,” the parts of the DETR model that help it locate objects in an image. My co-authors and I tracked which queries fired most often and where their detections landed.</p>
           <p id="experiment">We removed the least active 10% of queries. Validation ran faster, with a small drop in average precision.</p>
           <table class="benchmark" aria-describedby="experiment">
             <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
@@ -340,7 +340,7 @@
           </details>
           <details>
             <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#people"></use></svg>Community &amp; leadership<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/icons.svg#plus"></use></svg></summary>
-            <p>I was editor-in-chief of <em>Turing</em>, IUST’s computer engineering magazine, and organized the first CESA College frontend and backend bootcamp.</p>
+            <p>I helped launch <em>Turing</em>, IUST’s computer engineering magazine, and served as editor-in-chief for its first two issues. I also organized the first CESA College frontend and backend bootcamp.</p>
             <p>I led the technical team for IUST’s first machine learning competition and worked on the Django backend for Sharif’s Webelopers competition. I also mentored incoming computer engineering students.</p>
           </details>
           <details>
@@ -380,8 +380,6 @@
             <a href="./assets/timeline/childhood.webp"><img src="./assets/timeline/childhood.webp" loading="lazy" alt="A pair of tiny blue crocheted shoes" width="1000" height="662"></a>
             <figcaption>
               <h3>Day one</h3>
-              <p>I was born on the second day of Mehr, the first month of autumn in the Iranian calendar.</p>
-              <p class="credit">Illustrative photo: <a href="https://www.pexels.com/photo/a-close-up-shot-of-a-pair-of-crocheted-shoes-11013318/">Polona Mitar Osolnik · Pexels</a></p>
             </figcaption>
           </figure>
         </li>
@@ -391,7 +389,7 @@
             <a href="./assets/timeline/school.webp"><img class="school-yard" src="./assets/timeline/school.webp" loading="lazy" alt="The brick courtyard of Atomic Energy High School in Tehran" width="1000" height="691"></a>
             <figcaption>
               <h3>High school</h3>
-              <p>Before I studied computers, I studied mathematics and physics at Atomic Energy High School in Tehran.</p>
+              <p>I studied mathematics and physics at Atomic Energy High School in Tehran.</p>
               <p class="credit">Photo: <a href="https://aeschools.com/Home/IndexSchoolWebsite?websiteId=34732ad2-bf25-45ec-9e91-11468df0b649">Atomic Energy High School</a> · Logo: <a href="https://ir.linkedin.com/school/aehighschool/">LinkedIn</a></p>
             </figcaption>
           </figure>
@@ -412,7 +410,7 @@
             <a href="./assets/uplance.webp"><img class="company-logo" src="./assets/uplance.webp" loading="lazy" alt="Uplance logo" width="134" height="134"></a>
             <figcaption>
               <h3>Uplance</h3>
-              <p>At Uplance, I built websites for freelance clients. I worked on both the pages people saw and the Django code behind them.</p>
+              <p>The summer between my second and third semesters at university, I decided to get some work experience. I joined Uplance, where we built websites for clients on a freelance basis.</p>
             </figcaption>
           </figure>
         </li>
@@ -433,7 +431,7 @@
             <a href="./assets/timeline/cesa.webp"><img src="./assets/timeline/cesa.webp" loading="lazy" alt="The Computer Engineering Scientific Association emblem over the IUST campus" width="750" height="750"></a>
             <figcaption>
               <h3>CESA at IUST</h3>
-              <p>As a member of IUST’s Computer Engineering Scientific Association, I helped recruit mentors for a summer web development bootcamp. I later helped organize the first CESA College bootcamp, with frontend and backend tracks.</p>
+              <p>I wanted to do something useful for my department outside of class, so I joined IUST’s Computer Engineering Scientific Association. It was one of the highlights of my time at university. My friends and I organized events together, and I learned what it takes to run them.</p>
               <p class="credit"><a href="https://t.me/iust_cesa/158">Call for mentors</a> · Campus photo adapted from <a href="https://commons.wikimedia.org/wiki/File:Martyr_Asa_Park_of_Iran_University_of_Science_and_Technology_01.jpg">Mondephile</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
             </figcaption>
           </figure>
@@ -444,7 +442,7 @@
             <a href="./assets/bale.webp"><img class="company-logo" src="./assets/bale.webp" loading="lazy" alt="Bale Messenger logo" width="134" height="134"></a>
             <figcaption>
               <h3>Bale Messenger</h3>
-              <p>I joined Bale as a backend intern in November 2021. I worked in Go, tracking down and fixing bugs in the services behind the banking messenger.</p>
+              <p>I joined Bale’s backend team as an intern in November 2021. I tracked down and fixed bugs in the Go services behind the banking messenger.</p>
             </figcaption>
           </figure>
         </li>
@@ -454,7 +452,8 @@
             <a href="./assets/timeline/780.webp"><img class="mobile-atm" src="./assets/timeline/780.webp" loading="lazy" alt="Hafhashtad artwork showing a smartphone dispensing cash like an ATM" width="335" height="597"></a>
             <figcaption>
               <h3>Hafhashtad (780)</h3>
-              <p>At 780, I connected our users to external services. My Go services sent requests to providers and kept transaction histories in our own database.</p>
+              <p>At Hafhashtad, we were building the next generation of the 780 app by rewriting it in Go. As we added services, 780 was becoming a super app. I developed some of those services as part of the backend team and helped connect the app to several third-party providers.</p>
+              <p>I left after about a year to finish my undergraduate project, which was due by the end of the summer.</p>
               <p class="credit">Artwork: Hafhashtad (780)</p>
             </figcaption>
           </figure>
@@ -465,7 +464,7 @@
             <a href="./assets/timeline/sharif.webp"><img class="sharif-tower" src="./assets/timeline/sharif.webp" loading="lazy" alt="Sharif University’s emblem on a brick tower overlooking Tehran" width="656" height="467"></a>
             <figcaption>
               <h3>Sharif</h3>
-              <p>At the IUST Computer Vision Lab, I studied how a model finds objects in an image. When I started my master’s in bioinformatics at Sharif, my focus shifted to what antibodies recognize on a protein.</p>
+              <p>My undergraduate GPA qualified me for the Exceptional Talents admissions track at Sharif University of Technology, where I was accepted for a master’s in bioinformatics.</p>
             </figcaption>
           </figure>
         </li>
@@ -475,7 +474,7 @@
             <a href="./assets/timeline/system-group-office.webp"><img src="./assets/timeline/system-group-office.webp" loading="lazy" alt="The System Group sign on the building’s glass and metal façade" width="576" height="384"></a>
             <figcaption>
               <h3>System Group</h3>
-              <p>I joined System Group to work on ERP accounting software. I translated rules for closing financial periods and identifying unexpected account balances into Go code.</p>
+              <p>Shortly after starting my master’s, I joined System Group. We were building Rahkaran Ayand, the company’s next-generation ERP system. Our team was responsible for the general ledger and accounting. I worked on year-end closing and managing financial periods.</p>
             </figcaption>
           </figure>
         </li>
@@ -485,7 +484,7 @@
             <a href="./assets/timeline/turing.webp"><img src="./assets/timeline/turing.webp" loading="lazy" alt="Printed copies of Turing’s first issue with illustrated coral covers" width="800" height="416"></a>
             <figcaption>
               <h3>Turing magazine</h3>
-              <p>I was editor-in-chief of <em>Turing</em>, the student magazine of IUST’s Computer Engineering department. The first issue brought together stories about student life, a faculty interview and a look at how games generate virtual worlds.</p>
+              <p>My friends and I teamed up with other students in IUST’s Computer Engineering Department to launch <em>Turing</em> magazine. I was editor-in-chief for the first two issues.</p>
               <p class="credit"><a href="https://t.me/cesamag_turing/17">Read the first issue in Persian</a> · <a href="https://t.me/cesamag_turing/18">Photo by Turing</a></p>
             </figcaption>
           </figure>
@@ -496,7 +495,7 @@
             <a href="./assets/timeline/sazito.webp"><img class="sazito-store" src="./assets/timeline/sazito.webp" loading="lazy" alt="A Sazito online shop on a laptop with a shopping bag and parcels" width="594" height="336"></a>
             <figcaption>
               <h3>Joining Sazito</h3>
-              <p>At Sazito, I started working on the part of an online shop where a full cart turns into an order. Black Friday put that checkout flow to the test.</p>
+              <p>I then joined Sazito, where I still work. Our challenge was to redesign the platform so it could stay stable under heavy traffic and help stores make the most of Black Friday and other sales campaigns.</p>
               <p class="credit">Illustration: Sazito</p>
             </figcaption>
           </figure>
