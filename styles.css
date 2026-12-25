@@ -318,6 +318,7 @@ img.mark { background: #bdcfe0; }
 .year:lang(en) { font: 600 .85rem/1.5 var(--mono); letter-spacing: .04em; }
 .moments figure > a { display: block; cursor: zoom-in; }
 .moments img { width: 100%; aspect-ratio: var(--frame-ratio, 4 / 3); object-fit: cover; }
+.moments .company-logo { object-fit: contain; background: white; }
 .moments .school-yard, .moments .sazito-store { object-position: 80% center; }
 .moments .iust-faculty { object-position: 72% center; }
 .moments .sharif-tower { object-position: 10% center; }
@@ -391,6 +392,7 @@ img.mark { background: #bdcfe0; }
 [data-step="-1"] .icon, [dir="rtl"] [data-step="1"] .icon { rotate: -90deg; }
 [data-step="1"] .icon, [dir="rtl"] [data-step="-1"] .icon { rotate: 90deg; }
 .slide img { width: 100%; max-height: 55dvh; object-fit: contain; background: #030914; }
+.slide .company-logo { width: min(55%, 12rem); margin: 1.5rem auto 0; border-radius: 1rem; }
 .slide figcaption { padding: clamp(1rem, 3vw, 1.6rem); }
 .slide .year { float: inline-end; margin-inline-start: .75rem; }
 
