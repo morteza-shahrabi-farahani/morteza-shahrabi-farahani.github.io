@@ -126,7 +126,7 @@ if (viewer.showModal) {
     viewer.scrollTop = 0;
   }
 
-  function enableViewer(link, index) {
+  pictures.forEach((link, index) => {
     link.setAttribute('aria-haspopup', 'dialog');
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -134,11 +134,7 @@ if (viewer.showModal) {
       showPhoto(index);
       viewer.showModal();
     });
-  }
-  pictures.forEach(enableViewer);
-  const school = document.querySelector('.school-photo');
-  const schoolIndex = pictures.findIndex(photo => photo.href === school.href);
-  if (schoolIndex !== -1) enableViewer(school, schoolIndex);
+  });
 
   viewer.querySelectorAll('[data-step]').forEach(button => {
     button.addEventListener('click', () => showPhoto(photoIndex + Number(button.dataset.step)));

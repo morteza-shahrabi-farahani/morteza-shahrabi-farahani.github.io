@@ -294,10 +294,6 @@ img.mark { background: #bdcfe0; }
 .degrees li + li { margin-top: 1.05rem; padding-top: 1.05rem; border-top: 1px solid var(--line); }
 .degrees p { font-size: .96rem; margin-top: .2rem; }
 .degrees p:last-child { font-size: .9rem; color: var(--accent); font-weight: 600; }
-.degrees .school { grid-template-columns: auto minmax(0, 1fr) clamp(4rem, 8vw, 6.25rem); }
-.school-photo { align-self: center; }
-.school-photo img { border-radius: .55rem; border: 1px solid var(--line); cursor: zoom-in; }
-.school-photo:hover img { border-color: var(--accent); }
 .teaching { position: relative; isolation: isolate; overflow: hidden; background: var(--navy); display: flex; align-items: flex-end; padding: 1.65rem; margin-top: 1.8rem; min-height: 13rem; border-radius: 1rem; }
 .teaching img { object-fit: cover; width: 100%; height: 100%; position: absolute; inset: 0; z-index: -2; }
 .teaching::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, #07111ff7, #07111f30); }
@@ -321,8 +317,11 @@ img.mark { background: #bdcfe0; }
 .year { color: var(--accent); font-weight: 650; font-size: .95rem; }
 .year:lang(en) { font: 600 .85rem/1.5 var(--mono); letter-spacing: .04em; }
 .moments figure > a { display: block; cursor: zoom-in; }
-.moments img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.moments .school-yard { object-position: 80% center; }
+.moments img { width: 100%; aspect-ratio: var(--frame-ratio, 4 / 3); object-fit: cover; }
+.moments .school-yard, .moments .sazito-store { object-position: 80% center; }
+.moments .iust-faculty { object-position: 72% center; }
+.moments .sharif-tower { object-position: 10% center; }
+.moments .mobile-atm { aspect-ratio: .94; }
 .album figcaption p:not(.credit) { color: var(--muted); font-size: 1rem; margin-top: .5rem; text-wrap: pretty; }
 
 /* A continuous wire across each row. Pin the paper by its top edge. */
@@ -333,8 +332,8 @@ img.mark { background: #bdcfe0; }
     row-gap: 2rem;
     text-align: center;
     background: radial-gradient(ellipse, #0d787524, transparent 70%);
-    & li { --tilt: 4.5deg; padding: 3.8rem 7% 1.25rem; }
-    & li:nth-child(even) { --tilt: -3.8deg; }
+    & li { --tilt: 4.5deg; --frame-ratio: 4 / 5; padding: 3.8rem 7% 1.25rem; }
+    & li:nth-child(even) { --tilt: -3.8deg; --frame-ratio: 1.06; }
     & li:nth-child(3n) { --tilt: 2.8deg; }
     & li:nth-child(5n) { --tilt: -5deg; }
     & .year { position: absolute; inset: 0 0 auto; }
@@ -363,8 +362,6 @@ img.mark { background: #bdcfe0; }
     }
     & figure:is(:hover, :focus-within) { box-shadow: 0 0 0 3px var(--accent), 0 1rem 1.8rem #0007; }
     & figure > a::after { content: ''; position: absolute; inset: 0; }
-    & img { aspect-ratio: 4 / 5; }
-    & li:nth-child(even) img { aspect-ratio: 1.06; }
     & h3 { font-size: clamp(.85rem, 1.13vw, 1.04rem); padding-block: .85rem; font-weight: 650; }
     & figcaption p { display: none; }
     @media (max-width: 67rem) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -377,9 +374,10 @@ img.mark { background: #bdcfe0; }
   & li::before { content: ''; position: absolute; inset-inline-start: -.34rem; top: .56rem; width: .62rem; height: .62rem; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 .28rem #14353f; }
   & figure { display: grid; grid-template-columns: minmax(8rem, 22%) minmax(0, 40rem); gap: 1.5rem; margin-top: .55rem; }
   & img { border-radius: .8rem; }
+  & .sazito-store { aspect-ratio: auto; }
   @media (max-width: 37rem) {
+    --frame-ratio: 16 / 9;
     & figure { grid-template-columns: 1fr; gap: 1rem; }
-    & img { aspect-ratio: 16 / 9; }
   }
 }
 
@@ -550,7 +548,7 @@ img.mark { background: #bdcfe0; }
 @media print {
   :root { color-scheme: light; --space: 1.5rem; --gutter: 0px; --ink: #111; --muted: #333; --accent: #12443f; --violet: #302956; --navy: white; --surface: white; --line: #aaa; }
   body { font-size: 10pt; }
-  .masthead, .dark-panel::before, .actions, .scaling, .cover, .teaching img, .teaching::after, .stack, .colophon, .queries label, .chapter, .outro h2::after, .album, .school-photo { display: none; }
+  .masthead, .dark-panel::before, .actions, .scaling, .cover, .teaching img, .teaching::after, .stack, .colophon, .queries label, .chapter, .outro h2::after, .album { display: none; }
   .introduction, .split, .career { display: block; padding: 0; }
   .career-intro { position: static; margin-bottom: 1rem; }
   .dark-panel, .teaching, .figure-panel, .toolkit { background: white; overflow: visible; padding: 0; min-height: 0; border: 0; }
